@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-22T18:25:27+10:00",
+  "updatedAt": "2026-11-29T18:17:37+10:00",
   "source": "Bits",
   "sourceId": "3ee2db47-2d73-8028-a9fd-f1ed0879e636",
   "dataSourceId": "3ee2db47-2d73-8011-9a38-000bd87f21bf",
-  "count": 351,
+  "count": 430,
   "bits": [
     {
       "id": "accessories",
@@ -35,6 +35,37 @@
       "qty": 2,
       "keywords": [
         "Pouch",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "ammo-box",
+      "name": "Ammo Box",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/ammo-box.jpg"
+      ],
+      "thumbs": [
+        "img/ammo-box-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/ammo-box.webp"
+      ],
+      "thumbsWebp": [
+        "img/ammo-box-thumb.webp"
+      ],
+      "image": "img/ammo-box.jpg",
+      "thumb": "img/ammo-box-thumb.jpg",
+      "imageWebp": "img/ammo-box.webp",
+      "thumbWebp": "img/ammo-box-thumb.webp",
+      "qty": 4,
+      "keywords": [
+        "Vehicle",
         "Accessory"
       ]
     },
@@ -133,42 +164,6 @@
       "thumbWebp": "img/armageddon-captain-head-b-thumb.webp",
       "qty": 1,
       "keywords": [
-        "Head",
-        "Helmet"
-      ]
-    },
-    {
-      "id": "armageddon-land-speeder-spares",
-      "name": "Armageddon Land Speeder Spares",
-      "armourType": null,
-      "kits": [
-        "Warhammer 40,000 Armageddon"
-      ],
-      "models": [
-        "Primaris Land Speeder"
-      ],
-      "faction": "Adeptus Astartes",
-      "images": [
-        "img/armageddon-land-speeder-spares.jpg"
-      ],
-      "thumbs": [
-        "img/armageddon-land-speeder-spares-thumb.jpg"
-      ],
-      "imagesWebp": [
-        "img/armageddon-land-speeder-spares.webp"
-      ],
-      "thumbsWebp": [
-        "img/armageddon-land-speeder-spares-thumb.webp"
-      ],
-      "image": "img/armageddon-land-speeder-spares.jpg",
-      "thumb": "img/armageddon-land-speeder-spares-thumb.jpg",
-      "imageWebp": "img/armageddon-land-speeder-spares.webp",
-      "thumbWebp": "img/armageddon-land-speeder-spares-thumb.webp",
-      "qty": 1,
-      "keywords": [
-        "Weapon",
-        "Heavy Flamer",
-        "Accessory",
         "Head",
         "Helmet"
       ]
@@ -539,6 +534,66 @@
       ]
     },
     {
+      "id": "assault-cannon-a",
+      "name": "Assault Cannon A",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/assault-cannon-a.jpg"
+      ],
+      "thumbs": [
+        "img/assault-cannon-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/assault-cannon-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/assault-cannon-a-thumb.webp"
+      ],
+      "image": "img/assault-cannon-a.jpg",
+      "thumb": "img/assault-cannon-a-thumb.jpg",
+      "imageWebp": "img/assault-cannon-a.webp",
+      "thumbWebp": "img/assault-cannon-a-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Weapon"
+      ]
+    },
+    {
+      "id": "assault-cannon-b",
+      "name": "Assault Cannon B",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/assault-cannon-b.jpg"
+      ],
+      "thumbs": [
+        "img/assault-cannon-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/assault-cannon-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/assault-cannon-b-thumb.webp"
+      ],
+      "image": "img/assault-cannon-b.jpg",
+      "thumb": "img/assault-cannon-b-thumb.jpg",
+      "imageWebp": "img/assault-cannon-b.webp",
+      "thumbWebp": "img/assault-cannon-b-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Weapon"
+      ]
+    },
+    {
       "id": "auto-bolt-rifle-chamber",
       "name": "Auto Bolt Rifle Chamber",
       "armourType": "Tacticus",
@@ -569,6 +624,36 @@
       "keywords": [
         "Weapon",
         "Auto Bolt Rifle"
+      ]
+    },
+    {
+      "id": "backpack",
+      "name": "Backpack",
+      "armourType": "Tacticus",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/backpack.jpg"
+      ],
+      "thumbs": [
+        "img/backpack-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/backpack.webp"
+      ],
+      "thumbsWebp": [
+        "img/backpack-thumb.webp"
+      ],
+      "image": "img/backpack.jpg",
+      "thumb": "img/backpack-thumb.jpg",
+      "imageWebp": "img/backpack.webp",
+      "thumbWebp": "img/backpack-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Backpack"
       ]
     },
     {
@@ -833,6 +918,184 @@
       "keywords": [
         "Head",
         "Bare Head"
+      ]
+    },
+    {
+      "id": "bike-back-banner-a",
+      "name": "Bike Back-Banner A",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/bike-back-banner-a.jpg"
+      ],
+      "thumbs": [
+        "img/bike-back-banner-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/bike-back-banner-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/bike-back-banner-a-thumb.webp"
+      ],
+      "image": "img/bike-back-banner-a.jpg",
+      "thumb": "img/bike-back-banner-a-thumb.jpg",
+      "imageWebp": "img/bike-back-banner-a.webp",
+      "thumbWebp": "img/bike-back-banner-a-thumb.webp",
+      "qty": 1,
+      "keywords": [
+        "Banner",
+        "Vehicle"
+      ]
+    },
+    {
+      "id": "bike-back-banner-b",
+      "name": "Bike Back-Banner B",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/bike-back-banner-b.jpg"
+      ],
+      "thumbs": [
+        "img/bike-back-banner-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/bike-back-banner-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/bike-back-banner-b-thumb.webp"
+      ],
+      "image": "img/bike-back-banner-b.jpg",
+      "thumb": "img/bike-back-banner-b-thumb.jpg",
+      "imageWebp": "img/bike-back-banner-b.webp",
+      "thumbWebp": "img/bike-back-banner-b-thumb.webp",
+      "qty": 1,
+      "keywords": [
+        "Banner",
+        "Vehicle"
+      ]
+    },
+    {
+      "id": "bike-back-banner-c",
+      "name": "Bike Back-Banner C",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/bike-back-banner-c.jpg"
+      ],
+      "thumbs": [
+        "img/bike-back-banner-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/bike-back-banner-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/bike-back-banner-c-thumb.webp"
+      ],
+      "image": "img/bike-back-banner-c.jpg",
+      "thumb": "img/bike-back-banner-c-thumb.jpg",
+      "imageWebp": "img/bike-back-banner-c.webp",
+      "thumbWebp": "img/bike-back-banner-c-thumb.webp",
+      "qty": 1,
+      "keywords": [
+        "Banner",
+        "Vehicle"
+      ]
+    },
+    {
+      "id": "bike-mantle-a",
+      "name": "Bike Mantle A",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [],
+      "thumbs": [],
+      "imagesWebp": [],
+      "thumbsWebp": [],
+      "image": null,
+      "thumb": null,
+      "imageWebp": null,
+      "thumbWebp": null,
+      "qty": 1,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "bike-mantle-b",
+      "name": "Bike Mantle B",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/bike-mantle-b.jpg"
+      ],
+      "thumbs": [
+        "img/bike-mantle-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/bike-mantle-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/bike-mantle-b-thumb.webp"
+      ],
+      "image": "img/bike-mantle-b.jpg",
+      "thumb": "img/bike-mantle-b-thumb.jpg",
+      "imageWebp": "img/bike-mantle-b.webp",
+      "thumbWebp": "img/bike-mantle-b-thumb.webp",
+      "qty": 1,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "bike-mantle-c",
+      "name": "Bike Mantle C",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/bike-mantle-c.jpg"
+      ],
+      "thumbs": [
+        "img/bike-mantle-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/bike-mantle-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/bike-mantle-c-thumb.webp"
+      ],
+      "image": "img/bike-mantle-c.jpg",
+      "thumb": "img/bike-mantle-c-thumb.jpg",
+      "imageWebp": "img/bike-mantle-c.webp",
+      "thumbWebp": "img/bike-mantle-c-thumb.webp",
+      "qty": 1,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
       ]
     },
     {
@@ -2432,6 +2695,37 @@
       ]
     },
     {
+      "id": "bolt-feeder",
+      "name": "Bolt Feeder",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/bolt-feeder.jpg"
+      ],
+      "thumbs": [
+        "img/bolt-feeder-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/bolt-feeder.webp"
+      ],
+      "thumbsWebp": [
+        "img/bolt-feeder-thumb.webp"
+      ],
+      "image": "img/bolt-feeder.jpg",
+      "thumb": "img/bolt-feeder-thumb.jpg",
+      "imageWebp": "img/bolt-feeder.webp",
+      "thumbWebp": "img/bolt-feeder-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Weapon",
+        "Accessory"
+      ]
+    },
+    {
       "id": "bolt-rifle-pistol",
       "name": "Bolt Rifle & Pistol",
       "armourType": "Tacticus",
@@ -2772,6 +3066,541 @@
       ]
     },
     {
+      "id": "chaplain-on-bike-head",
+      "name": "CHAPLAIN ON BIKE HEAD",
+      "armourType": "Tacticus",
+      "kits": [
+        "Space Marines - Chaplain on Bike"
+      ],
+      "models": [
+        "Chaplain on Bike"
+      ],
+      "faction": null,
+      "images": [
+        "img/chaplain-on-bike-head.jpg"
+      ],
+      "thumbs": [
+        "img/chaplain-on-bike-head-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/chaplain-on-bike-head.webp"
+      ],
+      "thumbsWebp": [
+        "img/chaplain-on-bike-head-thumb.webp"
+      ],
+      "image": "img/chaplain-on-bike-head.jpg",
+      "thumb": "img/chaplain-on-bike-head-thumb.jpg",
+      "imageWebp": "img/chaplain-on-bike-head.webp",
+      "thumbWebp": "img/chaplain-on-bike-head-thumb.webp",
+      "qty": 1,
+      "keywords": [
+        "Head",
+        "Bare Head"
+      ]
+    },
+    {
+      "id": "chaplain-on-bike-helmet",
+      "name": "CHAPLAIN ON BIKE HELMET",
+      "armourType": "Tacticus",
+      "kits": [
+        "Space Marines - Chaplain on Bike"
+      ],
+      "models": [
+        "Chaplain on Bike"
+      ],
+      "faction": null,
+      "images": [
+        "img/chaplain-on-bike-helmet.jpg"
+      ],
+      "thumbs": [
+        "img/chaplain-on-bike-helmet-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/chaplain-on-bike-helmet.webp"
+      ],
+      "thumbsWebp": [
+        "img/chaplain-on-bike-helmet-thumb.webp"
+      ],
+      "image": "img/chaplain-on-bike-helmet.jpg",
+      "thumb": "img/chaplain-on-bike-helmet-thumb.jpg",
+      "imageWebp": "img/chaplain-on-bike-helmet.webp",
+      "thumbWebp": "img/chaplain-on-bike-helmet-thumb.webp",
+      "qty": 1,
+      "keywords": [
+        "Head",
+        "Helmet"
+      ]
+    },
+    {
+      "id": "chaplain-on-bike-shoulder-pad",
+      "name": "CHAPLAIN ON BIKE SHOULDER PAD",
+      "armourType": "Tacticus",
+      "kits": [
+        "Space Marines - Chaplain on Bike"
+      ],
+      "models": [
+        "Chaplain on Bike"
+      ],
+      "faction": null,
+      "images": [
+        "img/chaplain-on-bike-shoulder-pad.jpg"
+      ],
+      "thumbs": [
+        "img/chaplain-on-bike-shoulder-pad-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/chaplain-on-bike-shoulder-pad.webp"
+      ],
+      "thumbsWebp": [
+        "img/chaplain-on-bike-shoulder-pad-thumb.webp"
+      ],
+      "image": "img/chaplain-on-bike-shoulder-pad.jpg",
+      "thumb": "img/chaplain-on-bike-shoulder-pad-thumb.jpg",
+      "imageWebp": "img/chaplain-on-bike-shoulder-pad.webp",
+      "thumbWebp": "img/chaplain-on-bike-shoulder-pad-thumb.webp",
+      "qty": 1,
+      "keywords": [
+        "Shoulder Pad",
+        "Left Shoulder",
+        "Purity Seal",
+        "Iron Skull"
+      ]
+    },
+    {
+      "id": "chapter-icon-a",
+      "name": "Chapter Icon A",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/chapter-icon-a.jpg"
+      ],
+      "thumbs": [
+        "img/chapter-icon-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/chapter-icon-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/chapter-icon-a-thumb.webp"
+      ],
+      "image": "img/chapter-icon-a.jpg",
+      "thumb": "img/chapter-icon-a-thumb.jpg",
+      "imageWebp": "img/chapter-icon-a.webp",
+      "thumbWebp": "img/chapter-icon-a-thumb.webp",
+      "qty": 17,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "chapter-icon-b",
+      "name": "Chapter Icon B",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/chapter-icon-b.jpg"
+      ],
+      "thumbs": [
+        "img/chapter-icon-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/chapter-icon-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/chapter-icon-b-thumb.webp"
+      ],
+      "image": "img/chapter-icon-b.jpg",
+      "thumb": "img/chapter-icon-b-thumb.jpg",
+      "imageWebp": "img/chapter-icon-b.webp",
+      "thumbWebp": "img/chapter-icon-b-thumb.webp",
+      "qty": 4,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "chapter-icon-c",
+      "name": "Chapter Icon C",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/chapter-icon-c.jpg"
+      ],
+      "thumbs": [
+        "img/chapter-icon-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/chapter-icon-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/chapter-icon-c-thumb.webp"
+      ],
+      "image": "img/chapter-icon-c.jpg",
+      "thumb": "img/chapter-icon-c-thumb.jpg",
+      "imageWebp": "img/chapter-icon-c.webp",
+      "thumbWebp": "img/chapter-icon-c-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "chapter-icon-d",
+      "name": "Chapter Icon D",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/chapter-icon-d.jpg"
+      ],
+      "thumbs": [
+        "img/chapter-icon-d-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/chapter-icon-d.webp"
+      ],
+      "thumbsWebp": [
+        "img/chapter-icon-d-thumb.webp"
+      ],
+      "image": "img/chapter-icon-d.jpg",
+      "thumb": "img/chapter-icon-d-thumb.jpg",
+      "imageWebp": "img/chapter-icon-d.webp",
+      "thumbWebp": "img/chapter-icon-d-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "chapter-icon-e",
+      "name": "Chapter Icon E",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/chapter-icon-e.jpg"
+      ],
+      "thumbs": [
+        "img/chapter-icon-e-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/chapter-icon-e.webp"
+      ],
+      "thumbsWebp": [
+        "img/chapter-icon-e-thumb.webp"
+      ],
+      "image": "img/chapter-icon-e.jpg",
+      "thumb": "img/chapter-icon-e-thumb.jpg",
+      "imageWebp": "img/chapter-icon-e.webp",
+      "thumbWebp": "img/chapter-icon-e-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "chapter-icon-f",
+      "name": "Chapter Icon F",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/chapter-icon-f.jpg"
+      ],
+      "thumbs": [
+        "img/chapter-icon-f-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/chapter-icon-f.webp"
+      ],
+      "thumbsWebp": [
+        "img/chapter-icon-f-thumb.webp"
+      ],
+      "image": "img/chapter-icon-f.jpg",
+      "thumb": "img/chapter-icon-f-thumb.jpg",
+      "imageWebp": "img/chapter-icon-f.webp",
+      "thumbWebp": "img/chapter-icon-f-thumb.webp",
+      "qty": 4,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "chapter-icon-g",
+      "name": "Chapter Icon G",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/chapter-icon-g.jpg"
+      ],
+      "thumbs": [
+        "img/chapter-icon-g-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/chapter-icon-g.webp"
+      ],
+      "thumbsWebp": [
+        "img/chapter-icon-g-thumb.webp"
+      ],
+      "image": "img/chapter-icon-g.jpg",
+      "thumb": "img/chapter-icon-g-thumb.jpg",
+      "imageWebp": "img/chapter-icon-g.webp",
+      "thumbWebp": "img/chapter-icon-g-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "chapter-icon-h",
+      "name": "Chapter Icon H",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/chapter-icon-h.jpg"
+      ],
+      "thumbs": [
+        "img/chapter-icon-h-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/chapter-icon-h.webp"
+      ],
+      "thumbsWebp": [
+        "img/chapter-icon-h-thumb.webp"
+      ],
+      "image": "img/chapter-icon-h.jpg",
+      "thumb": "img/chapter-icon-h-thumb.jpg",
+      "imageWebp": "img/chapter-icon-h.webp",
+      "thumbWebp": "img/chapter-icon-h-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "chapter-icon-i",
+      "name": "Chapter Icon I",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/chapter-icon-i.jpg"
+      ],
+      "thumbs": [
+        "img/chapter-icon-i-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/chapter-icon-i.webp"
+      ],
+      "thumbsWebp": [
+        "img/chapter-icon-i-thumb.webp"
+      ],
+      "image": "img/chapter-icon-i.jpg",
+      "thumb": "img/chapter-icon-i-thumb.jpg",
+      "imageWebp": "img/chapter-icon-i.webp",
+      "thumbWebp": "img/chapter-icon-i-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "chapter-icon-j",
+      "name": "Chapter Icon J",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/chapter-icon-j.jpg"
+      ],
+      "thumbs": [
+        "img/chapter-icon-j-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/chapter-icon-j.webp"
+      ],
+      "thumbsWebp": [
+        "img/chapter-icon-j-thumb.webp"
+      ],
+      "image": "img/chapter-icon-j.jpg",
+      "thumb": "img/chapter-icon-j-thumb.jpg",
+      "imageWebp": "img/chapter-icon-j.webp",
+      "thumbWebp": "img/chapter-icon-j-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "dark-angel-icon-a",
+      "name": "Dark Angel Icon A",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/dark-angel-icon-a.jpg"
+      ],
+      "thumbs": [
+        "img/dark-angel-icon-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/dark-angel-icon-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/dark-angel-icon-a-thumb.webp"
+      ],
+      "image": "img/dark-angel-icon-a.jpg",
+      "thumb": "img/dark-angel-icon-a-thumb.jpg",
+      "imageWebp": "img/dark-angel-icon-a.webp",
+      "thumbWebp": "img/dark-angel-icon-a-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "dark-angel-icon-b",
+      "name": "Dark Angel Icon B",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/dark-angel-icon-b.jpg"
+      ],
+      "thumbs": [
+        "img/dark-angel-icon-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/dark-angel-icon-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/dark-angel-icon-b-thumb.webp"
+      ],
+      "image": "img/dark-angel-icon-b.jpg",
+      "thumb": "img/dark-angel-icon-b-thumb.jpg",
+      "imageWebp": "img/dark-angel-icon-b.webp",
+      "thumbWebp": "img/dark-angel-icon-b-thumb.webp",
+      "qty": 4,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "dark-angel-icon-c",
+      "name": "Dark Angel Icon C",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/dark-angel-icon-c.jpg"
+      ],
+      "thumbs": [
+        "img/dark-angel-icon-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/dark-angel-icon-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/dark-angel-icon-c-thumb.webp"
+      ],
+      "image": "img/dark-angel-icon-c.jpg",
+      "thumb": "img/dark-angel-icon-c-thumb.jpg",
+      "imageWebp": "img/dark-angel-icon-c.webp",
+      "thumbWebp": "img/dark-angel-icon-c-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "dark-angel-icon-d",
+      "name": "Dark Angel Icon D",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/dark-angel-icon-d.jpg"
+      ],
+      "thumbs": [
+        "img/dark-angel-icon-d-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/dark-angel-icon-d.webp"
+      ],
+      "thumbsWebp": [
+        "img/dark-angel-icon-d-thumb.webp"
+      ],
+      "image": "img/dark-angel-icon-d.jpg",
+      "thumb": "img/dark-angel-icon-d-thumb.jpg",
+      "imageWebp": "img/dark-angel-icon-d.webp",
+      "thumbWebp": "img/dark-angel-icon-d-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
       "id": "dark-angels-deathwing-knights-1-body-4-13",
       "name": "Dark Angels Deathwing Knights 1 - Body (4/13)",
       "armourType": "Terminator",
@@ -2779,7 +3608,7 @@
         "Dark Angels - Deathwing Knights"
       ],
       "models": [
-        "Deathwing Knights"
+        "Deathwing Knight"
       ],
       "faction": "Dark Angels",
       "images": [
@@ -2811,7 +3640,7 @@
         "Dark Angels - Deathwing Knights"
       ],
       "models": [
-        "Deathwing Knights"
+        "Deathwing Knight"
       ],
       "faction": "Dark Angels",
       "images": [
@@ -2845,7 +3674,7 @@
         "Dark Angels - Deathwing Knights"
       ],
       "models": [
-        "Deathwing Knights"
+        "Deathwing Knight"
       ],
       "faction": "Dark Angels",
       "images": [
@@ -2879,7 +3708,7 @@
         "Dark Angels - Deathwing Knights"
       ],
       "models": [
-        "Deathwing Knights"
+        "Deathwing Knight"
       ],
       "faction": "Dark Angels",
       "images": [
@@ -2911,7 +3740,7 @@
         "Dark Angels - Deathwing Knights"
       ],
       "models": [
-        "Deathwing Knights"
+        "Deathwing Knight"
       ],
       "faction": "Dark Angels",
       "images": [
@@ -2945,7 +3774,7 @@
         "Dark Angels - Deathwing Knights"
       ],
       "models": [
-        "Deathwing Knights"
+        "Deathwing Knight"
       ],
       "faction": "Dark Angels",
       "images": [
@@ -2979,7 +3808,7 @@
         "Dark Angels - Deathwing Knights"
       ],
       "models": [
-        "Deathwing Knights"
+        "Deathwing Knight"
       ],
       "faction": "Dark Angels",
       "images": [
@@ -3011,7 +3840,7 @@
         "Dark Angels - Deathwing Knights"
       ],
       "models": [
-        "Deathwing Knights"
+        "Deathwing Knight"
       ],
       "faction": "Dark Angels",
       "images": [
@@ -3045,7 +3874,7 @@
         "Dark Angels - Deathwing Knights"
       ],
       "models": [
-        "Deathwing Knights"
+        "Deathwing Knight"
       ],
       "faction": "Dark Angels",
       "images": [
@@ -3079,7 +3908,7 @@
         "Dark Angels - Deathwing Knights"
       ],
       "models": [
-        "Deathwing Knights"
+        "Deathwing Knight"
       ],
       "faction": "Dark Angels",
       "images": [
@@ -3113,7 +3942,7 @@
         "Dark Angels - Deathwing Knights"
       ],
       "models": [
-        "Deathwing Knights"
+        "Deathwing Knight"
       ],
       "faction": "Dark Angels",
       "images": [
@@ -3146,7 +3975,7 @@
         "Dark Angels - Deathwing Knights"
       ],
       "models": [
-        "Deathwing Knights"
+        "Deathwing Knight"
       ],
       "faction": "Dark Angels",
       "images": [
@@ -3179,7 +4008,7 @@
         "Dark Angels - Deathwing Knights"
       ],
       "models": [
-        "Deathwing Knights"
+        "Deathwing Knight"
       ],
       "faction": "Dark Angels",
       "images": [
@@ -3211,7 +4040,7 @@
         "Dark Angels - Deathwing Knights"
       ],
       "models": [
-        "Deathwing Knights"
+        "Deathwing Knight"
       ],
       "faction": "Dark Angels",
       "images": [
@@ -3244,7 +4073,7 @@
         "Dark Angels - Deathwing Knights"
       ],
       "models": [
-        "Deathwing Knights"
+        "Deathwing Knight"
       ],
       "faction": "Dark Angels",
       "images": [
@@ -3277,7 +4106,7 @@
         "Dark Angels - Deathwing Knights"
       ],
       "models": [
-        "Deathwing Knights"
+        "Deathwing Knight"
       ],
       "faction": "Dark Angels",
       "images": [
@@ -3310,7 +4139,7 @@
         "Dark Angels - Deathwing Knights"
       ],
       "models": [
-        "Deathwing Knights"
+        "Deathwing Knight"
       ],
       "faction": "Dark Angels",
       "images": [
@@ -3342,7 +4171,7 @@
         "Dark Angels - Deathwing Knights"
       ],
       "models": [
-        "Deathwing Knights"
+        "Deathwing Knight"
       ],
       "faction": "Dark Angels",
       "images": [
@@ -3374,7 +4203,7 @@
         "Dark Angels - Deathwing Knights"
       ],
       "models": [
-        "Deathwing Knights"
+        "Deathwing Knight"
       ],
       "faction": "Dark Angels",
       "images": [
@@ -3542,7 +4371,7 @@
       "thumb": "img/dark-angels-upgrades-aggressors-shoulder-pad-a-thumb.jpg",
       "imageWebp": "img/dark-angels-upgrades-aggressors-shoulder-pad-a.webp",
       "thumbWebp": "img/dark-angels-upgrades-aggressors-shoulder-pad-a-thumb.webp",
-      "qty": 7,
+      "qty": 6,
       "keywords": [
         "Shoulder Pad"
       ]
@@ -4824,6 +5653,282 @@
       "qty": 0
     },
     {
+      "id": "door-left",
+      "name": "Door Left",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/door-left.jpg"
+      ],
+      "thumbs": [
+        "img/door-left-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/door-left.webp"
+      ],
+      "thumbsWebp": [
+        "img/door-left-thumb.webp"
+      ],
+      "image": "img/door-left.jpg",
+      "thumb": "img/door-left-thumb.jpg",
+      "imageWebp": "img/door-left.webp",
+      "thumbWebp": "img/door-left-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Vehicle"
+      ]
+    },
+    {
+      "id": "door-right",
+      "name": "Door Right",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/door-right.jpg"
+      ],
+      "thumbs": [
+        "img/door-right-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/door-right.webp"
+      ],
+      "thumbsWebp": [
+        "img/door-right-thumb.webp"
+      ],
+      "image": "img/door-right.jpg",
+      "thumb": "img/door-right-thumb.jpg",
+      "imageWebp": "img/door-right.webp",
+      "thumbWebp": "img/door-right-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Vehicle"
+      ]
+    },
+    {
+      "id": "dreadnought-plate-a",
+      "name": "Dreadnought Plate A",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/dreadnought-plate-a.jpg"
+      ],
+      "thumbs": [
+        "img/dreadnought-plate-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/dreadnought-plate-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/dreadnought-plate-a-thumb.webp"
+      ],
+      "image": "img/dreadnought-plate-a.jpg",
+      "thumb": "img/dreadnought-plate-a-thumb.jpg",
+      "imageWebp": "img/dreadnought-plate-a.webp",
+      "thumbWebp": "img/dreadnought-plate-a-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "dreadnought-plate-b",
+      "name": "Dreadnought Plate B",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/dreadnought-plate-b.jpg"
+      ],
+      "thumbs": [
+        "img/dreadnought-plate-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/dreadnought-plate-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/dreadnought-plate-b-thumb.webp"
+      ],
+      "image": "img/dreadnought-plate-b.jpg",
+      "thumb": "img/dreadnought-plate-b-thumb.jpg",
+      "imageWebp": "img/dreadnought-plate-b.webp",
+      "thumbWebp": "img/dreadnought-plate-b-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "dreadnought-plate-c",
+      "name": "Dreadnought Plate C",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/dreadnought-plate-c.jpg"
+      ],
+      "thumbs": [
+        "img/dreadnought-plate-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/dreadnought-plate-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/dreadnought-plate-c-thumb.webp"
+      ],
+      "image": "img/dreadnought-plate-c.jpg",
+      "thumb": "img/dreadnought-plate-c-thumb.jpg",
+      "imageWebp": "img/dreadnought-plate-c.webp",
+      "thumbWebp": "img/dreadnought-plate-c-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "figurehead",
+      "name": "Figurehead",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/figurehead.jpg"
+      ],
+      "thumbs": [
+        "img/figurehead-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/figurehead.webp"
+      ],
+      "thumbsWebp": [
+        "img/figurehead-thumb.webp"
+      ],
+      "image": "img/figurehead.jpg",
+      "thumb": "img/figurehead-thumb.jpg",
+      "imageWebp": "img/figurehead.webp",
+      "thumbWebp": "img/figurehead-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "flowing-parchment",
+      "name": "Flowing Parchment",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/flowing-parchment.jpg"
+      ],
+      "thumbs": [
+        "img/flowing-parchment-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/flowing-parchment.webp"
+      ],
+      "thumbsWebp": [
+        "img/flowing-parchment-thumb.webp"
+      ],
+      "image": "img/flowing-parchment.jpg",
+      "thumb": "img/flowing-parchment-thumb.jpg",
+      "imageWebp": "img/flowing-parchment.webp",
+      "thumbWebp": "img/flowing-parchment-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Accessory"
+      ]
+    },
+    {
+      "id": "front-missile-rack-left",
+      "name": "Front Missile Rack Left",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/front-missile-rack-left.jpg"
+      ],
+      "thumbs": [
+        "img/front-missile-rack-left-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/front-missile-rack-left.webp"
+      ],
+      "thumbsWebp": [
+        "img/front-missile-rack-left-thumb.webp"
+      ],
+      "image": "img/front-missile-rack-left.jpg",
+      "thumb": "img/front-missile-rack-left-thumb.jpg",
+      "imageWebp": "img/front-missile-rack-left.webp",
+      "thumbWebp": "img/front-missile-rack-left-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Weapon",
+        "Missile Launcher"
+      ]
+    },
+    {
+      "id": "front-missile-rack-right",
+      "name": "Front Missile Rack Right",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/front-missile-rack-right.jpg"
+      ],
+      "thumbs": [
+        "img/front-missile-rack-right-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/front-missile-rack-right.webp"
+      ],
+      "thumbsWebp": [
+        "img/front-missile-rack-right-thumb.webp"
+      ],
+      "image": "img/front-missile-rack-right.jpg",
+      "thumb": "img/front-missile-rack-right-thumb.jpg",
+      "imageWebp": "img/front-missile-rack-right.webp",
+      "thumbWebp": "img/front-missile-rack-right-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Weapon",
+        "Missile Launcher"
+      ]
+    },
+    {
       "id": "grenades-launcher-bolft-rifle",
       "name": "Grenades Launcher & Bolft Rifle",
       "armourType": "Tacticus",
@@ -4857,6 +5962,126 @@
         "Bolt Rifle",
         "Grenade Launcher",
         "Grenade"
+      ]
+    },
+    {
+      "id": "grill-left",
+      "name": "Grill Left",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/grill-left.jpg"
+      ],
+      "thumbs": [
+        "img/grill-left-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/grill-left.webp"
+      ],
+      "thumbsWebp": [
+        "img/grill-left-thumb.webp"
+      ],
+      "image": "img/grill-left.jpg",
+      "thumb": "img/grill-left-thumb.jpg",
+      "imageWebp": "img/grill-left.webp",
+      "thumbWebp": "img/grill-left-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Vehicle"
+      ]
+    },
+    {
+      "id": "grill-right",
+      "name": "Grill Right",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/grill-right.jpg"
+      ],
+      "thumbs": [
+        "img/grill-right-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/grill-right.webp"
+      ],
+      "thumbsWebp": [
+        "img/grill-right-thumb.webp"
+      ],
+      "image": "img/grill-right.jpg",
+      "thumb": "img/grill-right-thumb.jpg",
+      "imageWebp": "img/grill-right.webp",
+      "thumbWebp": "img/grill-right-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Vehicle"
+      ]
+    },
+    {
+      "id": "hanging-parchment-a",
+      "name": "Hanging Parchment A",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/hanging-parchment-a.jpg"
+      ],
+      "thumbs": [
+        "img/hanging-parchment-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/hanging-parchment-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/hanging-parchment-a-thumb.webp"
+      ],
+      "image": "img/hanging-parchment-a.jpg",
+      "thumb": "img/hanging-parchment-a-thumb.jpg",
+      "imageWebp": "img/hanging-parchment-a.webp",
+      "thumbWebp": "img/hanging-parchment-a-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Accessory"
+      ]
+    },
+    {
+      "id": "hanging-parchment-b",
+      "name": "Hanging Parchment B",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/hanging-parchment-b.jpg"
+      ],
+      "thumbs": [
+        "img/hanging-parchment-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/hanging-parchment-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/hanging-parchment-b-thumb.webp"
+      ],
+      "image": "img/hanging-parchment-b.jpg",
+      "thumb": "img/hanging-parchment-b-thumb.jpg",
+      "imageWebp": "img/hanging-parchment-b.webp",
+      "thumbWebp": "img/hanging-parchment-b-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Accessory"
       ]
     },
     {
@@ -5093,6 +6318,68 @@
       ]
     },
     {
+      "id": "heavy-bolter-a",
+      "name": "Heavy Bolter A",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/heavy-bolter-a.jpg"
+      ],
+      "thumbs": [
+        "img/heavy-bolter-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/heavy-bolter-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/heavy-bolter-a-thumb.webp"
+      ],
+      "image": "img/heavy-bolter-a.jpg",
+      "thumb": "img/heavy-bolter-a-thumb.jpg",
+      "imageWebp": "img/heavy-bolter-a.webp",
+      "thumbWebp": "img/heavy-bolter-a-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Weapon",
+        "Heavy Bolter"
+      ]
+    },
+    {
+      "id": "heavy-bolter-b",
+      "name": "Heavy Bolter B",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/heavy-bolter-b.jpg"
+      ],
+      "thumbs": [
+        "img/heavy-bolter-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/heavy-bolter-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/heavy-bolter-b-thumb.webp"
+      ],
+      "image": "img/heavy-bolter-b.jpg",
+      "thumb": "img/heavy-bolter-b-thumb.jpg",
+      "imageWebp": "img/heavy-bolter-b.webp",
+      "thumbWebp": "img/heavy-bolter-b-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Weapon",
+        "Heavy Bolter"
+      ]
+    },
+    {
       "id": "holster-a",
       "name": "Holster A",
       "armourType": "Tacticus",
@@ -5189,6 +6476,36 @@
       ]
     },
     {
+      "id": "hooded-head",
+      "name": "Hooded Head",
+      "armourType": "Tacticus",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/hooded-head.jpg"
+      ],
+      "thumbs": [
+        "img/hooded-head-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/hooded-head.webp"
+      ],
+      "thumbsWebp": [
+        "img/hooded-head-thumb.webp"
+      ],
+      "image": "img/hooded-head.jpg",
+      "thumb": "img/hooded-head-thumb.jpg",
+      "imageWebp": "img/hooded-head.webp",
+      "thumbWebp": "img/hooded-head-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Head"
+      ]
+    },
+    {
       "id": "horus-heresy-mkiv-assault-squad-heads",
       "name": "Horus Heresy MkIV Assault Squad Heads",
       "armourType": null,
@@ -5244,6 +6561,68 @@
       "keywords": [
         "Head",
         "Helmet"
+      ]
+    },
+    {
+      "id": "icon-a",
+      "name": "Icon A",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/icon-a.jpg"
+      ],
+      "thumbs": [
+        "img/icon-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/icon-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/icon-a-thumb.webp"
+      ],
+      "image": "img/icon-a.jpg",
+      "thumb": "img/icon-a-thumb.jpg",
+      "imageWebp": "img/icon-a.webp",
+      "thumbWebp": "img/icon-a-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "icon-b",
+      "name": "Icon B",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/icon-b.jpg"
+      ],
+      "thumbs": [
+        "img/icon-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/icon-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/icon-b-thumb.webp"
+      ],
+      "image": "img/icon-b.jpg",
+      "thumb": "img/icon-b-thumb.jpg",
+      "imageWebp": "img/icon-b.webp",
+      "thumbWebp": "img/icon-b-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
       ]
     },
     {
@@ -6651,6 +8030,68 @@
       ]
     },
     {
+      "id": "master-s-tome",
+      "name": "Master's Tome",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/master-s-tome.jpg"
+      ],
+      "thumbs": [
+        "img/master-s-tome-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/master-s-tome.webp"
+      ],
+      "thumbsWebp": [
+        "img/master-s-tome-thumb.webp"
+      ],
+      "image": "img/master-s-tome.jpg",
+      "thumb": "img/master-s-tome-thumb.jpg",
+      "imageWebp": "img/master-s-tome.webp",
+      "thumbWebp": "img/master-s-tome-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Accessory"
+      ]
+    },
+    {
+      "id": "missile-pod",
+      "name": "Missile Pod",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/missile-pod.jpg"
+      ],
+      "thumbs": [
+        "img/missile-pod-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/missile-pod.webp"
+      ],
+      "thumbsWebp": [
+        "img/missile-pod-thumb.webp"
+      ],
+      "image": "img/missile-pod.jpg",
+      "thumb": "img/missile-pod-thumb.jpg",
+      "imageWebp": "img/missile-pod.webp",
+      "thumbWebp": "img/missile-pod-thumb.webp",
+      "qty": 4,
+      "keywords": [
+        "Weapon",
+        "Missile Launcher",
+        "Missiles"
+      ]
+    },
+    {
       "id": "neo-volkite-pistol",
       "name": "Neo Volkite Pistol",
       "armourType": "Tacticus",
@@ -6681,6 +8122,37 @@
       "keywords": [
         "Weapon",
         "Neo-Volkite Pistol"
+      ]
+    },
+    {
+      "id": "pilot-scope",
+      "name": "Pilot Scope",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/pilot-scope.jpg"
+      ],
+      "thumbs": [
+        "img/pilot-scope-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/pilot-scope.webp"
+      ],
+      "thumbsWebp": [
+        "img/pilot-scope-thumb.webp"
+      ],
+      "image": "img/pilot-scope.jpg",
+      "thumb": "img/pilot-scope-thumb.jpg",
+      "imageWebp": "img/pilot-scope.webp",
+      "thumbWebp": "img/pilot-scope-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
       ]
     },
     {
@@ -6779,6 +8251,68 @@
       "qty": 1,
       "keywords": [
         "Right Arm",
+        "Weapon",
+        "Power Sword"
+      ]
+    },
+    {
+      "id": "power-sword-arm-a",
+      "name": "Power Sword Arm A",
+      "armourType": "Tacticus",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/power-sword-arm-a.jpg"
+      ],
+      "thumbs": [
+        "img/power-sword-arm-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/power-sword-arm-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/power-sword-arm-a-thumb.webp"
+      ],
+      "image": "img/power-sword-arm-a.jpg",
+      "thumb": "img/power-sword-arm-a-thumb.jpg",
+      "imageWebp": "img/power-sword-arm-a.webp",
+      "thumbWebp": "img/power-sword-arm-a-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Weapon",
+        "Power Sword"
+      ]
+    },
+    {
+      "id": "power-sword-arm-b",
+      "name": "Power Sword Arm B",
+      "armourType": "Tacticus",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/power-sword-arm-b.jpg"
+      ],
+      "thumbs": [
+        "img/power-sword-arm-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/power-sword-arm-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/power-sword-arm-b-thumb.webp"
+      ],
+      "image": "img/power-sword-arm-b.jpg",
+      "thumb": "img/power-sword-arm-b-thumb.jpg",
+      "imageWebp": "img/power-sword-arm-b.webp",
+      "thumbWebp": "img/power-sword-arm-b-thumb.webp",
+      "qty": 1,
+      "keywords": [
         "Weapon",
         "Power Sword"
       ]
@@ -8264,6 +9798,437 @@
       ]
     },
     {
+      "id": "purity-seal-a",
+      "name": "Purity Seal A",
+      "armourType": "Tacticus",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/purity-seal-a.jpg"
+      ],
+      "thumbs": [
+        "img/purity-seal-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/purity-seal-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/purity-seal-a-thumb.webp"
+      ],
+      "image": "img/purity-seal-a.jpg",
+      "thumb": "img/purity-seal-a-thumb.jpg",
+      "imageWebp": "img/purity-seal-a.webp",
+      "thumbWebp": "img/purity-seal-a-thumb.webp",
+      "qty": 1,
+      "keywords": [
+        "Purity Seal",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "purity-seal-b",
+      "name": "Purity Seal B",
+      "armourType": "Tacticus",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/purity-seal-b.jpg"
+      ],
+      "thumbs": [
+        "img/purity-seal-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/purity-seal-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/purity-seal-b-thumb.webp"
+      ],
+      "image": "img/purity-seal-b.jpg",
+      "thumb": "img/purity-seal-b-thumb.jpg",
+      "imageWebp": "img/purity-seal-b.webp",
+      "thumbWebp": "img/purity-seal-b-thumb.webp",
+      "qty": 1,
+      "keywords": [
+        "Purity Seal",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "purity-seal-c",
+      "name": "Purity Seal C",
+      "armourType": "Tacticus",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/purity-seal-c.jpg"
+      ],
+      "thumbs": [
+        "img/purity-seal-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/purity-seal-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/purity-seal-c-thumb.webp"
+      ],
+      "image": "img/purity-seal-c.jpg",
+      "thumb": "img/purity-seal-c-thumb.jpg",
+      "imageWebp": "img/purity-seal-c.webp",
+      "thumbWebp": "img/purity-seal-c-thumb.webp",
+      "qty": 1,
+      "keywords": [
+        "Purity Seal",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "purity-seal-d",
+      "name": "Purity Seal D",
+      "armourType": "Tacticus",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/purity-seal-d.jpg"
+      ],
+      "thumbs": [
+        "img/purity-seal-d-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/purity-seal-d.webp"
+      ],
+      "thumbsWebp": [
+        "img/purity-seal-d-thumb.webp"
+      ],
+      "image": "img/purity-seal-d.jpg",
+      "thumb": "img/purity-seal-d-thumb.jpg",
+      "imageWebp": "img/purity-seal-d.webp",
+      "thumbWebp": "img/purity-seal-d-thumb.webp",
+      "qty": 1,
+      "keywords": [
+        "Purity Seal",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "purity-seal-e",
+      "name": "Purity Seal E",
+      "armourType": "Tacticus",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/purity-seal-e.jpg"
+      ],
+      "thumbs": [
+        "img/purity-seal-e-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/purity-seal-e.webp"
+      ],
+      "thumbsWebp": [
+        "img/purity-seal-e-thumb.webp"
+      ],
+      "image": "img/purity-seal-e.jpg",
+      "thumb": "img/purity-seal-e-thumb.jpg",
+      "imageWebp": "img/purity-seal-e.webp",
+      "thumbWebp": "img/purity-seal-e-thumb.webp",
+      "qty": 1,
+      "keywords": [
+        "Purity Seal",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "purity-seal-f",
+      "name": "Purity Seal F",
+      "armourType": "Tacticus",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/purity-seal-f.jpg"
+      ],
+      "thumbs": [
+        "img/purity-seal-f-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/purity-seal-f.webp"
+      ],
+      "thumbsWebp": [
+        "img/purity-seal-f-thumb.webp"
+      ],
+      "image": "img/purity-seal-f.jpg",
+      "thumb": "img/purity-seal-f-thumb.jpg",
+      "imageWebp": "img/purity-seal-f.webp",
+      "thumbWebp": "img/purity-seal-f-thumb.webp",
+      "qty": 1,
+      "keywords": [
+        "Purity Seal",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "ravenwing-head-a",
+      "name": "Ravenwing Head A",
+      "armourType": "Tacticus",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/ravenwing-head-a.jpg"
+      ],
+      "thumbs": [
+        "img/ravenwing-head-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/ravenwing-head-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/ravenwing-head-a-thumb.webp"
+      ],
+      "image": "img/ravenwing-head-a.jpg",
+      "thumb": "img/ravenwing-head-a-thumb.jpg",
+      "imageWebp": "img/ravenwing-head-a.webp",
+      "thumbWebp": "img/ravenwing-head-a-thumb.webp",
+      "qty": 1,
+      "keywords": [
+        "Head",
+        "Helmet"
+      ]
+    },
+    {
+      "id": "ravenwing-head-b",
+      "name": "Ravenwing Head B",
+      "armourType": "Tacticus",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/ravenwing-head-b.jpg"
+      ],
+      "thumbs": [
+        "img/ravenwing-head-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/ravenwing-head-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/ravenwing-head-b-thumb.webp"
+      ],
+      "image": "img/ravenwing-head-b.jpg",
+      "thumb": "img/ravenwing-head-b-thumb.jpg",
+      "imageWebp": "img/ravenwing-head-b.webp",
+      "thumbWebp": "img/ravenwing-head-b-thumb.webp",
+      "qty": 1,
+      "keywords": [
+        "Head",
+        "Helmet"
+      ]
+    },
+    {
+      "id": "ravenwing-head-c",
+      "name": "Ravenwing Head C",
+      "armourType": "Tacticus",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/ravenwing-head-c.jpg"
+      ],
+      "thumbs": [
+        "img/ravenwing-head-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/ravenwing-head-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/ravenwing-head-c-thumb.webp"
+      ],
+      "image": "img/ravenwing-head-c.jpg",
+      "thumb": "img/ravenwing-head-c-thumb.jpg",
+      "imageWebp": "img/ravenwing-head-c.webp",
+      "thumbWebp": "img/ravenwing-head-c-thumb.webp",
+      "qty": 1,
+      "keywords": [
+        "Head",
+        "Helmet"
+      ]
+    },
+    {
+      "id": "ravenwing-shoulder-pad-a",
+      "name": "Ravenwing Shoulder Pad A",
+      "armourType": "Tacticus",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/ravenwing-shoulder-pad-a.jpg"
+      ],
+      "thumbs": [
+        "img/ravenwing-shoulder-pad-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/ravenwing-shoulder-pad-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/ravenwing-shoulder-pad-a-thumb.webp"
+      ],
+      "image": "img/ravenwing-shoulder-pad-a.jpg",
+      "thumb": "img/ravenwing-shoulder-pad-a-thumb.jpg",
+      "imageWebp": "img/ravenwing-shoulder-pad-a.webp",
+      "thumbWebp": "img/ravenwing-shoulder-pad-a-thumb.webp",
+      "qty": 1,
+      "keywords": [
+        "Shoulder Pad"
+      ]
+    },
+    {
+      "id": "ravenwing-shoulder-pad-b",
+      "name": "Ravenwing Shoulder Pad B",
+      "armourType": "Tacticus",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/ravenwing-shoulder-pad-b.jpg"
+      ],
+      "thumbs": [
+        "img/ravenwing-shoulder-pad-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/ravenwing-shoulder-pad-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/ravenwing-shoulder-pad-b-thumb.webp"
+      ],
+      "image": "img/ravenwing-shoulder-pad-b.jpg",
+      "thumb": "img/ravenwing-shoulder-pad-b-thumb.jpg",
+      "imageWebp": "img/ravenwing-shoulder-pad-b.webp",
+      "thumbWebp": "img/ravenwing-shoulder-pad-b-thumb.webp",
+      "qty": 6,
+      "keywords": [
+        "Shoulder Pad"
+      ]
+    },
+    {
+      "id": "ravenwing-shoulder-pad-c",
+      "name": "Ravenwing Shoulder Pad C",
+      "armourType": "Tacticus",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/ravenwing-shoulder-pad-c.jpg"
+      ],
+      "thumbs": [
+        "img/ravenwing-shoulder-pad-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/ravenwing-shoulder-pad-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/ravenwing-shoulder-pad-c-thumb.webp"
+      ],
+      "image": "img/ravenwing-shoulder-pad-c.jpg",
+      "thumb": "img/ravenwing-shoulder-pad-c-thumb.jpg",
+      "imageWebp": "img/ravenwing-shoulder-pad-c.webp",
+      "thumbWebp": "img/ravenwing-shoulder-pad-c-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Shoulder Pad"
+      ]
+    },
+    {
+      "id": "rear-missile-rack-left",
+      "name": "Rear Missile Rack Left",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/rear-missile-rack-left.jpg"
+      ],
+      "thumbs": [
+        "img/rear-missile-rack-left-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/rear-missile-rack-left.webp"
+      ],
+      "thumbsWebp": [
+        "img/rear-missile-rack-left-thumb.webp"
+      ],
+      "image": "img/rear-missile-rack-left.jpg",
+      "thumb": "img/rear-missile-rack-left-thumb.jpg",
+      "imageWebp": "img/rear-missile-rack-left.webp",
+      "thumbWebp": "img/rear-missile-rack-left-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Weapon",
+        "Missile Launcher"
+      ]
+    },
+    {
+      "id": "rear-missile-rack-right",
+      "name": "Rear Missile Rack Right",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/rear-missile-rack-right.jpg"
+      ],
+      "thumbs": [
+        "img/rear-missile-rack-right-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/rear-missile-rack-right.webp"
+      ],
+      "thumbsWebp": [
+        "img/rear-missile-rack-right-thumb.webp"
+      ],
+      "image": "img/rear-missile-rack-right.jpg",
+      "thumb": "img/rear-missile-rack-right-thumb.jpg",
+      "imageWebp": "img/rear-missile-rack-right.webp",
+      "thumbWebp": "img/rear-missile-rack-right-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Weapon",
+        "Missile Launcher"
+      ]
+    },
+    {
       "id": "right-arm-a",
       "name": "Right Arm A",
       "armourType": "Tacticus",
@@ -8456,6 +10421,130 @@
       ]
     },
     {
+      "id": "robed-legs-a",
+      "name": "Robed Legs A",
+      "armourType": "Tacticus",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/robed-legs-a.jpg"
+      ],
+      "thumbs": [
+        "img/robed-legs-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/robed-legs-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/robed-legs-a-thumb.webp"
+      ],
+      "image": "img/robed-legs-a.jpg",
+      "thumb": "img/robed-legs-a-thumb.jpg",
+      "imageWebp": "img/robed-legs-a.webp",
+      "thumbWebp": "img/robed-legs-a-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Legs",
+        "Cloak"
+      ]
+    },
+    {
+      "id": "robed-legs-b",
+      "name": "Robed Legs B",
+      "armourType": "Tacticus",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/robed-legs-b.jpg"
+      ],
+      "thumbs": [
+        "img/robed-legs-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/robed-legs-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/robed-legs-b-thumb.webp"
+      ],
+      "image": "img/robed-legs-b.jpg",
+      "thumb": "img/robed-legs-b-thumb.jpg",
+      "imageWebp": "img/robed-legs-b.webp",
+      "thumbWebp": "img/robed-legs-b-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Legs",
+        "Cloak"
+      ]
+    },
+    {
+      "id": "satchel-a",
+      "name": "Satchel A",
+      "armourType": "Tacticus",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/satchel-a.jpg"
+      ],
+      "thumbs": [
+        "img/satchel-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/satchel-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/satchel-a-thumb.webp"
+      ],
+      "image": "img/satchel-a.jpg",
+      "thumb": "img/satchel-a-thumb.jpg",
+      "imageWebp": "img/satchel-a.webp",
+      "thumbWebp": "img/satchel-a-thumb.webp",
+      "qty": 1,
+      "keywords": [
+        "Pouch",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "satchel-b",
+      "name": "Satchel B",
+      "armourType": "Tacticus",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/satchel-b.jpg"
+      ],
+      "thumbs": [
+        "img/satchel-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/satchel-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/satchel-b-thumb.webp"
+      ],
+      "image": "img/satchel-b.jpg",
+      "thumb": "img/satchel-b-thumb.jpg",
+      "imageWebp": "img/satchel-b.webp",
+      "thumbWebp": "img/satchel-b-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Pouch",
+        "Accessory"
+      ]
+    },
+    {
       "id": "scabbard",
       "name": "Scabbard",
       "armourType": "Tacticus",
@@ -8484,6 +10573,68 @@
       "thumbWebp": "img/scabbard-thumb.webp",
       "qty": 2,
       "keywords": [
+        "Accessory"
+      ]
+    },
+    {
+      "id": "scanner-array",
+      "name": "Scanner Array",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/scanner-array.jpg"
+      ],
+      "thumbs": [
+        "img/scanner-array-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/scanner-array.webp"
+      ],
+      "thumbsWebp": [
+        "img/scanner-array-thumb.webp"
+      ],
+      "image": "img/scanner-array.jpg",
+      "thumb": "img/scanner-array-thumb.jpg",
+      "imageWebp": "img/scanner-array.webp",
+      "thumbWebp": "img/scanner-array-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "sensor-probe",
+      "name": "Sensor Probe",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/sensor-probe.jpg"
+      ],
+      "thumbs": [
+        "img/sensor-probe-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/sensor-probe.webp"
+      ],
+      "thumbsWebp": [
+        "img/sensor-probe-thumb.webp"
+      ],
+      "image": "img/sensor-probe.jpg",
+      "thumb": "img/sensor-probe-thumb.jpg",
+      "imageWebp": "img/sensor-probe.webp",
+      "thumbWebp": "img/sensor-probe-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Vehicle",
         "Accessory"
       ]
     },
@@ -10131,6 +12282,37 @@
       ]
     },
     {
+      "id": "spotlight",
+      "name": "Spotlight",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/spotlight.jpg"
+      ],
+      "thumbs": [
+        "img/spotlight-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/spotlight.webp"
+      ],
+      "thumbsWebp": [
+        "img/spotlight-thumb.webp"
+      ],
+      "image": "img/spotlight.jpg",
+      "thumb": "img/spotlight-thumb.jpg",
+      "imageWebp": "img/spotlight.webp",
+      "thumbWebp": "img/spotlight-thumb.webp",
+      "qty": 4,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
       "id": "stalker-bolt-rifle-chamber",
       "name": "Stalker Bolt Rifle Chamber",
       "armourType": "Tacticus",
@@ -10161,6 +12343,99 @@
       "keywords": [
         "Weapon",
         "Stalker Bolt Rifle"
+      ]
+    },
+    {
+      "id": "stowage-a",
+      "name": "Stowage A",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/stowage-a.jpg"
+      ],
+      "thumbs": [
+        "img/stowage-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/stowage-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/stowage-a-thumb.webp"
+      ],
+      "image": "img/stowage-a.jpg",
+      "thumb": "img/stowage-a-thumb.jpg",
+      "imageWebp": "img/stowage-a.webp",
+      "thumbWebp": "img/stowage-a-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "stowage-b",
+      "name": "Stowage B",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/stowage-b.jpg"
+      ],
+      "thumbs": [
+        "img/stowage-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/stowage-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/stowage-b-thumb.webp"
+      ],
+      "image": "img/stowage-b.jpg",
+      "thumb": "img/stowage-b-thumb.jpg",
+      "imageWebp": "img/stowage-b.webp",
+      "thumbWebp": "img/stowage-b-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "stowage-c",
+      "name": "Stowage C",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/stowage-c.jpg"
+      ],
+      "thumbs": [
+        "img/stowage-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/stowage-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/stowage-c-thumb.webp"
+      ],
+      "image": "img/stowage-c.jpg",
+      "thumb": "img/stowage-c-thumb.jpg",
+      "imageWebp": "img/stowage-c.webp",
+      "thumbWebp": "img/stowage-c-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
       ]
     },
     {
@@ -10214,6 +12489,126 @@
       "qty": 1,
       "keywords": [
         "Shield"
+      ]
+    },
+    {
+      "id": "torso-a",
+      "name": "Torso A",
+      "armourType": "Tacticus",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/torso-a.jpg"
+      ],
+      "thumbs": [
+        "img/torso-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/torso-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/torso-a-thumb.webp"
+      ],
+      "image": "img/torso-a.jpg",
+      "thumb": "img/torso-a-thumb.jpg",
+      "imageWebp": "img/torso-a.webp",
+      "thumbWebp": "img/torso-a-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Torso"
+      ]
+    },
+    {
+      "id": "torso-b",
+      "name": "Torso B",
+      "armourType": "Tacticus",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/torso-b.jpg"
+      ],
+      "thumbs": [
+        "img/torso-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/torso-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/torso-b-thumb.webp"
+      ],
+      "image": "img/torso-b.jpg",
+      "thumb": "img/torso-b-thumb.jpg",
+      "imageWebp": "img/torso-b.webp",
+      "thumbWebp": "img/torso-b-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Torso"
+      ]
+    },
+    {
+      "id": "torso-c",
+      "name": "Torso C",
+      "armourType": "Tacticus",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/torso-c.jpg"
+      ],
+      "thumbs": [
+        "img/torso-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/torso-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/torso-c-thumb.webp"
+      ],
+      "image": "img/torso-c.jpg",
+      "thumb": "img/torso-c-thumb.jpg",
+      "imageWebp": "img/torso-c.webp",
+      "thumbWebp": "img/torso-c-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Torso"
+      ]
+    },
+    {
+      "id": "torso-rear",
+      "name": "Torso Rear",
+      "armourType": "Tacticus",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/torso-rear.jpg"
+      ],
+      "thumbs": [
+        "img/torso-rear-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/torso-rear.webp"
+      ],
+      "thumbsWebp": [
+        "img/torso-rear-thumb.webp"
+      ],
+      "image": "img/torso-rear.jpg",
+      "thumb": "img/torso-rear-thumb.jpg",
+      "imageWebp": "img/torso-rear.webp",
+      "thumbWebp": "img/torso-rear-thumb.webp",
+      "qty": 2,
+      "keywords": [
+        "Torso"
       ]
     },
     {
@@ -10986,6 +13381,37 @@
       "imageWebp": null,
       "thumbWebp": null,
       "qty": 0,
+      "keywords": [
+        "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "weapon-mount",
+      "name": "Weapon Mount",
+      "armourType": "Vehicle",
+      "kits": [
+        "Ravenwing - Upgrade Sprue (2007)"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/weapon-mount.jpg"
+      ],
+      "thumbs": [
+        "img/weapon-mount-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/weapon-mount.webp"
+      ],
+      "thumbsWebp": [
+        "img/weapon-mount-thumb.webp"
+      ],
+      "image": "img/weapon-mount.jpg",
+      "thumb": "img/weapon-mount-thumb.jpg",
+      "imageWebp": "img/weapon-mount.webp",
+      "thumbWebp": "img/weapon-mount-thumb.webp",
+      "qty": 4,
       "keywords": [
         "Vehicle",
         "Accessory"
