@@ -56,6 +56,13 @@
         return html;
     }
 
+    // Hide only an explicit numeric quantity of 0. A missing or blank
+    // qty stays visible: the sync omits the field when Notion Qty is
+    // blank, and blank is not used to mean zero.
+    function isInStock(bit) {
+        return typeof bit.qty !== "number" || bit.qty !== 0;
+    }
+
     function escapeRegExp(value) {
         return String(value).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     }
@@ -83,6 +90,7 @@
     function filtered() {
         const q = state.query.trim().toLowerCase();
         const bits = state.bits.filter(function (bit) {
+            if (!isInStock(bit)) return false;
             if (state.armourType && (bit.armourType || "Unspecified") !== state.armourType) return false;
             if (state.faction && bit.faction !== state.faction) return false;
             if (state.kit && (bit.kits || []).indexOf(state.kit) === -1) return false;
@@ -170,7 +178,7 @@
 
     function openLightbox(id) {
         const bit = state.bits.find(function (item) { return item.id === id; });
-        if (!bit) return;
+        if (!bit || !isInStock(bit)) return;
         state.openId = id;
         lightboxArt.innerHTML = artTag(bit, "full");
         lightboxTitle.textContent = bit.name;
@@ -297,7 +305,8 @@
             return res.json();
         })
         .then(function (data) {
-            state.bits = data.bits || data.results || data || [];
+            const all = data.bits || data.results || data || [];
+            state.bits = (Array.isArray(all) ? all : []).filter(isInStock);
             renderFilters();
             renderGrid();
             const hash = decodeURIComponent((location.hash || "").replace(/^#bit=/, ""));

@@ -45,7 +45,9 @@ Bits (source database):
   Model (relation)          INCLUDE  resolved model name(s) only;
                                      Faction from the model catalog
   Euro (number)             EXCLUDE  (price)
-  Qty (number)              INCLUDE  as qty (integer); omitted if blank
+  Qty (number)              INCLUDE  as qty (integer); omitted if blank.
+                                     Rows with qty 0 stay in bits.json;
+                                     the Apothecarion page hides them.
   Keywords (multi_select)   INCLUDE  as keywords (option names, Notion order)
   Bitz Box Code (text)      EXCLUDE  (private storage location)
   url (system)              EXCLUDE  (private Notion page links)
