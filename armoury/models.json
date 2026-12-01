@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-22T18:21:35+10:00",
+  "updatedAt": "2026-12-01T23:48:34+10:00",
   "source": "My Individual Models",
-  "count": 51,
+  "count": 84,
   "models": [
     {
       "id": "azrael-002",
@@ -32,6 +32,49 @@
       "thumb": "img/azrael-002-thumb.jpg",
       "imageWebp": "img/azrael-002.webp",
       "thumbWebp": "img/azrael-002-thumb.webp"
+    },
+    {
+      "id": "belial-001",
+      "name": "Belial-001",
+      "unit": "Belial",
+      "faction": "Dark Angels",
+      "status": "NIB (New in Box)",
+      "kit": "Dark Angels - Belial, Grand Master of the Deathwing",
+      "squad": "Belial (1)",
+      "wargear": [],
+      "type": "Infantry",
+      "baseSize": "50mm",
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Epic Hero",
+        "Imperium",
+        "Deathwing",
+        "Terminator",
+        "Captain",
+        "Belial"
+      ],
+      "created": null,
+      "images": [
+        "img/belial-001.jpg",
+        "img/belial-001-2.jpg"
+      ],
+      "thumbs": [
+        "img/belial-001-thumb.jpg",
+        "img/belial-001-2-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/belial-001.webp",
+        "img/belial-001-2.webp"
+      ],
+      "thumbsWebp": [
+        "img/belial-001-thumb.webp",
+        "img/belial-001-2-thumb.webp"
+      ],
+      "image": "img/belial-001.jpg",
+      "thumb": "img/belial-001-thumb.jpg",
+      "imageWebp": "img/belial-001.webp",
+      "thumbWebp": "img/belial-001-thumb.webp"
     },
     {
       "id": "belial-002",
@@ -439,6 +482,280 @@
       "thumbWebp": "img/gvc-002-thumb.webp"
     },
     {
+      "id": "tca-001",
+      "name": "TCA-001",
+      "unit": "Captain in Terminator Armour",
+      "faction": "Adeptus Astartes",
+      "status": "Painted",
+      "kit": "Leviathan 10th Edition 40k Starter Box",
+      "squad": "Captain in Terminator Armour (1)",
+      "wargear": [
+        "Relic Weapon",
+        "Storm Bolter"
+      ],
+      "type": "Infantry",
+      "baseSize": "50mm",
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Imperium",
+        "Terminator",
+        "Captain"
+      ],
+      "created": null,
+      "images": [
+        "img/tca-001.jpg"
+      ],
+      "thumbs": [
+        "img/tca-001-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/tca-001.webp"
+      ],
+      "thumbsWebp": [
+        "img/tca-001-thumb.webp"
+      ],
+      "image": "img/tca-001.jpg",
+      "thumb": "img/tca-001-thumb.jpg",
+      "imageWebp": "img/tca-001.webp",
+      "thumbWebp": "img/tca-001-thumb.webp"
+    },
+    {
+      "id": "tch-001",
+      "name": "TCH-001",
+      "unit": "Chaplain in Terminator Armour",
+      "faction": "Adeptus Astartes",
+      "status": "Painted",
+      "kit": "Space Marines - Chaplain in Terminator Armour",
+      "squad": "Chaplain in Terminator Armour (1)",
+      "wargear": [],
+      "type": "Infantry",
+      "baseSize": "40mm",
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Imperium",
+        "Terminator",
+        "Chaplain"
+      ],
+      "created": null,
+      "images": [
+        "img/tch-001.jpg",
+        "img/tch-001-2.jpg"
+      ],
+      "thumbs": [
+        "img/tch-001-thumb.jpg",
+        "img/tch-001-2-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/tch-001.webp",
+        "img/tch-001-2.webp"
+      ],
+      "thumbsWebp": [
+        "img/tch-001-thumb.webp",
+        "img/tch-001-2-thumb.webp"
+      ],
+      "image": "img/tch-001.jpg",
+      "thumb": "img/tch-001-thumb.jpg",
+      "imageWebp": "img/tch-001.webp",
+      "thumbWebp": "img/tch-001-thumb.webp"
+    },
+    {
+      "id": "dwk-001",
+      "name": "DWK-001",
+      "unit": "Deathwing Knight",
+      "faction": "Dark Angels",
+      "status": "Painted",
+      "kit": "Dark Angels - Deathwing Knights",
+      "squad": "Deathwing Knights (1)",
+      "wargear": [
+        "Power Weapon",
+        "Storm Shield"
+      ],
+      "type": "Infantry",
+      "baseSize": "40mm",
+      "keywords": [
+        "Infantry",
+        "Imperium",
+        "Terminator",
+        "Deathwing",
+        "Deathwing Knights"
+      ],
+      "created": null,
+      "images": [
+        "img/dwk-001.jpg"
+      ],
+      "thumbs": [
+        "img/dwk-001-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/dwk-001.webp"
+      ],
+      "thumbsWebp": [
+        "img/dwk-001-thumb.webp"
+      ],
+      "image": "img/dwk-001.jpg",
+      "thumb": "img/dwk-001-thumb.jpg",
+      "imageWebp": "img/dwk-001.webp",
+      "thumbWebp": "img/dwk-001-thumb.webp"
+    },
+    {
+      "id": "dwk-002",
+      "name": "DWK-002",
+      "unit": "Deathwing Knight",
+      "faction": "Dark Angels",
+      "status": "Painted",
+      "kit": "Dark Angels - Deathwing Knights",
+      "squad": "Deathwing Knights (1)",
+      "wargear": [
+        "Power Weapon",
+        "Storm Shield"
+      ],
+      "type": "Infantry",
+      "baseSize": "40mm",
+      "keywords": [
+        "Infantry",
+        "Imperium",
+        "Terminator",
+        "Deathwing",
+        "Deathwing Knights"
+      ],
+      "created": null,
+      "images": [
+        "img/dwk-002.jpg"
+      ],
+      "thumbs": [
+        "img/dwk-002-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/dwk-002.webp"
+      ],
+      "thumbsWebp": [
+        "img/dwk-002-thumb.webp"
+      ],
+      "image": "img/dwk-002.jpg",
+      "thumb": "img/dwk-002-thumb.jpg",
+      "imageWebp": "img/dwk-002.webp",
+      "thumbWebp": "img/dwk-002-thumb.webp"
+    },
+    {
+      "id": "dwk-003",
+      "name": "DWK-003",
+      "unit": "Deathwing Knight",
+      "faction": "Dark Angels",
+      "status": "Painted",
+      "kit": "Dark Angels - Deathwing Knights",
+      "squad": "Deathwing Knights (1)",
+      "wargear": [
+        "Power Weapon",
+        "Storm Shield"
+      ],
+      "type": "Infantry",
+      "baseSize": "40mm",
+      "keywords": [
+        "Infantry",
+        "Imperium",
+        "Terminator",
+        "Deathwing",
+        "Deathwing Knights"
+      ],
+      "created": null,
+      "images": [
+        "img/dwk-003.jpg"
+      ],
+      "thumbs": [
+        "img/dwk-003-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/dwk-003.webp"
+      ],
+      "thumbsWebp": [
+        "img/dwk-003-thumb.webp"
+      ],
+      "image": "img/dwk-003.jpg",
+      "thumb": "img/dwk-003-thumb.jpg",
+      "imageWebp": "img/dwk-003.webp",
+      "thumbWebp": "img/dwk-003-thumb.webp"
+    },
+    {
+      "id": "dwk-004",
+      "name": "DWK-004",
+      "unit": "Deathwing Knight",
+      "faction": "Dark Angels",
+      "status": "Painted",
+      "kit": "Dark Angels - Deathwing Knights",
+      "squad": "Deathwing Knights (1)",
+      "wargear": [
+        "Power Weapon",
+        "Storm Shield"
+      ],
+      "type": "Infantry",
+      "baseSize": "40mm",
+      "keywords": [
+        "Infantry",
+        "Imperium",
+        "Terminator",
+        "Deathwing",
+        "Deathwing Knights"
+      ],
+      "created": null,
+      "images": [
+        "img/dwk-004.jpg"
+      ],
+      "thumbs": [
+        "img/dwk-004-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/dwk-004.webp"
+      ],
+      "thumbsWebp": [
+        "img/dwk-004-thumb.webp"
+      ],
+      "image": "img/dwk-004.jpg",
+      "thumb": "img/dwk-004-thumb.jpg",
+      "imageWebp": "img/dwk-004.webp",
+      "thumbWebp": "img/dwk-004-thumb.webp"
+    },
+    {
+      "id": "dwk-005",
+      "name": "DWK-005",
+      "unit": "Deathwing Knight",
+      "faction": "Dark Angels",
+      "status": "Painted",
+      "kit": "Dark Angels - Deathwing Knights",
+      "squad": "Deathwing Knights (1)",
+      "wargear": [
+        "Power Weapon",
+        "Storm Shield"
+      ],
+      "type": "Infantry",
+      "baseSize": "40mm",
+      "keywords": [
+        "Infantry",
+        "Imperium",
+        "Terminator",
+        "Deathwing",
+        "Deathwing Knights"
+      ],
+      "created": null,
+      "images": [
+        "img/dwk-005.jpg"
+      ],
+      "thumbs": [
+        "img/dwk-005-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/dwk-005.webp"
+      ],
+      "thumbsWebp": [
+        "img/dwk-005-thumb.webp"
+      ],
+      "image": "img/dwk-005.jpg",
+      "thumb": "img/dwk-005-thumb.jpg",
+      "imageWebp": "img/dwk-005.webp",
+      "thumbWebp": "img/dwk-005-thumb.webp"
+    },
+    {
       "id": "hwm-001",
       "name": "HWM-001",
       "unit": "Haywire Mine",
@@ -624,6 +941,46 @@
       "thumbWebp": "img/ich-thumb.webp"
     },
     {
+      "id": "tli-001",
+      "name": "TLI-001",
+      "unit": "Librarian in Terminator Armour",
+      "faction": "Adeptus Astartes",
+      "status": "Painted",
+      "kit": "Leviathan 10th Edition 40k Starter Box",
+      "squad": "Librarian in Terminator Armour (2)",
+      "wargear": [
+        "Force Weapon",
+        "Storm Bolter"
+      ],
+      "type": "Infantry",
+      "baseSize": "40mm",
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Psyker",
+        "Imperium",
+        "Terminator",
+        "Librarian"
+      ],
+      "created": null,
+      "images": [
+        "img/tli-001.jpg"
+      ],
+      "thumbs": [
+        "img/tli-001-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/tli-001.webp"
+      ],
+      "thumbsWebp": [
+        "img/tli-001-thumb.webp"
+      ],
+      "image": "img/tli-001.jpg",
+      "thumb": "img/tli-001-thumb.jpg",
+      "imageWebp": "img/tli-001.webp",
+      "thumbWebp": "img/tli-001-thumb.webp"
+    },
+    {
       "id": "hlb-001",
       "name": "HLB-001",
       "unit": "Primaris Hellblaster",
@@ -660,6 +1017,38 @@
       "thumb": "img/hlb-001-thumb.jpg",
       "imageWebp": "img/hlb-001.webp",
       "thumbWebp": "img/hlb-001-thumb.webp"
+    },
+    {
+      "id": "hlb-006",
+      "name": "HLB-006",
+      "unit": "Primaris Hellblaster",
+      "faction": "Adeptus Astartes",
+      "status": "Painted",
+      "kit": null,
+      "squad": null,
+      "wargear": [
+        "Heavy Plasma Incinerator"
+      ],
+      "type": null,
+      "baseSize": null,
+      "keywords": [],
+      "created": null,
+      "images": [
+        "img/hlb-006.jpg"
+      ],
+      "thumbs": [
+        "img/hlb-006-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/hlb-006.webp"
+      ],
+      "thumbsWebp": [
+        "img/hlb-006-thumb.webp"
+      ],
+      "image": "img/hlb-006.jpg",
+      "thumb": "img/hlb-006-thumb.jpg",
+      "imageWebp": "img/hlb-006.webp",
+      "thumbWebp": "img/hlb-006-thumb.webp"
     },
     {
       "id": "inf-001",
@@ -1442,6 +1831,71 @@
       "thumbWebp": "img/pmi-010-thumb.webp"
     },
     {
+      "id": "pmi-011",
+      "name": "PMI-011",
+      "unit": "Primaris Intercessor",
+      "faction": "Adeptus Astartes",
+      "status": "Painted",
+      "kit": "Space Marines - Primaris Intercessors",
+      "squad": null,
+      "wargear": [
+        "Bolt Pistol"
+      ],
+      "type": null,
+      "baseSize": null,
+      "keywords": [],
+      "created": null,
+      "images": [
+        "img/pmi-011.jpg"
+      ],
+      "thumbs": [
+        "img/pmi-011-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/pmi-011.webp"
+      ],
+      "thumbsWebp": [
+        "img/pmi-011-thumb.webp"
+      ],
+      "image": "img/pmi-011.jpg",
+      "thumb": "img/pmi-011-thumb.jpg",
+      "imageWebp": "img/pmi-011.webp",
+      "thumbWebp": "img/pmi-011-thumb.webp"
+    },
+    {
+      "id": "pmi-012",
+      "name": "PMI-012",
+      "unit": "Primaris Intercessor",
+      "faction": "Adeptus Astartes",
+      "status": "Painted",
+      "kit": "Space Marines - Primaris Intercessors",
+      "squad": null,
+      "wargear": [
+        "Bolt Rifle",
+        "Powerfist"
+      ],
+      "type": null,
+      "baseSize": null,
+      "keywords": [],
+      "created": null,
+      "images": [
+        "img/pmi-012.jpg"
+      ],
+      "thumbs": [
+        "img/pmi-012-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/pmi-012.webp"
+      ],
+      "thumbsWebp": [
+        "img/pmi-012-thumb.webp"
+      ],
+      "image": "img/pmi-012.jpg",
+      "thumb": "img/pmi-012-thumb.jpg",
+      "imageWebp": "img/pmi-012.webp",
+      "thumbWebp": "img/pmi-012-thumb.webp"
+    },
+    {
       "id": "lut-001",
       "name": "LUT-001",
       "unit": "Primaris Lieutenant",
@@ -1850,6 +2304,759 @@
       "thumb": "img/sqt-010-thumb.jpg",
       "imageWebp": "img/sqt-010.webp",
       "thumbWebp": "img/sqt-010-thumb.webp"
+    },
+    {
+      "id": "tel-001",
+      "name": "TEL-001",
+      "unit": "Teleport Homer",
+      "faction": null,
+      "status": "Painted",
+      "kit": null,
+      "squad": null,
+      "wargear": [],
+      "type": null,
+      "baseSize": null,
+      "keywords": [],
+      "created": null,
+      "images": [
+        "img/tel-001.jpg"
+      ],
+      "thumbs": [
+        "img/tel-001-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/tel-001.webp"
+      ],
+      "thumbsWebp": [
+        "img/tel-001-thumb.webp"
+      ],
+      "image": "img/tel-001.jpg",
+      "thumb": "img/tel-001-thumb.jpg",
+      "imageWebp": "img/tel-001.webp",
+      "thumbWebp": "img/tel-001-thumb.webp"
+    },
+    {
+      "id": "tel-002",
+      "name": "TEL-002",
+      "unit": "Teleport Homer",
+      "faction": null,
+      "status": "Painted",
+      "kit": null,
+      "squad": null,
+      "wargear": [],
+      "type": null,
+      "baseSize": null,
+      "keywords": [],
+      "created": null,
+      "images": [
+        "img/tel-002.jpg"
+      ],
+      "thumbs": [
+        "img/tel-002-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/tel-002.webp"
+      ],
+      "thumbsWebp": [
+        "img/tel-002-thumb.webp"
+      ],
+      "image": "img/tel-002.jpg",
+      "thumb": "img/tel-002-thumb.jpg",
+      "imageWebp": "img/tel-002.webp",
+      "thumbWebp": "img/tel-002-thumb.webp"
+    },
+    {
+      "id": "tel-003",
+      "name": "TEL-003",
+      "unit": "Teleport Homer",
+      "faction": null,
+      "status": "Painted",
+      "kit": null,
+      "squad": null,
+      "wargear": [],
+      "type": null,
+      "baseSize": null,
+      "keywords": [],
+      "created": null,
+      "images": [
+        "img/tel-003.jpg"
+      ],
+      "thumbs": [
+        "img/tel-003-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/tel-003.webp"
+      ],
+      "thumbsWebp": [
+        "img/tel-003-thumb.webp"
+      ],
+      "image": "img/tel-003.jpg",
+      "thumb": "img/tel-003-thumb.jpg",
+      "imageWebp": "img/tel-003.webp",
+      "thumbWebp": "img/tel-003-thumb.webp"
+    },
+    {
+      "id": "tel-004",
+      "name": "TEL-004",
+      "unit": "Teleport Homer",
+      "faction": null,
+      "status": "Painted",
+      "kit": null,
+      "squad": null,
+      "wargear": [],
+      "type": null,
+      "baseSize": null,
+      "keywords": [],
+      "created": null,
+      "images": [
+        "img/tel-004.jpg"
+      ],
+      "thumbs": [
+        "img/tel-004-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/tel-004.webp"
+      ],
+      "thumbsWebp": [
+        "img/tel-004-thumb.webp"
+      ],
+      "image": "img/tel-004.jpg",
+      "thumb": "img/tel-004-thumb.jpg",
+      "imageWebp": "img/tel-004.webp",
+      "thumbWebp": "img/tel-004-thumb.webp"
+    },
+    {
+      "id": "ter-001",
+      "name": "TER-001",
+      "unit": "Terminator Squad",
+      "faction": "Adeptus Astartes",
+      "status": "Painted",
+      "kit": "Space Marines - Terminator Squad",
+      "squad": "Deathwing Terminator Squad (1)",
+      "wargear": [
+        "Power Weapon",
+        "Storm Bolter"
+      ],
+      "type": "Infantry",
+      "baseSize": "40mm",
+      "keywords": [
+        "Infantry",
+        "Imperium",
+        "Terminator",
+        "Deathwing",
+        "Deathwing Terminator Squad"
+      ],
+      "created": null,
+      "images": [
+        "img/ter-001.jpg"
+      ],
+      "thumbs": [
+        "img/ter-001-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/ter-001.webp"
+      ],
+      "thumbsWebp": [
+        "img/ter-001-thumb.webp"
+      ],
+      "image": "img/ter-001.jpg",
+      "thumb": "img/ter-001-thumb.jpg",
+      "imageWebp": "img/ter-001.webp",
+      "thumbWebp": "img/ter-001-thumb.webp"
+    },
+    {
+      "id": "ter-002",
+      "name": "TER-002",
+      "unit": "Terminator Squad",
+      "faction": "Adeptus Astartes",
+      "status": "Painted",
+      "kit": "Space Marines - Terminator Squad",
+      "squad": "Deathwing Terminator Squad (1)",
+      "wargear": [
+        "Powerfist",
+        "Storm Bolter"
+      ],
+      "type": "Infantry",
+      "baseSize": "40mm",
+      "keywords": [
+        "Infantry",
+        "Imperium",
+        "Terminator",
+        "Deathwing",
+        "Deathwing Terminator Squad"
+      ],
+      "created": null,
+      "images": [
+        "img/ter-002.jpg"
+      ],
+      "thumbs": [
+        "img/ter-002-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/ter-002.webp"
+      ],
+      "thumbsWebp": [
+        "img/ter-002-thumb.webp"
+      ],
+      "image": "img/ter-002.jpg",
+      "thumb": "img/ter-002-thumb.jpg",
+      "imageWebp": "img/ter-002.webp",
+      "thumbWebp": "img/ter-002-thumb.webp"
+    },
+    {
+      "id": "ter-003",
+      "name": "TER-003",
+      "unit": "Terminator Squad",
+      "faction": "Adeptus Astartes",
+      "status": "Painted",
+      "kit": "Space Marines - Terminator Squad",
+      "squad": "Deathwing Terminator Squad (1)",
+      "wargear": [
+        "Powerfist",
+        "Storm Bolter"
+      ],
+      "type": "Infantry",
+      "baseSize": "40mm",
+      "keywords": [
+        "Infantry",
+        "Imperium",
+        "Terminator",
+        "Deathwing",
+        "Deathwing Terminator Squad"
+      ],
+      "created": null,
+      "images": [
+        "img/ter-003.jpg"
+      ],
+      "thumbs": [
+        "img/ter-003-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/ter-003.webp"
+      ],
+      "thumbsWebp": [
+        "img/ter-003-thumb.webp"
+      ],
+      "image": "img/ter-003.jpg",
+      "thumb": "img/ter-003-thumb.jpg",
+      "imageWebp": "img/ter-003.webp",
+      "thumbWebp": "img/ter-003-thumb.webp"
+    },
+    {
+      "id": "ter-004",
+      "name": "TER-004",
+      "unit": "Terminator Squad",
+      "faction": "Adeptus Astartes",
+      "status": "Painted",
+      "kit": "Space Marines - Terminator Squad",
+      "squad": "Deathwing Terminator Squad (1)",
+      "wargear": [
+        "Powerfist",
+        "Storm Bolter"
+      ],
+      "type": "Infantry",
+      "baseSize": "40mm",
+      "keywords": [
+        "Infantry",
+        "Imperium",
+        "Terminator",
+        "Deathwing",
+        "Deathwing Terminator Squad"
+      ],
+      "created": null,
+      "images": [
+        "img/ter-004.jpg"
+      ],
+      "thumbs": [
+        "img/ter-004-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/ter-004.webp"
+      ],
+      "thumbsWebp": [
+        "img/ter-004-thumb.webp"
+      ],
+      "image": "img/ter-004.jpg",
+      "thumb": "img/ter-004-thumb.jpg",
+      "imageWebp": "img/ter-004.webp",
+      "thumbWebp": "img/ter-004-thumb.webp"
+    },
+    {
+      "id": "ter-005",
+      "name": "TER-005",
+      "unit": "Terminator Squad",
+      "faction": "Adeptus Astartes",
+      "status": "Painted",
+      "kit": "Space Marines - Terminator Squad",
+      "squad": "Deathwing Terminator Squad (1)",
+      "wargear": [
+        "Powerfist",
+        "Storm Bolter",
+        "Cyclone Missile Launcher"
+      ],
+      "type": "Infantry",
+      "baseSize": "40mm",
+      "keywords": [
+        "Infantry",
+        "Imperium",
+        "Terminator",
+        "Deathwing",
+        "Deathwing Terminator Squad"
+      ],
+      "created": null,
+      "images": [
+        "img/ter-005.jpg"
+      ],
+      "thumbs": [
+        "img/ter-005-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/ter-005.webp"
+      ],
+      "thumbsWebp": [
+        "img/ter-005-thumb.webp"
+      ],
+      "image": "img/ter-005.jpg",
+      "thumb": "img/ter-005-thumb.jpg",
+      "imageWebp": "img/ter-005.webp",
+      "thumbWebp": "img/ter-005-thumb.webp"
+    },
+    {
+      "id": "ter-006",
+      "name": "TER-006",
+      "unit": "Terminator Squad",
+      "faction": "Adeptus Astartes",
+      "status": "Painted",
+      "kit": "Space Marines - Terminator Squad",
+      "squad": "Deathwing Terminator Squad (1)",
+      "wargear": [
+        "Powerfist",
+        "Storm Bolter"
+      ],
+      "type": "Infantry",
+      "baseSize": "40mm",
+      "keywords": [
+        "Infantry",
+        "Imperium",
+        "Terminator",
+        "Deathwing",
+        "Deathwing Terminator Squad"
+      ],
+      "created": null,
+      "images": [
+        "img/ter-006.jpg"
+      ],
+      "thumbs": [
+        "img/ter-006-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/ter-006.webp"
+      ],
+      "thumbsWebp": [
+        "img/ter-006-thumb.webp"
+      ],
+      "image": "img/ter-006.jpg",
+      "thumb": "img/ter-006-thumb.jpg",
+      "imageWebp": "img/ter-006.webp",
+      "thumbWebp": "img/ter-006-thumb.webp"
+    },
+    {
+      "id": "ter-007",
+      "name": "TER-007",
+      "unit": "Terminator Squad",
+      "faction": "Adeptus Astartes",
+      "status": "Painted",
+      "kit": "Space Marines - Terminator Squad",
+      "squad": "Deathwing Terminator Squad (1)",
+      "wargear": [
+        "Powerfist",
+        "Storm Bolter"
+      ],
+      "type": "Infantry",
+      "baseSize": "40mm",
+      "keywords": [
+        "Infantry",
+        "Imperium",
+        "Terminator",
+        "Deathwing",
+        "Deathwing Terminator Squad"
+      ],
+      "created": null,
+      "images": [
+        "img/ter-007.jpg"
+      ],
+      "thumbs": [
+        "img/ter-007-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/ter-007.webp"
+      ],
+      "thumbsWebp": [
+        "img/ter-007-thumb.webp"
+      ],
+      "image": "img/ter-007.jpg",
+      "thumb": "img/ter-007-thumb.jpg",
+      "imageWebp": "img/ter-007.webp",
+      "thumbWebp": "img/ter-007-thumb.webp"
+    },
+    {
+      "id": "ter-008",
+      "name": "TER-008",
+      "unit": "Terminator Squad",
+      "faction": "Adeptus Astartes",
+      "status": "Painted",
+      "kit": "Space Marines - Terminator Squad",
+      "squad": "Deathwing Terminator Squad (1)",
+      "wargear": [
+        "Powerfist",
+        "Storm Bolter"
+      ],
+      "type": "Infantry",
+      "baseSize": "40mm",
+      "keywords": [
+        "Infantry",
+        "Imperium",
+        "Terminator",
+        "Deathwing",
+        "Deathwing Terminator Squad"
+      ],
+      "created": null,
+      "images": [
+        "img/ter-008.jpg"
+      ],
+      "thumbs": [
+        "img/ter-008-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/ter-008.webp"
+      ],
+      "thumbsWebp": [
+        "img/ter-008-thumb.webp"
+      ],
+      "image": "img/ter-008.jpg",
+      "thumb": "img/ter-008-thumb.jpg",
+      "imageWebp": "img/ter-008.webp",
+      "thumbWebp": "img/ter-008-thumb.webp"
+    },
+    {
+      "id": "ter-009",
+      "name": "TER-009",
+      "unit": "Terminator Squad",
+      "faction": "Adeptus Astartes",
+      "status": "Painted",
+      "kit": "Space Marines - Terminator Squad",
+      "squad": "Deathwing Terminator Squad (1)",
+      "wargear": [
+        "Powerfist",
+        "Storm Bolter"
+      ],
+      "type": "Infantry",
+      "baseSize": "40mm",
+      "keywords": [
+        "Infantry",
+        "Imperium",
+        "Terminator",
+        "Deathwing",
+        "Deathwing Terminator Squad"
+      ],
+      "created": null,
+      "images": [
+        "img/ter-009.jpg"
+      ],
+      "thumbs": [
+        "img/ter-009-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/ter-009.webp"
+      ],
+      "thumbsWebp": [
+        "img/ter-009-thumb.webp"
+      ],
+      "image": "img/ter-009.jpg",
+      "thumb": "img/ter-009-thumb.jpg",
+      "imageWebp": "img/ter-009.webp",
+      "thumbWebp": "img/ter-009-thumb.webp"
+    },
+    {
+      "id": "ter-010",
+      "name": "TER-010",
+      "unit": "Terminator Squad",
+      "faction": "Adeptus Astartes",
+      "status": "Painted",
+      "kit": "Space Marines - Terminator Squad",
+      "squad": "Deathwing Terminator Squad (1)",
+      "wargear": [
+        "Powerfist",
+        "Storm Bolter"
+      ],
+      "type": "Infantry",
+      "baseSize": "40mm",
+      "keywords": [
+        "Infantry",
+        "Imperium",
+        "Terminator",
+        "Deathwing",
+        "Deathwing Terminator Squad"
+      ],
+      "created": null,
+      "images": [
+        "img/ter-010.jpg"
+      ],
+      "thumbs": [
+        "img/ter-010-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/ter-010.webp"
+      ],
+      "thumbsWebp": [
+        "img/ter-010-thumb.webp"
+      ],
+      "image": "img/ter-010.jpg",
+      "thumb": "img/ter-010-thumb.jpg",
+      "imageWebp": "img/ter-010.webp",
+      "thumbWebp": "img/ter-010-thumb.webp"
+    },
+    {
+      "id": "ter-011",
+      "name": "TER-011",
+      "unit": "Terminator Squad",
+      "faction": "Adeptus Astartes",
+      "status": "Painted",
+      "kit": "Space Marines - Terminator Squad",
+      "squad": "Terminator Squad (1)",
+      "wargear": [
+        "Power Weapon",
+        "Storm Bolter"
+      ],
+      "type": "Infantry",
+      "baseSize": "40mm",
+      "keywords": [
+        "Infantry",
+        "Imperium",
+        "Terminator",
+        "Terminator Squad"
+      ],
+      "created": null,
+      "images": [
+        "img/ter-011.jpg"
+      ],
+      "thumbs": [
+        "img/ter-011-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/ter-011.webp"
+      ],
+      "thumbsWebp": [
+        "img/ter-011-thumb.webp"
+      ],
+      "image": "img/ter-011.jpg",
+      "thumb": "img/ter-011-thumb.jpg",
+      "imageWebp": "img/ter-011.webp",
+      "thumbWebp": "img/ter-011-thumb.webp"
+    },
+    {
+      "id": "ter-012",
+      "name": "TER-012",
+      "unit": "Terminator Squad",
+      "faction": "Adeptus Astartes",
+      "status": "Painted",
+      "kit": "Space Marines - Terminator Squad",
+      "squad": "Terminator Squad (1)",
+      "wargear": [
+        "Powerfist",
+        "Storm Bolter"
+      ],
+      "type": "Infantry",
+      "baseSize": "40mm",
+      "keywords": [
+        "Infantry",
+        "Imperium",
+        "Terminator",
+        "Terminator Squad"
+      ],
+      "created": null,
+      "images": [
+        "img/ter-012.jpg"
+      ],
+      "thumbs": [
+        "img/ter-012-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/ter-012.webp"
+      ],
+      "thumbsWebp": [
+        "img/ter-012-thumb.webp"
+      ],
+      "image": "img/ter-012.jpg",
+      "thumb": "img/ter-012-thumb.jpg",
+      "imageWebp": "img/ter-012.webp",
+      "thumbWebp": "img/ter-012-thumb.webp"
+    },
+    {
+      "id": "ter-013",
+      "name": "TER-013",
+      "unit": "Terminator Squad",
+      "faction": "Adeptus Astartes",
+      "status": "Painted",
+      "kit": "Space Marines - Terminator Squad",
+      "squad": "Terminator Squad (1)",
+      "wargear": [
+        "Powerfist",
+        "Storm Bolter"
+      ],
+      "type": "Infantry",
+      "baseSize": "40mm",
+      "keywords": [
+        "Infantry",
+        "Imperium",
+        "Terminator",
+        "Terminator Squad"
+      ],
+      "created": null,
+      "images": [
+        "img/ter-013.jpg"
+      ],
+      "thumbs": [
+        "img/ter-013-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/ter-013.webp"
+      ],
+      "thumbsWebp": [
+        "img/ter-013-thumb.webp"
+      ],
+      "image": "img/ter-013.jpg",
+      "thumb": "img/ter-013-thumb.jpg",
+      "imageWebp": "img/ter-013.webp",
+      "thumbWebp": "img/ter-013-thumb.webp"
+    },
+    {
+      "id": "ter-014",
+      "name": "TER-014",
+      "unit": "Terminator Squad",
+      "faction": "Adeptus Astartes",
+      "status": "Painted",
+      "kit": "Space Marines - Terminator Squad",
+      "squad": "Terminator Squad (1)",
+      "wargear": [
+        "Powerfist",
+        "Storm Bolter"
+      ],
+      "type": "Infantry",
+      "baseSize": "40mm",
+      "keywords": [
+        "Infantry",
+        "Imperium",
+        "Terminator",
+        "Terminator Squad"
+      ],
+      "created": null,
+      "images": [
+        "img/ter-014.jpg"
+      ],
+      "thumbs": [
+        "img/ter-014-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/ter-014.webp"
+      ],
+      "thumbsWebp": [
+        "img/ter-014-thumb.webp"
+      ],
+      "image": "img/ter-014.jpg",
+      "thumb": "img/ter-014-thumb.jpg",
+      "imageWebp": "img/ter-014.webp",
+      "thumbWebp": "img/ter-014-thumb.webp"
+    },
+    {
+      "id": "wid-001",
+      "name": "WID-001",
+      "unit": "Watcher in the Dark",
+      "faction": null,
+      "status": "Painted",
+      "kit": null,
+      "squad": null,
+      "wargear": [],
+      "type": null,
+      "baseSize": null,
+      "keywords": [],
+      "created": null,
+      "images": [
+        "img/wid-001.jpg"
+      ],
+      "thumbs": [
+        "img/wid-001-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/wid-001.webp"
+      ],
+      "thumbsWebp": [
+        "img/wid-001-thumb.webp"
+      ],
+      "image": "img/wid-001.jpg",
+      "thumb": "img/wid-001-thumb.jpg",
+      "imageWebp": "img/wid-001.webp",
+      "thumbWebp": "img/wid-001-thumb.webp"
+    },
+    {
+      "id": "wid-002",
+      "name": "WID-002",
+      "unit": "Watcher in the Dark",
+      "faction": null,
+      "status": "Painted",
+      "kit": null,
+      "squad": null,
+      "wargear": [],
+      "type": null,
+      "baseSize": null,
+      "keywords": [],
+      "created": null,
+      "images": [
+        "img/wid-002.jpg"
+      ],
+      "thumbs": [
+        "img/wid-002-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/wid-002.webp"
+      ],
+      "thumbsWebp": [
+        "img/wid-002-thumb.webp"
+      ],
+      "image": "img/wid-002.jpg",
+      "thumb": "img/wid-002-thumb.jpg",
+      "imageWebp": "img/wid-002.webp",
+      "thumbWebp": "img/wid-002-thumb.webp"
+    },
+    {
+      "id": "wid-003",
+      "name": "WID-003",
+      "unit": "Watcher in the Dark",
+      "faction": null,
+      "status": "Painted",
+      "kit": null,
+      "squad": null,
+      "wargear": [],
+      "type": null,
+      "baseSize": null,
+      "keywords": [],
+      "created": null,
+      "images": [
+        "img/wid-003.jpg"
+      ],
+      "thumbs": [
+        "img/wid-003-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/wid-003.webp"
+      ],
+      "thumbsWebp": [
+        "img/wid-003-thumb.webp"
+      ],
+      "image": "img/wid-003.jpg",
+      "thumb": "img/wid-003-thumb.jpg",
+      "imageWebp": "img/wid-003.webp",
+      "thumbWebp": "img/wid-003-thumb.webp"
     }
   ]
 }

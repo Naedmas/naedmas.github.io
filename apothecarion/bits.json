@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T18:17:37+10:00",
+  "updatedAt": "2026-12-01T23:49:11+10:00",
   "source": "Bits",
   "sourceId": "3ee2db47-2d73-8028-a9fd-f1ed0879e636",
   "dataSourceId": "3ee2db47-2d73-8011-9a38-000bd87f21bf",
@@ -1622,7 +1622,7 @@
       "thumb": "img/black-templars-crusader-squad-head-c-thumb.jpg",
       "imageWebp": "img/black-templars-crusader-squad-head-c.webp",
       "thumbWebp": "img/black-templars-crusader-squad-head-c-thumb.webp",
-      "qty": 2,
+      "qty": 1,
       "keywords": [
         "Head",
         "Helmet"
@@ -1790,7 +1790,7 @@
       "thumb": "img/black-templars-crusader-squad-holster-thumb.jpg",
       "imageWebp": "img/black-templars-crusader-squad-holster.webp",
       "thumbWebp": "img/black-templars-crusader-squad-holster-thumb.webp",
-      "qty": 2,
+      "qty": 1,
       "keywords": [
         "Accessory"
       ]
@@ -1822,7 +1822,7 @@
       "thumb": "img/black-templars-crusader-squad-left-arm-thumb.jpg",
       "imageWebp": "img/black-templars-crusader-squad-left-arm.webp",
       "thumbWebp": "img/black-templars-crusader-squad-left-arm-thumb.webp",
-      "qty": 2,
+      "qty": 1,
       "keywords": [
         "Left Arm"
       ]
@@ -2356,7 +2356,7 @@
       "thumb": "img/black-templars-crusader-squad-power-axe-thumb.jpg",
       "imageWebp": "img/black-templars-crusader-squad-power-axe.webp",
       "thumbWebp": "img/black-templars-crusader-squad-power-axe-thumb.webp",
-      "qty": 2,
+      "qty": 1,
       "keywords": [
         "Right Arm",
         "Weapon",
@@ -2460,7 +2460,7 @@
       "thumb": "img/black-templars-crusader-squad-purity-seal-a-thumb.jpg",
       "imageWebp": "img/black-templars-crusader-squad-purity-seal-a.webp",
       "thumbWebp": "img/black-templars-crusader-squad-purity-seal-a-thumb.webp",
-      "qty": 2,
+      "qty": 1,
       "keywords": [
         "Purity Seal",
         "Accessory"
@@ -2526,7 +2526,7 @@
       "thumb": "img/black-templars-crusader-squad-purity-seal-c-thumb.jpg",
       "imageWebp": "img/black-templars-crusader-squad-purity-seal-c.webp",
       "thumbWebp": "img/black-templars-crusader-squad-purity-seal-c-thumb.webp",
-      "qty": 2,
+      "qty": 1,
       "keywords": [
         "Purity Seal",
         "Accessory"
@@ -4796,7 +4796,7 @@
       "thumb": "img/dark-angels-upgrades-hooded-head-a-thumb.jpg",
       "imageWebp": "img/dark-angels-upgrades-hooded-head-a.webp",
       "thumbWebp": "img/dark-angels-upgrades-hooded-head-a-thumb.webp",
-      "qty": 3,
+      "qty": 2,
       "keywords": [
         "Head"
       ]
@@ -11447,7 +11447,7 @@
       "thumb": "img/space-marine-hellblasters-heavy-plasma-incinerator-end-2-thumb.jpg",
       "imageWebp": "img/space-marine-hellblasters-heavy-plasma-incinerator-end-2.webp",
       "thumbWebp": "img/space-marine-hellblasters-heavy-plasma-incinerator-end-2-thumb.webp",
-      "qty": 7,
+      "qty": 6,
       "keywords": [
         "Weapon",
         "Heavy Plasma Incinerator"
@@ -11709,7 +11709,7 @@
       "thumb": "img/space-marine-hellblasters-plasma-pistol-thumb.jpg",
       "imageWebp": "img/space-marine-hellblasters-plasma-pistol.webp",
       "thumbWebp": "img/space-marine-hellblasters-plasma-pistol-thumb.webp",
-      "qty": 2,
+      "qty": 1,
       "keywords": [
         "Left Arm",
         "Weapon",
@@ -12465,7 +12465,7 @@
       "thumb": "img/sword-handle-thumb.jpg",
       "imageWebp": "img/sword-handle.webp",
       "thumbWebp": "img/sword-handle-thumb.webp",
-      "qty": 2,
+      "qty": 1,
       "keywords": [
         "Weapon",
         "Sword Handle"

@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-17T11:30:29+10:00",
+  "updatedAt": "2026-12-01T23:48:42+10:00",
   "source": "Novels",
   "sourceId": "4b946981-c4b0-4470-b957-75ddf336ff23",
   "dataSourceId": "a84528f4-1192-4f59-aef1-e4524e679e8e",
-  "count": 15,
+  "count": 16,
   "books": [
     {
       "id": "descent-of-angels",
@@ -478,6 +478,40 @@
       "thumb": "img/cypher-lord-of-the-fallen-thumb.jpg",
       "imageWebp": "img/cypher-lord-of-the-fallen.webp",
       "thumbWebp": "img/cypher-lord-of-the-fallen-thumb.webp"
+    },
+    {
+      "id": "lazarus-enmity-s-edge",
+      "title": "Lazarus: Enmity's Edge",
+      "author": "Gary Kloster",
+      "series": null,
+      "type": "Novel",
+      "focus": [
+        "Dark Angels"
+      ],
+      "status": "Read",
+      "edition": "Any",
+      "summary": "Master Lazarus and the Dark Angels Fifth Company are sent by Azrael to honour a debt on the Knight world of Reis, where political strife and an ancient evil threaten the planet.",
+      "officialLink": "https://wh40k.lexicanum.com/wiki/Lazarus:_Enmity's_Edge_(Novel)",
+      "characters": [
+        "Lazarus",
+        "Azrael"
+      ],
+      "images": [
+        "img/lazarus-enmity-s-edge.jpg"
+      ],
+      "thumbs": [
+        "img/lazarus-enmity-s-edge-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/lazarus-enmity-s-edge.webp"
+      ],
+      "thumbsWebp": [
+        "img/lazarus-enmity-s-edge-thumb.webp"
+      ],
+      "image": "img/lazarus-enmity-s-edge.jpg",
+      "thumb": "img/lazarus-enmity-s-edge-thumb.jpg",
+      "imageWebp": "img/lazarus-enmity-s-edge.webp",
+      "thumbWebp": "img/lazarus-enmity-s-edge-thumb.webp"
     },
     {
       "id": "luther-first-of-the-fallen",
