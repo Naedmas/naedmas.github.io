@@ -14,6 +14,9 @@ Raw data (kept outside the public repo by default):
         bits.json            Rows dump of the Bits database
         kit_catalog.json     Kits catalog (kit name only)
         model_catalog.json   Model catalog (unit name + faction)
+        comments.json        Optional Notion page comments, keyed
+                             by bit page URL; plain text only in
+                             each comments array
         image_refs.json      Optional notion-file-block references
         orig/                Already-downloaded originals:
                              <slug>__<full32hex-blockid>__orig.<ext>
@@ -49,9 +52,15 @@ Bits (source database):
                                      Rows with qty 0 stay in bits.json;
                                      the Apothecarion page hides them.
   Keywords (multi_select)   INCLUDE  as keywords (option names, Notion order)
+  Comments                  INCLUDE  as comments (array of plain-text
+                                     strings from Notion page comments
+                                     on the bit's row; not a database
+                                     property). Loaded from comments.json.
+                                     Empty or omitted when a bit has none.
   Bitz Box Code (text)      EXCLUDE  (private storage location)
   url (system)              EXCLUDE  (private Notion page links)
   createdTime (system)      EXCLUDE
+  SKU (text)                EXCLUDE
 
 Kit catalog (resolved):
   Name                      INCLUDE
@@ -86,8 +95,17 @@ Weekly refresh (same time as the Armoury / Librarium sync):
      the page with include_file_urls) and download any missing
      originals into /workspace/notion-bits-raw/orig/ before the
      signed URLs expire.
-  6. Run: python3 scripts/sync_bits.py
-  7. If apothecarion/bits.json or apothecarion/img/ changed, commit
+  6. For every Bits row, fetch Notion page comments with the
+     notion-get-comments tool (include_resolved true) on the page
+     URL. Prefer this over SQL or a full page fetch. Extract only
+     plain comment text — no author names, emails, user IDs, or
+     timestamps. Skip reaction-only discussions that have no
+     comment text. If a discussion has next-cursor, keep calling
+     with that discussion_id and cursor until it is exhausted.
+     Write the raw results to
+     /workspace/notion-bits-raw/comments.json (see load_comments).
+  7. Run: python3 scripts/sync_bits.py
+  8. If apothecarion/bits.json or apothecarion/img/ changed, commit
      and push to main, then confirm the GitHub Pages build.
 """
 
@@ -405,6 +423,75 @@ def parse_qty(value: Any) -> int | None:
     return None
 
 
+def normalize_page_url(url: str | None) -> str:
+    """Strip query/fragments so comments.json keys match row urls."""
+    if not url:
+        return ""
+    text = str(url).strip()
+    for sep in ("?", "#"):
+        if sep in text:
+            text = text.split(sep, 1)[0]
+    return text.rstrip("/")
+
+
+def comments_text_list(value: Any) -> list[str]:
+    """Accept a list of strings or objects with a text/content field."""
+    out: list[str] = []
+    for item in as_list(value):
+        if isinstance(item, dict):
+            text = item.get("text") or item.get("content") or item.get("plain_text") or ""
+        else:
+            text = item
+        cleaned = str(text or "").strip()
+        if cleaned:
+            out.append(cleaned)
+    return out
+
+
+def load_comments(raw_dir: Path) -> dict[str, list[str]]:
+    """Map a bit page URL to plain-text Notion page comments.
+
+    Expected comments.json shapes (either is fine):
+
+        {"results": [{"url": "...", "comments": ["...", ...]}, ...]}
+        {"https://app.notion.com/p/...": ["...", ...]}
+    """
+    path = raw_dir / "comments.json"
+    if not path.is_file():
+        return {}
+    try:
+        data = json.loads(path.read_text())
+    except (OSError, json.JSONDecodeError) as exc:
+        print(f"  WARN could not read {path}: {exc}", file=sys.stderr)
+        return {}
+
+    mapping: dict[str, list[str]] = {}
+
+    def add(url: Any, comments: Any) -> None:
+        key = normalize_page_url(str(url) if url else "")
+        texts = comments_text_list(comments)
+        if key and texts:
+            mapping[key] = texts
+
+    if isinstance(data, dict) and isinstance(data.get("results"), list):
+        for row in data["results"]:
+            if isinstance(row, dict):
+                add(row.get("url") or row.get("page_url"), row.get("comments"))
+    elif isinstance(data, dict):
+        for key, value in data.items():
+            if key in {"updatedAt", "source", "count", "results", "pagesWithComments"}:
+                continue
+            if isinstance(value, dict) and ("comments" in value or "url" in value):
+                add(value.get("url") or key, value.get("comments", value))
+            else:
+                add(key, value)
+    elif isinstance(data, list):
+        for row in data:
+            if isinstance(row, dict):
+                add(row.get("url") or row.get("page_url"), row.get("comments"))
+    return mapping
+
+
 def parse_keywords(value: Any) -> list[str]:
     """Return Keywords option names in Notion order, skipping blanks."""
     names: list[str] = []
@@ -432,6 +519,7 @@ def build_record(
     thumb_files: list[str],
     image_webp: list[str],
     thumb_webp: list[str],
+    comments: list[str] | None = None,
 ) -> dict[str, Any]:
     record = {
         "id": bit_id,
@@ -453,6 +541,8 @@ def build_record(
         record["qty"] = qty
     if keywords:
         record["keywords"] = keywords
+    if comments:
+        record["comments"] = comments
     return record
 
 
@@ -468,6 +558,7 @@ def main() -> int:
     bits_rows = load_results(bits_path)
     kits = index_by_url(load_results(raw_dir / "kit_catalog.json") if (raw_dir / "kit_catalog.json").is_file() else [])
     models = index_by_url(load_results(raw_dir / "model_catalog.json") if (raw_dir / "model_catalog.json").is_file() else [])
+    comments_by_url = load_comments(raw_dir)
 
     IMG_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -536,6 +627,7 @@ def main() -> int:
             parse_qty(row.get("Qty") if "Qty" in row else row.get("q")),
             parse_keywords(row.get("Keywords")),
             image_files, thumb_files, image_webp, thumb_webp,
+            comments_by_url.get(normalize_page_url(url), []),
         ))
 
     payload = {

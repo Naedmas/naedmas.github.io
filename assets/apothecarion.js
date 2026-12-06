@@ -11,6 +11,7 @@
     const lightboxTitle = document.getElementById("lightboxTitle");
     const lightboxKicker = document.getElementById("lightboxKicker");
     const lightboxFields = document.getElementById("lightboxFields");
+    const lightboxComments = document.getElementById("lightboxComments");
     const lightboxClose = document.getElementById("lightboxClose");
 
     const state = {
@@ -201,6 +202,7 @@
             fieldRow("Kit", kitHtml) +
             fieldRow("Model", modelHtml) +
             fieldRow("Faction", bit.faction ? escapeHtml(bit.faction) : "");
+        renderComments(bit);
         lightbox.classList.remove("hidden");
         lightbox.hidden = false;
         lightboxClose.focus();
@@ -209,8 +211,42 @@
         history.replaceState(null, "", url.pathname + url.search + url.hash);
     }
 
+    function commentTexts(bit) {
+        if (!bit || !Array.isArray(bit.comments)) return [];
+        return bit.comments
+            .map(function (text) { return String(text == null ? "" : text).trim(); })
+            .filter(Boolean);
+    }
+
+    function renderComments(bit) {
+        const comments = commentTexts(bit);
+        if (!lightboxComments) return;
+        const artCol = lightboxComments.closest(".lightbox-art-col");
+        if (!comments.length) {
+            lightboxComments.innerHTML = "";
+            lightboxComments.classList.add("hidden");
+            if (artCol) artCol.classList.remove("has-comments");
+            return;
+        }
+        lightboxComments.classList.remove("hidden");
+        if (artCol) artCol.classList.add("has-comments");
+        lightboxComments.innerHTML =
+            '<h3 class="comments-title">Comments</h3>' +
+            '<ul class="comments-list">' +
+            comments.map(function (text) {
+                return '<li class="comment"><p class="comment-text">' + escapeHtml(text) + "</p></li>";
+            }).join("") +
+            "</ul>";
+    }
+
     function closeLightbox() {
         state.openId = null;
+        if (lightboxComments) {
+            lightboxComments.innerHTML = "";
+            lightboxComments.classList.add("hidden");
+            const artCol = lightboxComments.closest(".lightbox-art-col");
+            if (artCol) artCol.classList.remove("has-comments");
+        }
         lightbox.classList.add("hidden");
         lightbox.hidden = true;
         const url = new URL(location.href);

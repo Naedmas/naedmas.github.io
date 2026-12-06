@@ -2957,15 +2957,62 @@ body.lightbox-open { overflow: hidden; }
     align-items: stretch;
 }
 
+.bit-lightbox .lightbox-art-col {
+    grid-area: art;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    max-height: 70vh;
+    overflow: auto;
+    background: #080c09;
+}
+
 .bit-lightbox .lightbox-art {
     background: #080c09;
-    max-height: 70vh;
+    max-height: none;
+    min-height: 14rem;
+    flex: 1 1 auto;
 }
 
 .bit-lightbox .lightbox-art img,
 .bit-lightbox .lightbox-art picture img {
     object-fit: contain;
     max-height: 70vh;
+}
+
+.bit-lightbox .lightbox-comments {
+    flex: 0 0 auto;
+    padding: 0.95rem 1rem 1.15rem;
+    border-top: 1px solid rgba(201, 162, 39, 0.22);
+    background: linear-gradient(180deg, rgba(16, 41, 28, 0.72), rgba(8, 12, 9, 0.95));
+}
+
+.bit-lightbox .lightbox-comments.hidden {
+    display: none !important;
+}
+
+.bit-lightbox .lightbox-comments .comments-title {
+    margin-bottom: 0.7rem;
+}
+
+.bit-lightbox .lightbox-comments .comments-list {
+    margin: 0;
+    gap: 0.7rem;
+}
+
+.bit-lightbox .lightbox-comments .comment {
+    border-color: rgba(201, 162, 39, 0.22);
+    background: rgba(5, 8, 6, 0.55);
+}
+
+.bit-lightbox .lightbox-comments .comment-text {
+    color: var(--bone);
+    margin: 0;
+}
+
+.bit-lightbox .lightbox-art-col.has-comments .lightbox-art img,
+.bit-lightbox .lightbox-art-col.has-comments .lightbox-art picture img {
+    max-height: 46vh;
 }
 
 .bit-list {
@@ -2985,6 +3032,19 @@ body.lightbox-open { overflow: hidden; }
 @media (max-width: 720px) {
     .bit-lightbox.lightbox-panel {
         grid-template-columns: 1fr;
+    }
+
+    .bit-lightbox .lightbox-art-col {
+        max-height: 48vh;
+    }
+
+    .bit-lightbox .lightbox-art {
+        min-height: 12rem;
+    }
+
+    .bit-lightbox .lightbox-art img,
+    .bit-lightbox .lightbox-art picture img {
+        max-height: 36vh;
     }
 }
 
