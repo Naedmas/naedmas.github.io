@@ -59,10 +59,24 @@
                     <label class="visually-hidden" for="bitSearch">Search the apothecarion</label>
                     <input id="bitSearch" type="search" placeholder="Search name, kit, model, armour, keyword…" autocomplete="off">
                 </div>
-                <div class="chip-row" id="armourChips"></div>
-                <div class="chip-row" id="factionChips"></div>
-                <div class="chip-row" id="kitChips"></div>
-                <div class="chip-row" id="sortChips"></div>
+                <div class="filter-dropdowns">
+                    <label class="filter-field" for="armourFilter">
+                        <span class="chip-label">Armour</span>
+                        <select class="filter-select" id="armourFilter" data-filter="armourType"></select>
+                    </label>
+                    <label class="filter-field" for="factionFilter">
+                        <span class="chip-label">Faction</span>
+                        <select class="filter-select" id="factionFilter" data-filter="faction"></select>
+                    </label>
+                    <label class="filter-field" for="kitFilter">
+                        <span class="chip-label">Kit</span>
+                        <select class="filter-select" id="kitFilter" data-filter="kit"></select>
+                    </label>
+                    <label class="filter-field" for="sortSelect">
+                        <span class="chip-label">Sort</span>
+                        <select class="filter-select" id="sortSelect"></select>
+                    </label>
+                </div>
                 <p class="gallery-count" id="galleryCount"></p>
             </div>
 

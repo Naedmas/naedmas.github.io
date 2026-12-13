@@ -109,44 +109,42 @@
         });
     }
 
-    function renderChips(containerId, label, key, values) {
-        const row = document.getElementById(containerId);
-        if (!row) return;
+    function renderSelect(selectId, key, values) {
+        const select = document.getElementById(selectId);
+        if (!select) return;
         const current = state[key] || "";
-        let html = '<span class="chip-label">' + escapeHtml(label) + "</span>";
-        html += '<button type="button" class="chip' + (current ? "" : " is-active") + '" data-filter="' + key + '" data-value="">All</button>';
+        let html = '<option value="">All</option>';
         values.forEach(function (value) {
-            html += '<button type="button" class="chip' + (current === value ? " is-active" : "") +
-                '" data-filter="' + key + '" data-value="' + escapeHtml(value) + '">' +
-                escapeHtml(value) + "</button>";
+            html += '<option value="' + escapeHtml(value) + '"' + (current === value ? " selected" : "") + ">" +
+                escapeHtml(value) + "</option>";
         });
-        row.innerHTML = html;
+        select.innerHTML = html;
+        select.value = current;
     }
 
     function renderFilters() {
         const armour = uniqueSorted(state.bits.map(function (b) { return b.armourType || "Unspecified"; }));
         const factions = uniqueSorted(state.bits.map(function (b) { return b.faction; }));
         const kits = uniqueSorted(state.bits.flatMap(function (b) { return b.kits || []; }));
-        renderChips("armourChips", "Armour", "armourType", armour);
-        renderChips("factionChips", "Faction", "faction", factions);
-        renderChips("kitChips", "Kit", "kit", kits);
+        renderSelect("armourFilter", "armourType", armour);
+        renderSelect("factionFilter", "faction", factions);
+        renderSelect("kitFilter", "kit", kits);
         renderSort();
     }
 
     function renderSort() {
-        const row = document.getElementById("sortChips");
-        if (!row) return;
+        const select = document.getElementById("sortSelect");
+        if (!select) return;
         const current = state.sort || "name";
         const options = [
             { value: "name", label: "Name" },
             { value: "qty-desc", label: "Quantity" }
         ];
-        let html = '<span class="chip-label">Sort</span>';
-        options.forEach(function (option) {
-            html += '<button type="button" class="chip' + (current === option.value ? " is-active" : "") +
-                '" data-sort="' + option.value + '">' + escapeHtml(option.label) + "</button>";
-        });
-        row.innerHTML = html;
+        select.innerHTML = options.map(function (option) {
+            return '<option value="' + option.value + '"' + (current === option.value ? " selected" : "") + ">" +
+                escapeHtml(option.label) + "</option>";
+        }).join("");
+        select.value = current;
     }
 
     function renderGrid() {
@@ -302,24 +300,21 @@
         }
     }
 
-    function onChipClick(event) {
-        const btn = event.target.closest(".chip");
-        if (!btn) return;
-        const sort = btn.getAttribute("data-sort");
-        if (sort) {
-            state.sort = sort;
-            renderSort();
+    function onFilterChange(event) {
+        const select = event.target.closest("select");
+        if (!select) return;
+        if (select.id === "sortSelect") {
+            state.sort = select.value || "name";
             renderGrid();
             return;
         }
-        const key = btn.getAttribute("data-filter");
-        const value = btn.getAttribute("data-value") || "";
-        state[key] = state[key] === value ? "" : value;
-        renderFilters();
+        const key = select.getAttribute("data-filter");
+        if (!key) return;
+        state[key] = select.value || "";
         renderGrid();
     }
 
-    document.querySelector(".gallery-tools").addEventListener("click", onChipClick);
+    document.querySelector(".gallery-tools").addEventListener("change", onFilterChange);
     grid.addEventListener("click", onGridClick);
     grid.addEventListener("keydown", onGridKeydown);
     lightbox.addEventListener("click", onKeywordClick);
