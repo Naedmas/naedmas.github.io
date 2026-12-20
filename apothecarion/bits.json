@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-13T18:22:25+10:00",
+  "updatedAt": "2026-12-20T18:24:21+10:00",
   "source": "Bits",
   "sourceId": "3ee2db47-2d73-8028-a9fd-f1ed0879e636",
   "dataSourceId": "3ee2db47-2d73-8011-9a38-000bd87f21bf",
-  "count": 632,
+  "count": 780,
   "bits": [
     {
       "id": "1-body",
@@ -253,7 +253,7 @@
       "thumb": "img/3-calibanite-greatsword-a-thumb.jpg",
       "imageWebp": "img/3-calibanite-greatsword-a.webp",
       "thumbWebp": "img/3-calibanite-greatsword-a-thumb.webp",
-      "qty": 1,
+      "qty": 0,
       "keywords": [
         "Weapon",
         "Tacticus"
@@ -359,6 +359,37 @@
       ]
     },
     {
+      "id": "apothecary",
+      "name": "Apothecary",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/apothecary.jpg"
+      ],
+      "thumbs": [
+        "img/apothecary-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/apothecary.webp"
+      ],
+      "thumbsWebp": [
+        "img/apothecary-thumb.webp"
+      ],
+      "image": "img/apothecary.jpg",
+      "thumb": "img/apothecary-thumb.jpg",
+      "imageWebp": "img/apothecary.webp",
+      "thumbWebp": "img/apothecary-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Accessory"
+      ]
+    },
+    {
       "id": "arjac-rockfist-crux-terminatus-shoulderpad",
       "name": "Arjac Rockfist Crux Terminatus Shoulderpad",
       "armourType": "Terminator",
@@ -444,6 +475,223 @@
       "qty": 1,
       "keywords": [
         "Terminator"
+      ]
+    },
+    {
+      "id": "arm",
+      "name": "Arm",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/arm.jpg"
+      ],
+      "thumbs": [
+        "img/arm-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/arm.webp"
+      ],
+      "thumbsWebp": [
+        "img/arm-thumb.webp"
+      ],
+      "image": "img/arm.jpg",
+      "thumb": "img/arm-thumb.jpg",
+      "imageWebp": "img/arm.webp",
+      "thumbWebp": "img/arm-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "arm-a",
+      "name": "Arm A",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/arm-a.jpg"
+      ],
+      "thumbs": [
+        "img/arm-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/arm-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/arm-a-thumb.webp"
+      ],
+      "image": "img/arm-a.jpg",
+      "thumb": "img/arm-a-thumb.jpg",
+      "imageWebp": "img/arm-a.webp",
+      "thumbWebp": "img/arm-a-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "arm-b",
+      "name": "Arm B",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/arm-b.jpg"
+      ],
+      "thumbs": [
+        "img/arm-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/arm-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/arm-b-thumb.webp"
+      ],
+      "image": "img/arm-b.jpg",
+      "thumb": "img/arm-b-thumb.jpg",
+      "imageWebp": "img/arm-b.webp",
+      "thumbWebp": "img/arm-b-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "arm-c",
+      "name": "Arm C",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/arm-c.jpg"
+      ],
+      "thumbs": [
+        "img/arm-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/arm-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/arm-c-thumb.webp"
+      ],
+      "image": "img/arm-c.jpg",
+      "thumb": "img/arm-c-thumb.jpg",
+      "imageWebp": "img/arm-c.webp",
+      "thumbWebp": "img/arm-c-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "arm-d",
+      "name": "Arm D",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/arm-d.jpg"
+      ],
+      "thumbs": [
+        "img/arm-d-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/arm-d.webp"
+      ],
+      "thumbsWebp": [
+        "img/arm-d-thumb.webp"
+      ],
+      "image": "img/arm-d.jpg",
+      "thumb": "img/arm-d-thumb.jpg",
+      "imageWebp": "img/arm-d.webp",
+      "thumbWebp": "img/arm-d-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "arm-e",
+      "name": "Arm E",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/arm-e.jpg"
+      ],
+      "thumbs": [
+        "img/arm-e-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/arm-e.webp"
+      ],
+      "thumbsWebp": [
+        "img/arm-e-thumb.webp"
+      ],
+      "image": "img/arm-e.jpg",
+      "thumb": "img/arm-e-thumb.jpg",
+      "imageWebp": "img/arm-e.webp",
+      "thumbWebp": "img/arm-e-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "arm-f",
+      "name": "Arm F",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/arm-f.jpg"
+      ],
+      "thumbs": [
+        "img/arm-f-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/arm-f.webp"
+      ],
+      "thumbsWebp": [
+        "img/arm-f-thumb.webp"
+      ],
+      "image": "img/arm-f.jpg",
+      "thumb": "img/arm-f-thumb.jpg",
+      "imageWebp": "img/arm-f.webp",
+      "thumbWebp": "img/arm-f-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Accessory"
       ]
     },
     {
@@ -575,7 +823,7 @@
       "thumb": "img/armageddon-librarian-bare-head-a-thumb.jpg",
       "imageWebp": "img/armageddon-librarian-bare-head-a.webp",
       "thumbWebp": "img/armageddon-librarian-bare-head-a-thumb.webp",
-      "qty": 1,
+      "qty": 0,
       "keywords": [
         "Head",
         "Bare Head",
@@ -888,6 +1136,37 @@
         "Head",
         "Helmet",
         "Tacticus"
+      ]
+    },
+    {
+      "id": "assault-cannon",
+      "name": "Assault Cannon",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/assault-cannon.jpg"
+      ],
+      "thumbs": [
+        "img/assault-cannon-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/assault-cannon.webp"
+      ],
+      "thumbsWebp": [
+        "img/assault-cannon-thumb.webp"
+      ],
+      "image": "img/assault-cannon.jpg",
+      "thumb": "img/assault-cannon-thumb.jpg",
+      "imageWebp": "img/assault-cannon.webp",
+      "thumbWebp": "img/assault-cannon-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Weapon"
       ]
     },
     {
@@ -1416,6 +1695,37 @@
       ]
     },
     {
+      "id": "banner",
+      "name": "Banner",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/banner.jpg"
+      ],
+      "thumbs": [
+        "img/banner-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/banner.webp"
+      ],
+      "thumbsWebp": [
+        "img/banner-thumb.webp"
+      ],
+      "image": "img/banner.jpg",
+      "thumb": "img/banner-thumb.jpg",
+      "imageWebp": "img/banner.webp",
+      "thumbWebp": "img/banner-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Banner"
+      ]
+    },
+    {
       "id": "bare-head-a",
       "name": "Bare Head A",
       "armourType": "Tacticus",
@@ -1877,7 +2187,7 @@
       "thumb": "img/belial-tilting-shield-thumb.jpg",
       "imageWebp": "img/belial-tilting-shield.webp",
       "thumbWebp": "img/belial-tilting-shield-thumb.webp",
-      "qty": 1,
+      "qty": 0,
       "keywords": [
         "Terminator"
       ]
@@ -4615,6 +4925,38 @@
       ]
     },
     {
+      "id": "chainfist",
+      "name": "Chainfist",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/chainfist.jpg"
+      ],
+      "thumbs": [
+        "img/chainfist-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/chainfist.webp"
+      ],
+      "thumbsWebp": [
+        "img/chainfist-thumb.webp"
+      ],
+      "image": "img/chainfist.jpg",
+      "thumb": "img/chainfist-thumb.jpg",
+      "imageWebp": "img/chainfist.webp",
+      "thumbWebp": "img/chainfist-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Weapon",
+        "Chainfist"
+      ]
+    },
+    {
       "id": "chaplain-on-bike-bare-head",
       "name": "Chaplain on Bike Bare Head",
       "armourType": "Tacticus",
@@ -5029,6 +5371,223 @@
       ]
     },
     {
+      "id": "combat-knife-a",
+      "name": "Combat Knife A",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/combat-knife-a.jpg"
+      ],
+      "thumbs": [
+        "img/combat-knife-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/combat-knife-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/combat-knife-a-thumb.webp"
+      ],
+      "image": "img/combat-knife-a.jpg",
+      "thumb": "img/combat-knife-a-thumb.jpg",
+      "imageWebp": "img/combat-knife-a.webp",
+      "thumbWebp": "img/combat-knife-a-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Weapon"
+      ]
+    },
+    {
+      "id": "combat-knife-b",
+      "name": "Combat Knife B",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/combat-knife-b.jpg"
+      ],
+      "thumbs": [
+        "img/combat-knife-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/combat-knife-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/combat-knife-b-thumb.webp"
+      ],
+      "image": "img/combat-knife-b.jpg",
+      "thumb": "img/combat-knife-b-thumb.jpg",
+      "imageWebp": "img/combat-knife-b.webp",
+      "thumbWebp": "img/combat-knife-b-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Weapon"
+      ]
+    },
+    {
+      "id": "combat-knife-c",
+      "name": "Combat Knife C",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/combat-knife-c.jpg"
+      ],
+      "thumbs": [
+        "img/combat-knife-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/combat-knife-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/combat-knife-c-thumb.webp"
+      ],
+      "image": "img/combat-knife-c.jpg",
+      "thumb": "img/combat-knife-c-thumb.jpg",
+      "imageWebp": "img/combat-knife-c.webp",
+      "thumbWebp": "img/combat-knife-c-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Weapon"
+      ]
+    },
+    {
+      "id": "combat-knife-d",
+      "name": "Combat Knife D",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/combat-knife-d.jpg"
+      ],
+      "thumbs": [
+        "img/combat-knife-d-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/combat-knife-d.webp"
+      ],
+      "thumbsWebp": [
+        "img/combat-knife-d-thumb.webp"
+      ],
+      "image": "img/combat-knife-d.jpg",
+      "thumb": "img/combat-knife-d-thumb.jpg",
+      "imageWebp": "img/combat-knife-d.webp",
+      "thumbWebp": "img/combat-knife-d-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Weapon"
+      ]
+    },
+    {
+      "id": "combat-knife-e",
+      "name": "Combat Knife E",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/combat-knife-e.jpg"
+      ],
+      "thumbs": [
+        "img/combat-knife-e-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/combat-knife-e.webp"
+      ],
+      "thumbsWebp": [
+        "img/combat-knife-e-thumb.webp"
+      ],
+      "image": "img/combat-knife-e.jpg",
+      "thumb": "img/combat-knife-e-thumb.jpg",
+      "imageWebp": "img/combat-knife-e.webp",
+      "thumbWebp": "img/combat-knife-e-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Weapon"
+      ]
+    },
+    {
+      "id": "combat-knife-f",
+      "name": "Combat Knife F",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/combat-knife-f.jpg"
+      ],
+      "thumbs": [
+        "img/combat-knife-f-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/combat-knife-f.webp"
+      ],
+      "thumbsWebp": [
+        "img/combat-knife-f-thumb.webp"
+      ],
+      "image": "img/combat-knife-f.jpg",
+      "thumb": "img/combat-knife-f-thumb.jpg",
+      "imageWebp": "img/combat-knife-f.webp",
+      "thumbWebp": "img/combat-knife-f-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Weapon"
+      ]
+    },
+    {
+      "id": "combat-knife-g",
+      "name": "Combat Knife G",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/combat-knife-g.jpg"
+      ],
+      "thumbs": [
+        "img/combat-knife-g-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/combat-knife-g.webp"
+      ],
+      "thumbsWebp": [
+        "img/combat-knife-g-thumb.webp"
+      ],
+      "image": "img/combat-knife-g.jpg",
+      "thumb": "img/combat-knife-g-thumb.jpg",
+      "imageWebp": "img/combat-knife-g.webp",
+      "thumbWebp": "img/combat-knife-g-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Weapon"
+      ]
+    },
+    {
       "id": "dark-angel-icon-a",
       "name": "Dark Angel Icon A",
       "armourType": "Vehicle",
@@ -5146,7 +5705,7 @@
       "thumb": "img/dark-angel-icon-d-thumb.jpg",
       "imageWebp": "img/dark-angel-icon-d.webp",
       "thumbWebp": "img/dark-angel-icon-d-thumb.webp",
-      "qty": 2,
+      "qty": 1,
       "keywords": [
         "Vehicle",
         "Accessory"
@@ -5384,7 +5943,7 @@
       "thumb": "img/dark-angels-deathwing-knights-head-g-thumb.jpg",
       "imageWebp": "img/dark-angels-deathwing-knights-head-g.webp",
       "thumbWebp": "img/dark-angels-deathwing-knights-head-g-thumb.webp",
-      "qty": 1,
+      "qty": 0,
       "keywords": [
         "Head",
         "Bare Head",
@@ -5519,7 +6078,7 @@
       "thumb": "img/dark-angels-deathwing-knights-shoulder-pad-a-thumb.jpg",
       "imageWebp": "img/dark-angels-deathwing-knights-shoulder-pad-a.webp",
       "thumbWebp": "img/dark-angels-deathwing-knights-shoulder-pad-a-thumb.webp",
-      "qty": 1,
+      "qty": 0,
       "keywords": [
         "Shoulder Pad",
         "Terminator"
@@ -5923,7 +6482,7 @@
       "thumb": "img/dark-angels-upgrades-gravis-shoulder-pad-a-thumb.jpg",
       "imageWebp": "img/dark-angels-upgrades-gravis-shoulder-pad-a.webp",
       "thumbWebp": "img/dark-angels-upgrades-gravis-shoulder-pad-a-thumb.webp",
-      "qty": 11,
+      "qty": 7,
       "keywords": [
         "Shoulder Pad",
         "Gravis"
@@ -5954,7 +6513,7 @@
       "thumb": "img/dark-angels-upgrades-gravis-shoulder-pad-b-thumb.jpg",
       "imageWebp": "img/dark-angels-upgrades-gravis-shoulder-pad-b.webp",
       "thumbWebp": "img/dark-angels-upgrades-gravis-shoulder-pad-b-thumb.webp",
-      "qty": 2,
+      "qty": 0,
       "keywords": [
         "Shoulder Pad",
         "Gravis"
@@ -7234,7 +7793,7 @@
       "thumb": "img/deathwatch-icon-a-thumb.jpg",
       "imageWebp": "img/deathwatch-icon-a.webp",
       "thumbWebp": "img/deathwatch-icon-a-thumb.webp",
-      "qty": 2,
+      "qty": 1,
       "keywords": [
         "Accessory"
       ]
@@ -7267,6 +7826,662 @@
       "qty": 5,
       "keywords": [
         "Accessory"
+      ]
+    },
+    {
+      "id": "deathwing-command-cape",
+      "name": "Deathwing Command Cape",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/deathwing-command-cape.jpg"
+      ],
+      "thumbs": [
+        "img/deathwing-command-cape-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/deathwing-command-cape.webp"
+      ],
+      "thumbsWebp": [
+        "img/deathwing-command-cape-thumb.webp"
+      ],
+      "image": "img/deathwing-command-cape.jpg",
+      "thumb": "img/deathwing-command-cape-thumb.jpg",
+      "imageWebp": "img/deathwing-command-cape.webp",
+      "thumbWebp": "img/deathwing-command-cape-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Cloak"
+      ]
+    },
+    {
+      "id": "deathwing-command-head-c",
+      "name": "Deathwing Command Head C",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/deathwing-command-head-c.jpg"
+      ],
+      "thumbs": [
+        "img/deathwing-command-head-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/deathwing-command-head-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/deathwing-command-head-c-thumb.webp"
+      ],
+      "image": "img/deathwing-command-head-c.jpg",
+      "thumb": "img/deathwing-command-head-c-thumb.jpg",
+      "imageWebp": "img/deathwing-command-head-c.webp",
+      "thumbWebp": "img/deathwing-command-head-c-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Head"
+      ]
+    },
+    {
+      "id": "deathwing-command-knife",
+      "name": "Deathwing Command Knife",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/deathwing-command-knife.jpg"
+      ],
+      "thumbs": [
+        "img/deathwing-command-knife-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/deathwing-command-knife.webp"
+      ],
+      "thumbsWebp": [
+        "img/deathwing-command-knife-thumb.webp"
+      ],
+      "image": "img/deathwing-command-knife.jpg",
+      "thumb": "img/deathwing-command-knife-thumb.jpg",
+      "imageWebp": "img/deathwing-command-knife.webp",
+      "thumbWebp": "img/deathwing-command-knife-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Weapon"
+      ]
+    },
+    {
+      "id": "deathwing-command-mace-of-absolution-a",
+      "name": "Deathwing Command Mace Of Absolution A",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/deathwing-command-mace-of-absolution-a.jpg"
+      ],
+      "thumbs": [
+        "img/deathwing-command-mace-of-absolution-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/deathwing-command-mace-of-absolution-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/deathwing-command-mace-of-absolution-a-thumb.webp"
+      ],
+      "image": "img/deathwing-command-mace-of-absolution-a.jpg",
+      "thumb": "img/deathwing-command-mace-of-absolution-a-thumb.jpg",
+      "imageWebp": "img/deathwing-command-mace-of-absolution-a.webp",
+      "thumbWebp": "img/deathwing-command-mace-of-absolution-a-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Weapon",
+        "Mace of Absolution"
+      ]
+    },
+    {
+      "id": "deathwing-command-mace-of-absolution-b",
+      "name": "Deathwing Command Mace Of Absolution B",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/deathwing-command-mace-of-absolution-b.jpg"
+      ],
+      "thumbs": [
+        "img/deathwing-command-mace-of-absolution-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/deathwing-command-mace-of-absolution-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/deathwing-command-mace-of-absolution-b-thumb.webp"
+      ],
+      "image": "img/deathwing-command-mace-of-absolution-b.jpg",
+      "thumb": "img/deathwing-command-mace-of-absolution-b-thumb.jpg",
+      "imageWebp": "img/deathwing-command-mace-of-absolution-b.webp",
+      "thumbWebp": "img/deathwing-command-mace-of-absolution-b-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Weapon",
+        "Mace of Absolution"
+      ]
+    },
+    {
+      "id": "deathwing-command-mace-of-absolution-c",
+      "name": "Deathwing Command Mace Of Absolution C",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/deathwing-command-mace-of-absolution-c.jpg"
+      ],
+      "thumbs": [
+        "img/deathwing-command-mace-of-absolution-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/deathwing-command-mace-of-absolution-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/deathwing-command-mace-of-absolution-c-thumb.webp"
+      ],
+      "image": "img/deathwing-command-mace-of-absolution-c.jpg",
+      "thumb": "img/deathwing-command-mace-of-absolution-c-thumb.jpg",
+      "imageWebp": "img/deathwing-command-mace-of-absolution-c.webp",
+      "thumbWebp": "img/deathwing-command-mace-of-absolution-c-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Weapon",
+        "Mace of Absolution"
+      ]
+    },
+    {
+      "id": "deathwing-command-mace-of-absolution-d",
+      "name": "Deathwing Command Mace Of Absolution D",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/deathwing-command-mace-of-absolution-d.jpg"
+      ],
+      "thumbs": [
+        "img/deathwing-command-mace-of-absolution-d-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/deathwing-command-mace-of-absolution-d.webp"
+      ],
+      "thumbsWebp": [
+        "img/deathwing-command-mace-of-absolution-d-thumb.webp"
+      ],
+      "image": "img/deathwing-command-mace-of-absolution-d.jpg",
+      "thumb": "img/deathwing-command-mace-of-absolution-d-thumb.jpg",
+      "imageWebp": "img/deathwing-command-mace-of-absolution-d.webp",
+      "thumbWebp": "img/deathwing-command-mace-of-absolution-d-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Weapon",
+        "Mace of Absolution"
+      ]
+    },
+    {
+      "id": "deathwing-command-power-sword",
+      "name": "Deathwing Command Power Sword",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/deathwing-command-power-sword.jpg"
+      ],
+      "thumbs": [
+        "img/deathwing-command-power-sword-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/deathwing-command-power-sword.webp"
+      ],
+      "thumbsWebp": [
+        "img/deathwing-command-power-sword-thumb.webp"
+      ],
+      "image": "img/deathwing-command-power-sword.jpg",
+      "thumb": "img/deathwing-command-power-sword-thumb.jpg",
+      "imageWebp": "img/deathwing-command-power-sword.webp",
+      "thumbWebp": "img/deathwing-command-power-sword-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Weapon",
+        "Power Sword"
+      ]
+    },
+    {
+      "id": "deathwing-command-shoulder-pad-a",
+      "name": "Deathwing Command Shoulder Pad A",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/deathwing-command-shoulder-pad-a.jpg"
+      ],
+      "thumbs": [
+        "img/deathwing-command-shoulder-pad-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/deathwing-command-shoulder-pad-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/deathwing-command-shoulder-pad-a-thumb.webp"
+      ],
+      "image": "img/deathwing-command-shoulder-pad-a.jpg",
+      "thumb": "img/deathwing-command-shoulder-pad-a-thumb.jpg",
+      "imageWebp": "img/deathwing-command-shoulder-pad-a.webp",
+      "thumbWebp": "img/deathwing-command-shoulder-pad-a-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Shoulder Pad"
+      ]
+    },
+    {
+      "id": "deathwing-command-shoulder-pad-b",
+      "name": "Deathwing Command Shoulder Pad B",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/deathwing-command-shoulder-pad-b.jpg"
+      ],
+      "thumbs": [
+        "img/deathwing-command-shoulder-pad-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/deathwing-command-shoulder-pad-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/deathwing-command-shoulder-pad-b-thumb.webp"
+      ],
+      "image": "img/deathwing-command-shoulder-pad-b.jpg",
+      "thumb": "img/deathwing-command-shoulder-pad-b-thumb.jpg",
+      "imageWebp": "img/deathwing-command-shoulder-pad-b.webp",
+      "thumbWebp": "img/deathwing-command-shoulder-pad-b-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Shoulder Pad"
+      ]
+    },
+    {
+      "id": "deathwing-command-shoulder-pad-c",
+      "name": "Deathwing Command Shoulder Pad C",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/deathwing-command-shoulder-pad-c.jpg"
+      ],
+      "thumbs": [
+        "img/deathwing-command-shoulder-pad-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/deathwing-command-shoulder-pad-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/deathwing-command-shoulder-pad-c-thumb.webp"
+      ],
+      "image": "img/deathwing-command-shoulder-pad-c.jpg",
+      "thumb": "img/deathwing-command-shoulder-pad-c-thumb.jpg",
+      "imageWebp": "img/deathwing-command-shoulder-pad-c.webp",
+      "thumbWebp": "img/deathwing-command-shoulder-pad-c-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Shoulder Pad"
+      ]
+    },
+    {
+      "id": "deathwing-command-shoulder-pad-d",
+      "name": "Deathwing Command Shoulder Pad D",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/deathwing-command-shoulder-pad-d.jpg"
+      ],
+      "thumbs": [
+        "img/deathwing-command-shoulder-pad-d-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/deathwing-command-shoulder-pad-d.webp"
+      ],
+      "thumbsWebp": [
+        "img/deathwing-command-shoulder-pad-d-thumb.webp"
+      ],
+      "image": "img/deathwing-command-shoulder-pad-d.jpg",
+      "thumb": "img/deathwing-command-shoulder-pad-d-thumb.jpg",
+      "imageWebp": "img/deathwing-command-shoulder-pad-d.webp",
+      "thumbWebp": "img/deathwing-command-shoulder-pad-d-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Shoulder Pad"
+      ]
+    },
+    {
+      "id": "deathwing-command-shoulder-pad-e",
+      "name": "Deathwing Command Shoulder Pad E",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/deathwing-command-shoulder-pad-e.jpg"
+      ],
+      "thumbs": [
+        "img/deathwing-command-shoulder-pad-e-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/deathwing-command-shoulder-pad-e.webp"
+      ],
+      "thumbsWebp": [
+        "img/deathwing-command-shoulder-pad-e-thumb.webp"
+      ],
+      "image": "img/deathwing-command-shoulder-pad-e.jpg",
+      "thumb": "img/deathwing-command-shoulder-pad-e-thumb.jpg",
+      "imageWebp": "img/deathwing-command-shoulder-pad-e.webp",
+      "thumbWebp": "img/deathwing-command-shoulder-pad-e-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Shoulder Pad"
+      ]
+    },
+    {
+      "id": "deathwing-command-shoulder-pad-f",
+      "name": "Deathwing Command Shoulder Pad F",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/deathwing-command-shoulder-pad-f.jpg"
+      ],
+      "thumbs": [
+        "img/deathwing-command-shoulder-pad-f-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/deathwing-command-shoulder-pad-f.webp"
+      ],
+      "thumbsWebp": [
+        "img/deathwing-command-shoulder-pad-f-thumb.webp"
+      ],
+      "image": "img/deathwing-command-shoulder-pad-f.jpg",
+      "thumb": "img/deathwing-command-shoulder-pad-f-thumb.jpg",
+      "imageWebp": "img/deathwing-command-shoulder-pad-f.webp",
+      "thumbWebp": "img/deathwing-command-shoulder-pad-f-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Shoulder Pad"
+      ]
+    },
+    {
+      "id": "deathwing-command-shoulder-pad-g",
+      "name": "Deathwing Command Shoulder Pad G",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/deathwing-command-shoulder-pad-g.jpg"
+      ],
+      "thumbs": [
+        "img/deathwing-command-shoulder-pad-g-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/deathwing-command-shoulder-pad-g.webp"
+      ],
+      "thumbsWebp": [
+        "img/deathwing-command-shoulder-pad-g-thumb.webp"
+      ],
+      "image": "img/deathwing-command-shoulder-pad-g.jpg",
+      "thumb": "img/deathwing-command-shoulder-pad-g-thumb.jpg",
+      "imageWebp": "img/deathwing-command-shoulder-pad-g.webp",
+      "thumbWebp": "img/deathwing-command-shoulder-pad-g-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Shoulder Pad"
+      ]
+    },
+    {
+      "id": "deathwing-command-shoulder-pad-h",
+      "name": "Deathwing Command Shoulder Pad H",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/deathwing-command-shoulder-pad-h.jpg"
+      ],
+      "thumbs": [
+        "img/deathwing-command-shoulder-pad-h-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/deathwing-command-shoulder-pad-h.webp"
+      ],
+      "thumbsWebp": [
+        "img/deathwing-command-shoulder-pad-h-thumb.webp"
+      ],
+      "image": "img/deathwing-command-shoulder-pad-h.jpg",
+      "thumb": "img/deathwing-command-shoulder-pad-h-thumb.jpg",
+      "imageWebp": "img/deathwing-command-shoulder-pad-h.webp",
+      "thumbWebp": "img/deathwing-command-shoulder-pad-h-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Shoulder Pad"
+      ]
+    },
+    {
+      "id": "deathwing-command-shoulder-pad-i",
+      "name": "Deathwing Command Shoulder Pad I",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/deathwing-command-shoulder-pad-i.jpg"
+      ],
+      "thumbs": [
+        "img/deathwing-command-shoulder-pad-i-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/deathwing-command-shoulder-pad-i.webp"
+      ],
+      "thumbsWebp": [
+        "img/deathwing-command-shoulder-pad-i-thumb.webp"
+      ],
+      "image": "img/deathwing-command-shoulder-pad-i.jpg",
+      "thumb": "img/deathwing-command-shoulder-pad-i-thumb.jpg",
+      "imageWebp": "img/deathwing-command-shoulder-pad-i.webp",
+      "thumbWebp": "img/deathwing-command-shoulder-pad-i-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Shoulder Pad"
+      ]
+    },
+    {
+      "id": "deathwing-command-storm-shield-c",
+      "name": "Deathwing Command Storm Shield C",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/deathwing-command-storm-shield-c.jpg"
+      ],
+      "thumbs": [
+        "img/deathwing-command-storm-shield-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/deathwing-command-storm-shield-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/deathwing-command-storm-shield-c-thumb.webp"
+      ],
+      "image": "img/deathwing-command-storm-shield-c.jpg",
+      "thumb": "img/deathwing-command-storm-shield-c-thumb.jpg",
+      "imageWebp": "img/deathwing-command-storm-shield-c.webp",
+      "thumbWebp": "img/deathwing-command-storm-shield-c-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Shield"
+      ]
+    },
+    {
+      "id": "deathwing-command-torso-a",
+      "name": "Deathwing Command Torso A",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/deathwing-command-torso-a.jpg"
+      ],
+      "thumbs": [
+        "img/deathwing-command-torso-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/deathwing-command-torso-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/deathwing-command-torso-a-thumb.webp"
+      ],
+      "image": "img/deathwing-command-torso-a.jpg",
+      "thumb": "img/deathwing-command-torso-a-thumb.jpg",
+      "imageWebp": "img/deathwing-command-torso-a.webp",
+      "thumbWebp": "img/deathwing-command-torso-a-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Torso"
+      ]
+    },
+    {
+      "id": "deathwing-command-torso-b",
+      "name": "Deathwing Command Torso B",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/deathwing-command-torso-b.jpg"
+      ],
+      "thumbs": [
+        "img/deathwing-command-torso-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/deathwing-command-torso-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/deathwing-command-torso-b-thumb.webp"
+      ],
+      "image": "img/deathwing-command-torso-b.jpg",
+      "thumb": "img/deathwing-command-torso-b-thumb.jpg",
+      "imageWebp": "img/deathwing-command-torso-b.webp",
+      "thumbWebp": "img/deathwing-command-torso-b-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Torso"
+      ]
+    },
+    {
+      "id": "deathwing-command-torso-c",
+      "name": "Deathwing Command Torso C",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/deathwing-command-torso-c.jpg"
+      ],
+      "thumbs": [
+        "img/deathwing-command-torso-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/deathwing-command-torso-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/deathwing-command-torso-c-thumb.webp"
+      ],
+      "image": "img/deathwing-command-torso-c.jpg",
+      "thumb": "img/deathwing-command-torso-c-thumb.jpg",
+      "imageWebp": "img/deathwing-command-torso-c.webp",
+      "thumbWebp": "img/deathwing-command-torso-c-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Torso"
       ]
     },
     {
@@ -7416,7 +8631,7 @@
       "thumb": "img/dreadnought-plate-c-thumb.jpg",
       "imageWebp": "img/dreadnought-plate-c.webp",
       "thumbWebp": "img/dreadnought-plate-c-thumb.webp",
-      "qty": 2,
+      "qty": 1,
       "keywords": [
         "Vehicle",
         "Accessory"
@@ -7495,6 +8710,37 @@
       "keywords": [
         "Vehicle",
         "Accessory"
+      ]
+    },
+    {
+      "id": "flail-of-the-unforgiven",
+      "name": "Flail Of The Unforgiven",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/flail-of-the-unforgiven.jpg"
+      ],
+      "thumbs": [
+        "img/flail-of-the-unforgiven-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/flail-of-the-unforgiven.webp"
+      ],
+      "thumbsWebp": [
+        "img/flail-of-the-unforgiven-thumb.webp"
+      ],
+      "image": "img/flail-of-the-unforgiven.jpg",
+      "thumb": "img/flail-of-the-unforgiven-thumb.jpg",
+      "imageWebp": "img/flail-of-the-unforgiven.webp",
+      "thumbWebp": "img/flail-of-the-unforgiven-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Weapon"
       ]
     },
     {
@@ -7615,6 +8861,442 @@
       ]
     },
     {
+      "id": "grapnel-launcher-a",
+      "name": "Grapnel Launcher A",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/grapnel-launcher-a.jpg"
+      ],
+      "thumbs": [
+        "img/grapnel-launcher-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/grapnel-launcher-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/grapnel-launcher-a-thumb.webp"
+      ],
+      "image": "img/grapnel-launcher-a.jpg",
+      "thumb": "img/grapnel-launcher-a-thumb.jpg",
+      "imageWebp": "img/grapnel-launcher-a.webp",
+      "thumbWebp": "img/grapnel-launcher-a-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Weapon",
+        "Grapnel Launcher"
+      ]
+    },
+    {
+      "id": "grapnel-launcher-b",
+      "name": "Grapnel Launcher B",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/grapnel-launcher-b.jpg"
+      ],
+      "thumbs": [
+        "img/grapnel-launcher-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/grapnel-launcher-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/grapnel-launcher-b-thumb.webp"
+      ],
+      "image": "img/grapnel-launcher-b.jpg",
+      "thumb": "img/grapnel-launcher-b-thumb.jpg",
+      "imageWebp": "img/grapnel-launcher-b.webp",
+      "thumbWebp": "img/grapnel-launcher-b-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Weapon",
+        "Grapnel Launcher"
+      ]
+    },
+    {
+      "id": "grav-chute",
+      "name": "Grav Chute",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/grav-chute.jpg"
+      ],
+      "thumbs": [
+        "img/grav-chute-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/grav-chute.webp"
+      ],
+      "thumbsWebp": [
+        "img/grav-chute-thumb.webp"
+      ],
+      "image": "img/grav-chute.jpg",
+      "thumb": "img/grav-chute-thumb.jpg",
+      "imageWebp": "img/grav-chute.webp",
+      "thumbWebp": "img/grav-chute-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "gravis-shoulder-pad",
+      "name": "Gravis Shoulder Pad",
+      "armourType": "Gravis",
+      "kits": [
+        "Deathwatch - Upgrades"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/gravis-shoulder-pad.jpg"
+      ],
+      "thumbs": [
+        "img/gravis-shoulder-pad-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/gravis-shoulder-pad.webp"
+      ],
+      "thumbsWebp": [
+        "img/gravis-shoulder-pad-thumb.webp"
+      ],
+      "image": "img/gravis-shoulder-pad.jpg",
+      "thumb": "img/gravis-shoulder-pad-thumb.jpg",
+      "imageWebp": "img/gravis-shoulder-pad.webp",
+      "thumbWebp": "img/gravis-shoulder-pad-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Shoulder Pad",
+        "Gravis"
+      ]
+    },
+    {
+      "id": "grenades-a",
+      "name": "Grenades A",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/grenades-a.jpg"
+      ],
+      "thumbs": [
+        "img/grenades-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/grenades-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/grenades-a-thumb.webp"
+      ],
+      "image": "img/grenades-a.jpg",
+      "thumb": "img/grenades-a-thumb.jpg",
+      "imageWebp": "img/grenades-a.webp",
+      "thumbWebp": "img/grenades-a-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "grenades-b",
+      "name": "Grenades B",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/grenades-b.jpg"
+      ],
+      "thumbs": [
+        "img/grenades-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/grenades-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/grenades-b-thumb.webp"
+      ],
+      "image": "img/grenades-b.jpg",
+      "thumb": "img/grenades-b-thumb.jpg",
+      "imageWebp": "img/grenades-b.webp",
+      "thumbWebp": "img/grenades-b-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "grenades-c",
+      "name": "Grenades C",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/grenades-c.jpg"
+      ],
+      "thumbs": [
+        "img/grenades-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/grenades-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/grenades-c-thumb.webp"
+      ],
+      "image": "img/grenades-c.jpg",
+      "thumb": "img/grenades-c-thumb.jpg",
+      "imageWebp": "img/grenades-c.webp",
+      "thumbWebp": "img/grenades-c-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "grenades-d",
+      "name": "Grenades D",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/grenades-d.jpg"
+      ],
+      "thumbs": [
+        "img/grenades-d-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/grenades-d.webp"
+      ],
+      "thumbsWebp": [
+        "img/grenades-d-thumb.webp"
+      ],
+      "image": "img/grenades-d.jpg",
+      "thumb": "img/grenades-d-thumb.jpg",
+      "imageWebp": "img/grenades-d.webp",
+      "thumbWebp": "img/grenades-d-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "grenades-e",
+      "name": "Grenades E",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/grenades-e.jpg"
+      ],
+      "thumbs": [
+        "img/grenades-e-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/grenades-e.webp"
+      ],
+      "thumbsWebp": [
+        "img/grenades-e-thumb.webp"
+      ],
+      "image": "img/grenades-e.jpg",
+      "thumb": "img/grenades-e-thumb.jpg",
+      "imageWebp": "img/grenades-e.webp",
+      "thumbWebp": "img/grenades-e-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "grenades-f",
+      "name": "Grenades F",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/grenades-f.jpg"
+      ],
+      "thumbs": [
+        "img/grenades-f-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/grenades-f.webp"
+      ],
+      "thumbsWebp": [
+        "img/grenades-f-thumb.webp"
+      ],
+      "image": "img/grenades-f.jpg",
+      "thumb": "img/grenades-f-thumb.jpg",
+      "imageWebp": "img/grenades-f.webp",
+      "thumbWebp": "img/grenades-f-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "grenades-g",
+      "name": "Grenades G",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/grenades-g.jpg"
+      ],
+      "thumbs": [
+        "img/grenades-g-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/grenades-g.webp"
+      ],
+      "thumbsWebp": [
+        "img/grenades-g-thumb.webp"
+      ],
+      "image": "img/grenades-g.jpg",
+      "thumb": "img/grenades-g-thumb.jpg",
+      "imageWebp": "img/grenades-g.webp",
+      "thumbWebp": "img/grenades-g-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "grenades-h",
+      "name": "Grenades H",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/grenades-h.jpg"
+      ],
+      "thumbs": [
+        "img/grenades-h-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/grenades-h.webp"
+      ],
+      "thumbsWebp": [
+        "img/grenades-h-thumb.webp"
+      ],
+      "image": "img/grenades-h.jpg",
+      "thumb": "img/grenades-h-thumb.jpg",
+      "imageWebp": "img/grenades-h.webp",
+      "thumbWebp": "img/grenades-h-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "grenades-i",
+      "name": "Grenades I",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/grenades-i.jpg"
+      ],
+      "thumbs": [
+        "img/grenades-i-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/grenades-i.webp"
+      ],
+      "thumbsWebp": [
+        "img/grenades-i-thumb.webp"
+      ],
+      "image": "img/grenades-i.jpg",
+      "thumb": "img/grenades-i-thumb.jpg",
+      "imageWebp": "img/grenades-i.webp",
+      "thumbWebp": "img/grenades-i-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "grenades-j",
+      "name": "Grenades J",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/grenades-j.jpg"
+      ],
+      "thumbs": [
+        "img/grenades-j-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/grenades-j.webp"
+      ],
+      "thumbsWebp": [
+        "img/grenades-j-thumb.webp"
+      ],
+      "image": "img/grenades-j.jpg",
+      "thumb": "img/grenades-j-thumb.jpg",
+      "imageWebp": "img/grenades-j.webp",
+      "thumbWebp": "img/grenades-j-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Accessory"
+      ]
+    },
+    {
       "id": "grenades-launcher-bolt-rifle",
       "name": "Grenades Launcher & Bolt Rifle",
       "armourType": "Tacticus",
@@ -7709,6 +9391,37 @@
       "qty": 2,
       "keywords": [
         "Vehicle"
+      ]
+    },
+    {
+      "id": "halberd-of-caliban",
+      "name": "Halberd Of Caliban",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/halberd-of-caliban.jpg"
+      ],
+      "thumbs": [
+        "img/halberd-of-caliban-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/halberd-of-caliban.webp"
+      ],
+      "thumbsWebp": [
+        "img/halberd-of-caliban-thumb.webp"
+      ],
+      "image": "img/halberd-of-caliban.jpg",
+      "thumb": "img/halberd-of-caliban-thumb.jpg",
+      "imageWebp": "img/halberd-of-caliban.webp",
+      "thumbWebp": "img/halberd-of-caliban-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Weapon"
       ]
     },
     {
@@ -7820,6 +9533,68 @@
       ]
     },
     {
+      "id": "head-a",
+      "name": "Head A",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/head-a.jpg"
+      ],
+      "thumbs": [
+        "img/head-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/head-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/head-a-thumb.webp"
+      ],
+      "image": "img/head-a.jpg",
+      "thumb": "img/head-a-thumb.jpg",
+      "imageWebp": "img/head-a.webp",
+      "thumbWebp": "img/head-a-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Head"
+      ]
+    },
+    {
+      "id": "head-b",
+      "name": "Head B",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/head-b.jpg"
+      ],
+      "thumbs": [
+        "img/head-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/head-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/head-b-thumb.webp"
+      ],
+      "image": "img/head-b.jpg",
+      "thumb": "img/head-b-thumb.jpg",
+      "imageWebp": "img/head-b.webp",
+      "thumbWebp": "img/head-b-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Head"
+      ]
+    },
+    {
       "id": "head-b-death-company",
       "name": "Head B Death Company",
       "armourType": null,
@@ -7912,6 +9687,37 @@
       ]
     },
     {
+      "id": "head-d",
+      "name": "Head D",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/head-d.jpg"
+      ],
+      "thumbs": [
+        "img/head-d-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/head-d.webp"
+      ],
+      "thumbsWebp": [
+        "img/head-d-thumb.webp"
+      ],
+      "image": "img/head-d.jpg",
+      "thumb": "img/head-d-thumb.jpg",
+      "imageWebp": "img/head-d.webp",
+      "thumbWebp": "img/head-d-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Head"
+      ]
+    },
+    {
       "id": "head-d-death-company",
       "name": "Head D Death Company",
       "armourType": null,
@@ -7938,6 +9744,37 @@
       "thumbWebp": "img/head-d-death-company-thumb.webp",
       "qty": 0,
       "keywords": [
+        "Head"
+      ]
+    },
+    {
+      "id": "head-e",
+      "name": "Head E",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/head-e.jpg"
+      ],
+      "thumbs": [
+        "img/head-e-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/head-e.webp"
+      ],
+      "thumbsWebp": [
+        "img/head-e-thumb.webp"
+      ],
+      "image": "img/head-e.jpg",
+      "thumb": "img/head-e-thumb.jpg",
+      "imageWebp": "img/head-e.webp",
+      "thumbWebp": "img/head-e-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
         "Head"
       ]
     },
@@ -7972,6 +9809,37 @@
       ]
     },
     {
+      "id": "head-f",
+      "name": "Head F",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/head-f.jpg"
+      ],
+      "thumbs": [
+        "img/head-f-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/head-f.webp"
+      ],
+      "thumbsWebp": [
+        "img/head-f-thumb.webp"
+      ],
+      "image": "img/head-f.jpg",
+      "thumb": "img/head-f-thumb.jpg",
+      "imageWebp": "img/head-f.webp",
+      "thumbWebp": "img/head-f-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Head"
+      ]
+    },
+    {
       "id": "head-f-death-company",
       "name": "Head F Death Company",
       "armourType": null,
@@ -8002,6 +9870,37 @@
       ]
     },
     {
+      "id": "head-g",
+      "name": "Head G",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/head-g.jpg"
+      ],
+      "thumbs": [
+        "img/head-g-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/head-g.webp"
+      ],
+      "thumbsWebp": [
+        "img/head-g-thumb.webp"
+      ],
+      "image": "img/head-g.jpg",
+      "thumb": "img/head-g-thumb.jpg",
+      "imageWebp": "img/head-g.webp",
+      "thumbWebp": "img/head-g-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Head"
+      ]
+    },
+    {
       "id": "head-g-death-company",
       "name": "Head G Death Company",
       "armourType": null,
@@ -8028,6 +9927,99 @@
       "thumbWebp": "img/head-g-death-company-thumb.webp",
       "qty": 0,
       "keywords": [
+        "Head"
+      ]
+    },
+    {
+      "id": "head-h",
+      "name": "Head H",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/head-h.jpg"
+      ],
+      "thumbs": [
+        "img/head-h-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/head-h.webp"
+      ],
+      "thumbsWebp": [
+        "img/head-h-thumb.webp"
+      ],
+      "image": "img/head-h.jpg",
+      "thumb": "img/head-h-thumb.jpg",
+      "imageWebp": "img/head-h.webp",
+      "thumbWebp": "img/head-h-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Head"
+      ]
+    },
+    {
+      "id": "head-i",
+      "name": "Head I",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/head-i.jpg"
+      ],
+      "thumbs": [
+        "img/head-i-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/head-i.webp"
+      ],
+      "thumbsWebp": [
+        "img/head-i-thumb.webp"
+      ],
+      "image": "img/head-i.jpg",
+      "thumb": "img/head-i-thumb.jpg",
+      "imageWebp": "img/head-i.webp",
+      "thumbWebp": "img/head-i-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Head"
+      ]
+    },
+    {
+      "id": "head-j",
+      "name": "Head J",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/head-j.jpg"
+      ],
+      "thumbs": [
+        "img/head-j-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/head-j.webp"
+      ],
+      "thumbsWebp": [
+        "img/head-j-thumb.webp"
+      ],
+      "image": "img/head-j.jpg",
+      "thumb": "img/head-j-thumb.jpg",
+      "imageWebp": "img/head-j.webp",
+      "thumbWebp": "img/head-j-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
         "Head"
       ]
     },
@@ -8300,6 +10292,38 @@
       ]
     },
     {
+      "id": "heavy-flamer",
+      "name": "Heavy Flamer",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/heavy-flamer.jpg"
+      ],
+      "thumbs": [
+        "img/heavy-flamer-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/heavy-flamer.webp"
+      ],
+      "thumbsWebp": [
+        "img/heavy-flamer-thumb.webp"
+      ],
+      "image": "img/heavy-flamer.jpg",
+      "thumb": "img/heavy-flamer-thumb.jpg",
+      "imageWebp": "img/heavy-flamer.webp",
+      "thumbWebp": "img/heavy-flamer-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Weapon",
+        "Heavy Flamer"
+      ]
+    },
+    {
       "id": "helmet",
       "name": "Helmet",
       "armourType": null,
@@ -8396,6 +10420,38 @@
         "Head",
         "Helmet",
         "Tacticus"
+      ]
+    },
+    {
+      "id": "helmet-champion-wings",
+      "name": "Helmet Champion Wings",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/helmet-champion-wings.jpg"
+      ],
+      "thumbs": [
+        "img/helmet-champion-wings-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/helmet-champion-wings.webp"
+      ],
+      "thumbsWebp": [
+        "img/helmet-champion-wings-thumb.webp"
+      ],
+      "image": "img/helmet-champion-wings.jpg",
+      "thumb": "img/helmet-champion-wings-thumb.jpg",
+      "imageWebp": "img/helmet-champion-wings.webp",
+      "thumbWebp": "img/helmet-champion-wings-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Head",
+        "Helmet"
       ]
     },
     {
@@ -8580,7 +10636,7 @@
       "thumb": "img/horus-heresy-space-marines-mkiii-command-squad-helmets-thumb.jpg",
       "imageWebp": "img/horus-heresy-space-marines-mkiii-command-squad-helmets.webp",
       "thumbWebp": "img/horus-heresy-space-marines-mkiii-command-squad-helmets-thumb.webp",
-      "qty": 5,
+      "qty": 4,
       "keywords": [
         "Head",
         "Helmet"
@@ -8769,7 +10825,7 @@
       "thumb": "img/inner-circle-bare-head-b-thumb.jpg",
       "imageWebp": "img/inner-circle-bare-head-b.webp",
       "thumbWebp": "img/inner-circle-bare-head-b-thumb.webp",
-      "qty": 2,
+      "qty": 1,
       "keywords": [
         "Bare Head",
         "Head",
@@ -10494,6 +12550,192 @@
       ]
     },
     {
+      "id": "legs-a",
+      "name": "Legs A",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/legs-a.jpg"
+      ],
+      "thumbs": [
+        "img/legs-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/legs-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/legs-a-thumb.webp"
+      ],
+      "image": "img/legs-a.jpg",
+      "thumb": "img/legs-a-thumb.jpg",
+      "imageWebp": "img/legs-a.webp",
+      "thumbWebp": "img/legs-a-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Legs"
+      ]
+    },
+    {
+      "id": "legs-b",
+      "name": "Legs B",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/legs-b.jpg"
+      ],
+      "thumbs": [
+        "img/legs-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/legs-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/legs-b-thumb.webp"
+      ],
+      "image": "img/legs-b.jpg",
+      "thumb": "img/legs-b-thumb.jpg",
+      "imageWebp": "img/legs-b.webp",
+      "thumbWebp": "img/legs-b-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Legs"
+      ]
+    },
+    {
+      "id": "legs-c",
+      "name": "Legs C",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/legs-c.jpg"
+      ],
+      "thumbs": [
+        "img/legs-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/legs-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/legs-c-thumb.webp"
+      ],
+      "image": "img/legs-c.jpg",
+      "thumb": "img/legs-c-thumb.jpg",
+      "imageWebp": "img/legs-c.webp",
+      "thumbWebp": "img/legs-c-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Legs"
+      ]
+    },
+    {
+      "id": "legs-d",
+      "name": "Legs D",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/legs-d.jpg"
+      ],
+      "thumbs": [
+        "img/legs-d-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/legs-d.webp"
+      ],
+      "thumbsWebp": [
+        "img/legs-d-thumb.webp"
+      ],
+      "image": "img/legs-d.jpg",
+      "thumb": "img/legs-d-thumb.jpg",
+      "imageWebp": "img/legs-d.webp",
+      "thumbWebp": "img/legs-d-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Legs"
+      ]
+    },
+    {
+      "id": "legs-e",
+      "name": "Legs E",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/legs-e.jpg"
+      ],
+      "thumbs": [
+        "img/legs-e-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/legs-e.webp"
+      ],
+      "thumbsWebp": [
+        "img/legs-e-thumb.webp"
+      ],
+      "image": "img/legs-e.jpg",
+      "thumb": "img/legs-e-thumb.jpg",
+      "imageWebp": "img/legs-e.webp",
+      "thumbWebp": "img/legs-e-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Legs"
+      ]
+    },
+    {
+      "id": "lightning-claws",
+      "name": "Lightning Claws",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/lightning-claws.jpg"
+      ],
+      "thumbs": [
+        "img/lightning-claws-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/lightning-claws.webp"
+      ],
+      "thumbsWebp": [
+        "img/lightning-claws-thumb.webp"
+      ],
+      "image": "img/lightning-claws.jpg",
+      "thumb": "img/lightning-claws-thumb.jpg",
+      "imageWebp": "img/lightning-claws.webp",
+      "thumbWebp": "img/lightning-claws-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Weapon"
+      ]
+    },
+    {
       "id": "mace-of-absolution-a",
       "name": "Mace of Absolution A",
       "armourType": "Terminator",
@@ -10727,7 +12969,7 @@
       "thumb": "img/marneus-calgar-in-armour-of-antilochus-cloak-thumb.jpg",
       "imageWebp": "img/marneus-calgar-in-armour-of-antilochus-cloak.webp",
       "thumbWebp": "img/marneus-calgar-in-armour-of-antilochus-cloak-thumb.webp",
-      "qty": 1,
+      "qty": 0,
       "keywords": [
         "Terminator"
       ],
@@ -10794,7 +13036,7 @@
       "thumb": "img/marneus-calgar-in-armour-of-antilochus-left-gauntlet-of-ultramar-thumb.jpg",
       "imageWebp": "img/marneus-calgar-in-armour-of-antilochus-left-gauntlet-of-ultramar.webp",
       "thumbWebp": "img/marneus-calgar-in-armour-of-antilochus-left-gauntlet-of-ultramar-thumb.webp",
-      "qty": 1,
+      "qty": 0,
       "keywords": [
         "Terminator"
       ]
@@ -10826,7 +13068,7 @@
       "thumb": "img/marneus-calgar-in-armour-of-antilochus-right-gauntlet-of-ultramar-thumb.jpg",
       "imageWebp": "img/marneus-calgar-in-armour-of-antilochus-right-gauntlet-of-ultramar.webp",
       "thumbWebp": "img/marneus-calgar-in-armour-of-antilochus-right-gauntlet-of-ultramar-thumb.webp",
-      "qty": 1,
+      "qty": 0,
       "keywords": [
         "Terminator"
       ]
@@ -10914,7 +13156,7 @@
       "thumb": "img/marneus-calgar-in-armour-of-antilochus-shoulderpad-b-thumb.jpg",
       "imageWebp": "img/marneus-calgar-in-armour-of-antilochus-shoulderpad-b.webp",
       "thumbWebp": "img/marneus-calgar-in-armour-of-antilochus-shoulderpad-b-thumb.webp",
-      "qty": 1,
+      "qty": 0,
       "keywords": [
         "Terminator"
       ]
@@ -10982,6 +13224,38 @@
       "keywords": [
         "Accessory",
         "Vehicle"
+      ]
+    },
+    {
+      "id": "missile-launcher",
+      "name": "Missile Launcher",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/missile-launcher.jpg"
+      ],
+      "thumbs": [
+        "img/missile-launcher-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/missile-launcher.webp"
+      ],
+      "thumbsWebp": [
+        "img/missile-launcher-thumb.webp"
+      ],
+      "image": "img/missile-launcher.jpg",
+      "thumb": "img/missile-launcher-thumb.jpg",
+      "imageWebp": "img/missile-launcher.webp",
+      "thumbWebp": "img/missile-launcher-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Weapon",
+        "Missile Launcher"
       ]
     },
     {
@@ -12799,6 +15073,38 @@
       ]
     },
     {
+      "id": "plasma-cannon",
+      "name": "Plasma Cannon",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/plasma-cannon.jpg"
+      ],
+      "thumbs": [
+        "img/plasma-cannon-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/plasma-cannon.webp"
+      ],
+      "thumbsWebp": [
+        "img/plasma-cannon-thumb.webp"
+      ],
+      "image": "img/plasma-cannon.jpg",
+      "thumb": "img/plasma-cannon-thumb.jpg",
+      "imageWebp": "img/plasma-cannon.webp",
+      "thumbWebp": "img/plasma-cannon-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Weapon",
+        "Plasma Cannon"
+      ]
+    },
+    {
       "id": "pouches-a",
       "name": "Pouches A",
       "armourType": "Tacticus",
@@ -13202,6 +15508,134 @@
         "Weapon",
         "Power Sword",
         "Tacticus"
+      ]
+    },
+    {
+      "id": "powerfist-a",
+      "name": "Powerfist A",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/powerfist-a.jpg"
+      ],
+      "thumbs": [
+        "img/powerfist-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/powerfist-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/powerfist-a-thumb.webp"
+      ],
+      "image": "img/powerfist-a.jpg",
+      "thumb": "img/powerfist-a-thumb.jpg",
+      "imageWebp": "img/powerfist-a.webp",
+      "thumbWebp": "img/powerfist-a-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Weapon",
+        "Power Fist"
+      ]
+    },
+    {
+      "id": "powerfist-b",
+      "name": "Powerfist B",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/powerfist-b.jpg"
+      ],
+      "thumbs": [
+        "img/powerfist-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/powerfist-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/powerfist-b-thumb.webp"
+      ],
+      "image": "img/powerfist-b.jpg",
+      "thumb": "img/powerfist-b-thumb.jpg",
+      "imageWebp": "img/powerfist-b.webp",
+      "thumbWebp": "img/powerfist-b-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Weapon",
+        "Power Fist"
+      ]
+    },
+    {
+      "id": "powerfist-c",
+      "name": "Powerfist C",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/powerfist-c.jpg"
+      ],
+      "thumbs": [
+        "img/powerfist-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/powerfist-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/powerfist-c-thumb.webp"
+      ],
+      "image": "img/powerfist-c.jpg",
+      "thumb": "img/powerfist-c-thumb.jpg",
+      "imageWebp": "img/powerfist-c.webp",
+      "thumbWebp": "img/powerfist-c-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Weapon",
+        "Power Fist"
+      ]
+    },
+    {
+      "id": "powerfist-d",
+      "name": "Powerfist D",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/powerfist-d.jpg"
+      ],
+      "thumbs": [
+        "img/powerfist-d-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/powerfist-d.webp"
+      ],
+      "thumbsWebp": [
+        "img/powerfist-d-thumb.webp"
+      ],
+      "image": "img/powerfist-d.jpg",
+      "thumb": "img/powerfist-d-thumb.jpg",
+      "imageWebp": "img/powerfist-d.webp",
+      "thumbWebp": "img/powerfist-d-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Weapon",
+        "Power Fist"
       ]
     },
     {
@@ -15062,6 +17496,1258 @@
       ]
     },
     {
+      "id": "reiver-backpack",
+      "name": "Reiver Backpack",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-backpack.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-backpack-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-backpack.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-backpack-thumb.webp"
+      ],
+      "image": "img/reiver-backpack.jpg",
+      "thumb": "img/reiver-backpack-thumb.jpg",
+      "imageWebp": "img/reiver-backpack.webp",
+      "thumbWebp": "img/reiver-backpack-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Backpack"
+      ]
+    },
+    {
+      "id": "reiver-body-a",
+      "name": "Reiver Body A",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-body-a.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-body-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-body-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-body-a-thumb.webp"
+      ],
+      "image": "img/reiver-body-a.jpg",
+      "thumb": "img/reiver-body-a-thumb.jpg",
+      "imageWebp": "img/reiver-body-a.webp",
+      "thumbWebp": "img/reiver-body-a-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Torso"
+      ]
+    },
+    {
+      "id": "reiver-body-b",
+      "name": "Reiver Body B",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-body-b.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-body-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-body-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-body-b-thumb.webp"
+      ],
+      "image": "img/reiver-body-b.jpg",
+      "thumb": "img/reiver-body-b-thumb.jpg",
+      "imageWebp": "img/reiver-body-b.webp",
+      "thumbWebp": "img/reiver-body-b-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Torso"
+      ]
+    },
+    {
+      "id": "reiver-body-c",
+      "name": "Reiver Body C",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-body-c.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-body-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-body-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-body-c-thumb.webp"
+      ],
+      "image": "img/reiver-body-c.jpg",
+      "thumb": "img/reiver-body-c-thumb.jpg",
+      "imageWebp": "img/reiver-body-c.webp",
+      "thumbWebp": "img/reiver-body-c-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Torso"
+      ]
+    },
+    {
+      "id": "reiver-body-d",
+      "name": "Reiver Body D",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-body-d.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-body-d-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-body-d.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-body-d-thumb.webp"
+      ],
+      "image": "img/reiver-body-d.jpg",
+      "thumb": "img/reiver-body-d-thumb.jpg",
+      "imageWebp": "img/reiver-body-d.webp",
+      "thumbWebp": "img/reiver-body-d-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Torso"
+      ]
+    },
+    {
+      "id": "reiver-body-e",
+      "name": "Reiver Body E",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-body-e.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-body-e-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-body-e.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-body-e-thumb.webp"
+      ],
+      "image": "img/reiver-body-e.jpg",
+      "thumb": "img/reiver-body-e-thumb.jpg",
+      "imageWebp": "img/reiver-body-e.webp",
+      "thumbWebp": "img/reiver-body-e-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Torso"
+      ]
+    },
+    {
+      "id": "reiver-bolt-carbine-a",
+      "name": "Reiver Bolt Carbine A",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-bolt-carbine-a.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-bolt-carbine-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-bolt-carbine-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-bolt-carbine-a-thumb.webp"
+      ],
+      "image": "img/reiver-bolt-carbine-a.jpg",
+      "thumb": "img/reiver-bolt-carbine-a-thumb.jpg",
+      "imageWebp": "img/reiver-bolt-carbine-a.webp",
+      "thumbWebp": "img/reiver-bolt-carbine-a-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Weapon",
+        "Bolt Carbine"
+      ]
+    },
+    {
+      "id": "reiver-bolt-carbine-b",
+      "name": "Reiver Bolt Carbine B",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-bolt-carbine-b.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-bolt-carbine-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-bolt-carbine-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-bolt-carbine-b-thumb.webp"
+      ],
+      "image": "img/reiver-bolt-carbine-b.jpg",
+      "thumb": "img/reiver-bolt-carbine-b-thumb.jpg",
+      "imageWebp": "img/reiver-bolt-carbine-b.webp",
+      "thumbWebp": "img/reiver-bolt-carbine-b-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Weapon",
+        "Bolt Carbine"
+      ]
+    },
+    {
+      "id": "reiver-bolt-carbine-c",
+      "name": "Reiver Bolt Carbine C",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-bolt-carbine-c.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-bolt-carbine-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-bolt-carbine-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-bolt-carbine-c-thumb.webp"
+      ],
+      "image": "img/reiver-bolt-carbine-c.jpg",
+      "thumb": "img/reiver-bolt-carbine-c-thumb.jpg",
+      "imageWebp": "img/reiver-bolt-carbine-c.webp",
+      "thumbWebp": "img/reiver-bolt-carbine-c-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Weapon",
+        "Bolt Carbine"
+      ]
+    },
+    {
+      "id": "reiver-bolt-carbine-d",
+      "name": "Reiver Bolt Carbine D",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-bolt-carbine-d.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-bolt-carbine-d-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-bolt-carbine-d.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-bolt-carbine-d-thumb.webp"
+      ],
+      "image": "img/reiver-bolt-carbine-d.jpg",
+      "thumb": "img/reiver-bolt-carbine-d-thumb.jpg",
+      "imageWebp": "img/reiver-bolt-carbine-d.webp",
+      "thumbWebp": "img/reiver-bolt-carbine-d-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Weapon",
+        "Bolt Carbine"
+      ]
+    },
+    {
+      "id": "reiver-bolt-carbine-e",
+      "name": "Reiver Bolt Carbine E",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-bolt-carbine-e.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-bolt-carbine-e-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-bolt-carbine-e.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-bolt-carbine-e-thumb.webp"
+      ],
+      "image": "img/reiver-bolt-carbine-e.jpg",
+      "thumb": "img/reiver-bolt-carbine-e-thumb.jpg",
+      "imageWebp": "img/reiver-bolt-carbine-e.webp",
+      "thumbWebp": "img/reiver-bolt-carbine-e-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Weapon",
+        "Bolt Carbine"
+      ]
+    },
+    {
+      "id": "reiver-bolt-carbine-f",
+      "name": "Reiver Bolt Carbine F",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-bolt-carbine-f.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-bolt-carbine-f-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-bolt-carbine-f.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-bolt-carbine-f-thumb.webp"
+      ],
+      "image": "img/reiver-bolt-carbine-f.jpg",
+      "thumb": "img/reiver-bolt-carbine-f-thumb.jpg",
+      "imageWebp": "img/reiver-bolt-carbine-f.webp",
+      "thumbWebp": "img/reiver-bolt-carbine-f-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Weapon",
+        "Bolt Carbine"
+      ]
+    },
+    {
+      "id": "reiver-bolt-carbine-g",
+      "name": "Reiver Bolt Carbine G",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-bolt-carbine-g.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-bolt-carbine-g-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-bolt-carbine-g.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-bolt-carbine-g-thumb.webp"
+      ],
+      "image": "img/reiver-bolt-carbine-g.jpg",
+      "thumb": "img/reiver-bolt-carbine-g-thumb.jpg",
+      "imageWebp": "img/reiver-bolt-carbine-g.webp",
+      "thumbWebp": "img/reiver-bolt-carbine-g-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Weapon",
+        "Bolt Carbine"
+      ]
+    },
+    {
+      "id": "reiver-head-a",
+      "name": "Reiver Head A",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-head-a.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-head-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-head-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-head-a-thumb.webp"
+      ],
+      "image": "img/reiver-head-a.jpg",
+      "thumb": "img/reiver-head-a-thumb.jpg",
+      "imageWebp": "img/reiver-head-a.webp",
+      "thumbWebp": "img/reiver-head-a-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Head"
+      ]
+    },
+    {
+      "id": "reiver-head-b",
+      "name": "Reiver Head B",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-head-b.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-head-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-head-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-head-b-thumb.webp"
+      ],
+      "image": "img/reiver-head-b.jpg",
+      "thumb": "img/reiver-head-b-thumb.jpg",
+      "imageWebp": "img/reiver-head-b.webp",
+      "thumbWebp": "img/reiver-head-b-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Head"
+      ]
+    },
+    {
+      "id": "reiver-head-c",
+      "name": "Reiver Head C",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-head-c.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-head-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-head-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-head-c-thumb.webp"
+      ],
+      "image": "img/reiver-head-c.jpg",
+      "thumb": "img/reiver-head-c-thumb.jpg",
+      "imageWebp": "img/reiver-head-c.webp",
+      "thumbWebp": "img/reiver-head-c-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Head"
+      ]
+    },
+    {
+      "id": "reiver-head-d",
+      "name": "Reiver Head D",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-head-d.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-head-d-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-head-d.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-head-d-thumb.webp"
+      ],
+      "image": "img/reiver-head-d.jpg",
+      "thumb": "img/reiver-head-d-thumb.jpg",
+      "imageWebp": "img/reiver-head-d.webp",
+      "thumbWebp": "img/reiver-head-d-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Head"
+      ]
+    },
+    {
+      "id": "reiver-head-e",
+      "name": "Reiver Head E",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-head-e.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-head-e-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-head-e.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-head-e-thumb.webp"
+      ],
+      "image": "img/reiver-head-e.jpg",
+      "thumb": "img/reiver-head-e-thumb.jpg",
+      "imageWebp": "img/reiver-head-e.webp",
+      "thumbWebp": "img/reiver-head-e-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Head"
+      ]
+    },
+    {
+      "id": "reiver-head-f",
+      "name": "Reiver Head F",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-head-f.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-head-f-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-head-f.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-head-f-thumb.webp"
+      ],
+      "image": "img/reiver-head-f.jpg",
+      "thumb": "img/reiver-head-f-thumb.jpg",
+      "imageWebp": "img/reiver-head-f.webp",
+      "thumbWebp": "img/reiver-head-f-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Head"
+      ]
+    },
+    {
+      "id": "reiver-head-g",
+      "name": "Reiver Head G",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-head-g.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-head-g-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-head-g.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-head-g-thumb.webp"
+      ],
+      "image": "img/reiver-head-g.jpg",
+      "thumb": "img/reiver-head-g-thumb.jpg",
+      "imageWebp": "img/reiver-head-g.webp",
+      "thumbWebp": "img/reiver-head-g-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Head"
+      ]
+    },
+    {
+      "id": "reiver-head-h",
+      "name": "Reiver Head H",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-head-h.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-head-h-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-head-h.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-head-h-thumb.webp"
+      ],
+      "image": "img/reiver-head-h.jpg",
+      "thumb": "img/reiver-head-h-thumb.jpg",
+      "imageWebp": "img/reiver-head-h.webp",
+      "thumbWebp": "img/reiver-head-h-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Head"
+      ]
+    },
+    {
+      "id": "reiver-head-i",
+      "name": "Reiver Head I",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-head-i.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-head-i-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-head-i.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-head-i-thumb.webp"
+      ],
+      "image": "img/reiver-head-i.jpg",
+      "thumb": "img/reiver-head-i-thumb.jpg",
+      "imageWebp": "img/reiver-head-i.webp",
+      "thumbWebp": "img/reiver-head-i-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Head"
+      ]
+    },
+    {
+      "id": "reiver-head-j",
+      "name": "Reiver Head J",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-head-j.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-head-j-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-head-j.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-head-j-thumb.webp"
+      ],
+      "image": "img/reiver-head-j.jpg",
+      "thumb": "img/reiver-head-j-thumb.jpg",
+      "imageWebp": "img/reiver-head-j.webp",
+      "thumbWebp": "img/reiver-head-j-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Head"
+      ]
+    },
+    {
+      "id": "reiver-head-k",
+      "name": "Reiver Head K",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-head-k.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-head-k-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-head-k.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-head-k-thumb.webp"
+      ],
+      "image": "img/reiver-head-k.jpg",
+      "thumb": "img/reiver-head-k-thumb.jpg",
+      "imageWebp": "img/reiver-head-k.webp",
+      "thumbWebp": "img/reiver-head-k-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Head"
+      ]
+    },
+    {
+      "id": "reiver-head-l",
+      "name": "Reiver Head L",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-head-l.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-head-l-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-head-l.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-head-l-thumb.webp"
+      ],
+      "image": "img/reiver-head-l.jpg",
+      "thumb": "img/reiver-head-l-thumb.jpg",
+      "imageWebp": "img/reiver-head-l.webp",
+      "thumbWebp": "img/reiver-head-l-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Head"
+      ]
+    },
+    {
+      "id": "reiver-heavy-bolt-pistol-a",
+      "name": "Reiver Heavy Bolt Pistol A",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-heavy-bolt-pistol-a.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-heavy-bolt-pistol-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-heavy-bolt-pistol-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-heavy-bolt-pistol-a-thumb.webp"
+      ],
+      "image": "img/reiver-heavy-bolt-pistol-a.jpg",
+      "thumb": "img/reiver-heavy-bolt-pistol-a-thumb.jpg",
+      "imageWebp": "img/reiver-heavy-bolt-pistol-a.webp",
+      "thumbWebp": "img/reiver-heavy-bolt-pistol-a-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Weapon",
+        "Heavy Bolt Pistol"
+      ]
+    },
+    {
+      "id": "reiver-heavy-bolt-pistol-b",
+      "name": "Reiver Heavy Bolt Pistol B",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-heavy-bolt-pistol-b.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-heavy-bolt-pistol-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-heavy-bolt-pistol-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-heavy-bolt-pistol-b-thumb.webp"
+      ],
+      "image": "img/reiver-heavy-bolt-pistol-b.jpg",
+      "thumb": "img/reiver-heavy-bolt-pistol-b-thumb.jpg",
+      "imageWebp": "img/reiver-heavy-bolt-pistol-b.webp",
+      "thumbWebp": "img/reiver-heavy-bolt-pistol-b-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Weapon",
+        "Heavy Bolt Pistol"
+      ]
+    },
+    {
+      "id": "reiver-heavy-bolt-pistol-c",
+      "name": "Reiver Heavy Bolt Pistol C",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-heavy-bolt-pistol-c.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-heavy-bolt-pistol-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-heavy-bolt-pistol-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-heavy-bolt-pistol-c-thumb.webp"
+      ],
+      "image": "img/reiver-heavy-bolt-pistol-c.jpg",
+      "thumb": "img/reiver-heavy-bolt-pistol-c-thumb.jpg",
+      "imageWebp": "img/reiver-heavy-bolt-pistol-c.webp",
+      "thumbWebp": "img/reiver-heavy-bolt-pistol-c-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Weapon",
+        "Heavy Bolt Pistol"
+      ]
+    },
+    {
+      "id": "reiver-heavy-bolt-pistol-d",
+      "name": "Reiver Heavy Bolt Pistol D",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-heavy-bolt-pistol-d.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-heavy-bolt-pistol-d-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-heavy-bolt-pistol-d.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-heavy-bolt-pistol-d-thumb.webp"
+      ],
+      "image": "img/reiver-heavy-bolt-pistol-d.jpg",
+      "thumb": "img/reiver-heavy-bolt-pistol-d-thumb.jpg",
+      "imageWebp": "img/reiver-heavy-bolt-pistol-d.webp",
+      "thumbWebp": "img/reiver-heavy-bolt-pistol-d-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Weapon",
+        "Heavy Bolt Pistol"
+      ]
+    },
+    {
+      "id": "reiver-heavy-bolt-pistol-e",
+      "name": "Reiver Heavy Bolt Pistol E",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-heavy-bolt-pistol-e.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-heavy-bolt-pistol-e-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-heavy-bolt-pistol-e.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-heavy-bolt-pistol-e-thumb.webp"
+      ],
+      "image": "img/reiver-heavy-bolt-pistol-e.jpg",
+      "thumb": "img/reiver-heavy-bolt-pistol-e-thumb.jpg",
+      "imageWebp": "img/reiver-heavy-bolt-pistol-e.webp",
+      "thumbWebp": "img/reiver-heavy-bolt-pistol-e-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Weapon",
+        "Heavy Bolt Pistol"
+      ]
+    },
+    {
+      "id": "reiver-holster-a",
+      "name": "Reiver Holster A",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-holster-a.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-holster-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-holster-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-holster-a-thumb.webp"
+      ],
+      "image": "img/reiver-holster-a.jpg",
+      "thumb": "img/reiver-holster-a-thumb.jpg",
+      "imageWebp": "img/reiver-holster-a.webp",
+      "thumbWebp": "img/reiver-holster-a-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "reiver-holster-b",
+      "name": "Reiver Holster B",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-holster-b.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-holster-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-holster-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-holster-b-thumb.webp"
+      ],
+      "image": "img/reiver-holster-b.jpg",
+      "thumb": "img/reiver-holster-b-thumb.jpg",
+      "imageWebp": "img/reiver-holster-b.webp",
+      "thumbWebp": "img/reiver-holster-b-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "reiver-holster-c",
+      "name": "Reiver Holster C",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-holster-c.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-holster-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-holster-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-holster-c-thumb.webp"
+      ],
+      "image": "img/reiver-holster-c.jpg",
+      "thumb": "img/reiver-holster-c-thumb.jpg",
+      "imageWebp": "img/reiver-holster-c.webp",
+      "thumbWebp": "img/reiver-holster-c-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "reiver-holster-d",
+      "name": "Reiver Holster D",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-holster-d.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-holster-d-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-holster-d.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-holster-d-thumb.webp"
+      ],
+      "image": "img/reiver-holster-d.jpg",
+      "thumb": "img/reiver-holster-d-thumb.jpg",
+      "imageWebp": "img/reiver-holster-d.webp",
+      "thumbWebp": "img/reiver-holster-d-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "reiver-purity-seal-a",
+      "name": "Reiver Purity Seal A",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-purity-seal-a.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-purity-seal-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-purity-seal-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-purity-seal-a-thumb.webp"
+      ],
+      "image": "img/reiver-purity-seal-a.jpg",
+      "thumb": "img/reiver-purity-seal-a-thumb.jpg",
+      "imageWebp": "img/reiver-purity-seal-a.webp",
+      "thumbWebp": "img/reiver-purity-seal-a-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "reiver-purity-seal-b",
+      "name": "Reiver Purity Seal B",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-purity-seal-b.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-purity-seal-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-purity-seal-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-purity-seal-b-thumb.webp"
+      ],
+      "image": "img/reiver-purity-seal-b.jpg",
+      "thumb": "img/reiver-purity-seal-b-thumb.jpg",
+      "imageWebp": "img/reiver-purity-seal-b.webp",
+      "thumbWebp": "img/reiver-purity-seal-b-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "reiver-purity-seal-c",
+      "name": "Reiver Purity Seal C",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-purity-seal-c.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-purity-seal-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-purity-seal-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-purity-seal-c-thumb.webp"
+      ],
+      "image": "img/reiver-purity-seal-c.jpg",
+      "thumb": "img/reiver-purity-seal-c-thumb.jpg",
+      "imageWebp": "img/reiver-purity-seal-c.webp",
+      "thumbWebp": "img/reiver-purity-seal-c-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "reiver-purity-seal-d",
+      "name": "Reiver Purity Seal D",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-purity-seal-d.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-purity-seal-d-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-purity-seal-d.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-purity-seal-d-thumb.webp"
+      ],
+      "image": "img/reiver-purity-seal-d.jpg",
+      "thumb": "img/reiver-purity-seal-d-thumb.jpg",
+      "imageWebp": "img/reiver-purity-seal-d.webp",
+      "thumbWebp": "img/reiver-purity-seal-d-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "reiver-purity-seal-e",
+      "name": "Reiver Purity Seal E",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-purity-seal-e.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-purity-seal-e-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-purity-seal-e.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-purity-seal-e-thumb.webp"
+      ],
+      "image": "img/reiver-purity-seal-e.jpg",
+      "thumb": "img/reiver-purity-seal-e-thumb.jpg",
+      "imageWebp": "img/reiver-purity-seal-e.webp",
+      "thumbWebp": "img/reiver-purity-seal-e-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "reiver-shoulder-pad",
+      "name": "Reiver Shoulder Pad",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/reiver-shoulder-pad.jpg"
+      ],
+      "thumbs": [
+        "img/reiver-shoulder-pad-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/reiver-shoulder-pad.webp"
+      ],
+      "thumbsWebp": [
+        "img/reiver-shoulder-pad-thumb.webp"
+      ],
+      "image": "img/reiver-shoulder-pad.jpg",
+      "thumb": "img/reiver-shoulder-pad-thumb.jpg",
+      "imageWebp": "img/reiver-shoulder-pad.webp",
+      "thumbWebp": "img/reiver-shoulder-pad-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Shoulder Pad"
+      ]
+    },
+    {
       "id": "relic-mace-a",
       "name": "Relic Mace A",
       "armourType": "Terminator",
@@ -15487,6 +19173,161 @@
       ]
     },
     {
+      "id": "scabbard-a",
+      "name": "Scabbard A",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/scabbard-a.jpg"
+      ],
+      "thumbs": [
+        "img/scabbard-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/scabbard-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/scabbard-a-thumb.webp"
+      ],
+      "image": "img/scabbard-a.jpg",
+      "thumb": "img/scabbard-a-thumb.jpg",
+      "imageWebp": "img/scabbard-a.webp",
+      "thumbWebp": "img/scabbard-a-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "scabbard-b",
+      "name": "Scabbard B",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/scabbard-b.jpg"
+      ],
+      "thumbs": [
+        "img/scabbard-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/scabbard-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/scabbard-b-thumb.webp"
+      ],
+      "image": "img/scabbard-b.jpg",
+      "thumb": "img/scabbard-b-thumb.jpg",
+      "imageWebp": "img/scabbard-b.webp",
+      "thumbWebp": "img/scabbard-b-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "scabbard-c",
+      "name": "Scabbard C",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/scabbard-c.jpg"
+      ],
+      "thumbs": [
+        "img/scabbard-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/scabbard-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/scabbard-c-thumb.webp"
+      ],
+      "image": "img/scabbard-c.jpg",
+      "thumb": "img/scabbard-c-thumb.jpg",
+      "imageWebp": "img/scabbard-c.webp",
+      "thumbWebp": "img/scabbard-c-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "scabbard-d",
+      "name": "Scabbard D",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/scabbard-d.jpg"
+      ],
+      "thumbs": [
+        "img/scabbard-d-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/scabbard-d.webp"
+      ],
+      "thumbsWebp": [
+        "img/scabbard-d-thumb.webp"
+      ],
+      "image": "img/scabbard-d.jpg",
+      "thumb": "img/scabbard-d-thumb.jpg",
+      "imageWebp": "img/scabbard-d.webp",
+      "thumbWebp": "img/scabbard-d-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "scabbard-e",
+      "name": "Scabbard E",
+      "armourType": "Phobos",
+      "kits": [
+        "Space Marines - Reivers"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/scabbard-e.jpg"
+      ],
+      "thumbs": [
+        "img/scabbard-e-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/scabbard-e.webp"
+      ],
+      "thumbsWebp": [
+        "img/scabbard-e-thumb.webp"
+      ],
+      "image": "img/scabbard-e.jpg",
+      "thumb": "img/scabbard-e-thumb.jpg",
+      "imageWebp": "img/scabbard-e.webp",
+      "thumbWebp": "img/scabbard-e-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Phobos",
+        "Accessory"
+      ]
+    },
+    {
       "id": "scanner-array",
       "name": "Scanner Array",
       "armourType": "Vehicle",
@@ -15695,7 +19536,7 @@
       "thumb": "img/shoulder-pad-thumb.jpg",
       "imageWebp": "img/shoulder-pad.webp",
       "thumbWebp": "img/shoulder-pad-thumb.webp",
-      "qty": 21,
+      "qty": 19,
       "keywords": [
         "Shoulder Pad",
         "Tacticus"
@@ -15826,13 +19667,10 @@
       "thumb": "img/shoulder-pad-c-thumb.jpg",
       "imageWebp": "img/shoulder-pad-c.webp",
       "thumbWebp": "img/shoulder-pad-c-thumb.webp",
-      "qty": 3,
+      "qty": 2,
       "keywords": [
         "Shoulder Pad",
         "Tacticus"
-      ],
-      "comments": [
-        "1x Already primed"
       ]
     },
     {
@@ -16170,6 +20008,192 @@
       ],
       "comments": [
         "1x already primed"
+      ]
+    },
+    {
+      "id": "shoulder-pad-j",
+      "name": "Shoulder Pad J",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/shoulder-pad-j.jpg"
+      ],
+      "thumbs": [
+        "img/shoulder-pad-j-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/shoulder-pad-j.webp"
+      ],
+      "thumbsWebp": [
+        "img/shoulder-pad-j-thumb.webp"
+      ],
+      "image": "img/shoulder-pad-j.jpg",
+      "thumb": "img/shoulder-pad-j-thumb.jpg",
+      "imageWebp": "img/shoulder-pad-j.webp",
+      "thumbWebp": "img/shoulder-pad-j-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Shoulder Pad"
+      ]
+    },
+    {
+      "id": "shoulder-pad-k",
+      "name": "Shoulder Pad K",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/shoulder-pad-k.jpg"
+      ],
+      "thumbs": [
+        "img/shoulder-pad-k-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/shoulder-pad-k.webp"
+      ],
+      "thumbsWebp": [
+        "img/shoulder-pad-k-thumb.webp"
+      ],
+      "image": "img/shoulder-pad-k.jpg",
+      "thumb": "img/shoulder-pad-k-thumb.jpg",
+      "imageWebp": "img/shoulder-pad-k.webp",
+      "thumbWebp": "img/shoulder-pad-k-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Shoulder Pad"
+      ]
+    },
+    {
+      "id": "shoulder-pad-l",
+      "name": "Shoulder Pad L",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/shoulder-pad-l.jpg"
+      ],
+      "thumbs": [
+        "img/shoulder-pad-l-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/shoulder-pad-l.webp"
+      ],
+      "thumbsWebp": [
+        "img/shoulder-pad-l-thumb.webp"
+      ],
+      "image": "img/shoulder-pad-l.jpg",
+      "thumb": "img/shoulder-pad-l-thumb.jpg",
+      "imageWebp": "img/shoulder-pad-l.webp",
+      "thumbWebp": "img/shoulder-pad-l-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Shoulder Pad"
+      ]
+    },
+    {
+      "id": "shoulder-pad-m",
+      "name": "Shoulder Pad M",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/shoulder-pad-m.jpg"
+      ],
+      "thumbs": [
+        "img/shoulder-pad-m-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/shoulder-pad-m.webp"
+      ],
+      "thumbsWebp": [
+        "img/shoulder-pad-m-thumb.webp"
+      ],
+      "image": "img/shoulder-pad-m.jpg",
+      "thumb": "img/shoulder-pad-m-thumb.jpg",
+      "imageWebp": "img/shoulder-pad-m.webp",
+      "thumbWebp": "img/shoulder-pad-m-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Shoulder Pad"
+      ]
+    },
+    {
+      "id": "shoulder-pad-n",
+      "name": "Shoulder Pad N",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/shoulder-pad-n.jpg"
+      ],
+      "thumbs": [
+        "img/shoulder-pad-n-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/shoulder-pad-n.webp"
+      ],
+      "thumbsWebp": [
+        "img/shoulder-pad-n-thumb.webp"
+      ],
+      "image": "img/shoulder-pad-n.jpg",
+      "thumb": "img/shoulder-pad-n-thumb.jpg",
+      "imageWebp": "img/shoulder-pad-n.webp",
+      "thumbWebp": "img/shoulder-pad-n-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Shoulder Pad"
+      ]
+    },
+    {
+      "id": "shoulder-pad-o",
+      "name": "Shoulder Pad O",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/shoulder-pad-o.jpg"
+      ],
+      "thumbs": [
+        "img/shoulder-pad-o-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/shoulder-pad-o.webp"
+      ],
+      "thumbsWebp": [
+        "img/shoulder-pad-o-thumb.webp"
+      ],
+      "image": "img/shoulder-pad-o.jpg",
+      "thumb": "img/shoulder-pad-o-thumb.jpg",
+      "imageWebp": "img/shoulder-pad-o.webp",
+      "thumbWebp": "img/shoulder-pad-o-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Shoulder Pad"
       ]
     },
     {
@@ -17811,6 +21835,166 @@
       ]
     },
     {
+      "id": "storm-bolter-a",
+      "name": "Storm Bolter A",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/storm-bolter-a.jpg"
+      ],
+      "thumbs": [
+        "img/storm-bolter-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/storm-bolter-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/storm-bolter-a-thumb.webp"
+      ],
+      "image": "img/storm-bolter-a.jpg",
+      "thumb": "img/storm-bolter-a-thumb.jpg",
+      "imageWebp": "img/storm-bolter-a.webp",
+      "thumbWebp": "img/storm-bolter-a-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Weapon",
+        "Storm Bolter"
+      ]
+    },
+    {
+      "id": "storm-bolter-b",
+      "name": "Storm Bolter B",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/storm-bolter-b.jpg"
+      ],
+      "thumbs": [
+        "img/storm-bolter-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/storm-bolter-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/storm-bolter-b-thumb.webp"
+      ],
+      "image": "img/storm-bolter-b.jpg",
+      "thumb": "img/storm-bolter-b-thumb.jpg",
+      "imageWebp": "img/storm-bolter-b.webp",
+      "thumbWebp": "img/storm-bolter-b-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Weapon",
+        "Storm Bolter"
+      ]
+    },
+    {
+      "id": "storm-bolter-c",
+      "name": "Storm Bolter C",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/storm-bolter-c.jpg"
+      ],
+      "thumbs": [
+        "img/storm-bolter-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/storm-bolter-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/storm-bolter-c-thumb.webp"
+      ],
+      "image": "img/storm-bolter-c.jpg",
+      "thumb": "img/storm-bolter-c-thumb.jpg",
+      "imageWebp": "img/storm-bolter-c.webp",
+      "thumbWebp": "img/storm-bolter-c-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Weapon",
+        "Storm Bolter"
+      ]
+    },
+    {
+      "id": "storm-bolter-d",
+      "name": "Storm Bolter D",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/storm-bolter-d.jpg"
+      ],
+      "thumbs": [
+        "img/storm-bolter-d-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/storm-bolter-d.webp"
+      ],
+      "thumbsWebp": [
+        "img/storm-bolter-d-thumb.webp"
+      ],
+      "image": "img/storm-bolter-d.jpg",
+      "thumb": "img/storm-bolter-d-thumb.jpg",
+      "imageWebp": "img/storm-bolter-d.webp",
+      "thumbWebp": "img/storm-bolter-d-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Weapon",
+        "Storm Bolter"
+      ]
+    },
+    {
+      "id": "storm-bolter-e",
+      "name": "Storm Bolter E",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/storm-bolter-e.jpg"
+      ],
+      "thumbs": [
+        "img/storm-bolter-e-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/storm-bolter-e.webp"
+      ],
+      "thumbsWebp": [
+        "img/storm-bolter-e-thumb.webp"
+      ],
+      "image": "img/storm-bolter-e.jpg",
+      "thumb": "img/storm-bolter-e-thumb.jpg",
+      "imageWebp": "img/storm-bolter-e.webp",
+      "thumbWebp": "img/storm-bolter-e-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Weapon",
+        "Storm Bolter"
+      ]
+    },
+    {
       "id": "storm-bolter-half",
       "name": "Storm Bolter Half",
       "armourType": "Terminator",
@@ -17840,6 +22024,68 @@
         "Weapon",
         "Storm Bolter",
         "Terminator"
+      ]
+    },
+    {
+      "id": "storm-shield-a",
+      "name": "Storm Shield A",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/storm-shield-a.jpg"
+      ],
+      "thumbs": [
+        "img/storm-shield-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/storm-shield-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/storm-shield-a-thumb.webp"
+      ],
+      "image": "img/storm-shield-a.jpg",
+      "thumb": "img/storm-shield-a-thumb.jpg",
+      "imageWebp": "img/storm-shield-a.webp",
+      "thumbWebp": "img/storm-shield-a-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Shield"
+      ]
+    },
+    {
+      "id": "storm-shield-b",
+      "name": "Storm Shield B",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/storm-shield-b.jpg"
+      ],
+      "thumbs": [
+        "img/storm-shield-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/storm-shield-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/storm-shield-b-thumb.webp"
+      ],
+      "image": "img/storm-shield-b.jpg",
+      "thumb": "img/storm-shield-b-thumb.jpg",
+      "imageWebp": "img/storm-shield-b.webp",
+      "thumbWebp": "img/storm-shield-b-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Shield"
       ]
     },
     {
@@ -17873,6 +22119,68 @@
       "keywords": [
         "Shield",
         "Terminator"
+      ]
+    },
+    {
+      "id": "storm-shield-d",
+      "name": "Storm Shield D",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/storm-shield-d.jpg"
+      ],
+      "thumbs": [
+        "img/storm-shield-d-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/storm-shield-d.webp"
+      ],
+      "thumbsWebp": [
+        "img/storm-shield-d-thumb.webp"
+      ],
+      "image": "img/storm-shield-d.jpg",
+      "thumb": "img/storm-shield-d-thumb.jpg",
+      "imageWebp": "img/storm-shield-d.webp",
+      "thumbWebp": "img/storm-shield-d-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Shield"
+      ]
+    },
+    {
+      "id": "storm-shield-e",
+      "name": "Storm Shield E",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/storm-shield-e.jpg"
+      ],
+      "thumbs": [
+        "img/storm-shield-e-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/storm-shield-e.webp"
+      ],
+      "thumbsWebp": [
+        "img/storm-shield-e-thumb.webp"
+      ],
+      "image": "img/storm-shield-e.jpg",
+      "thumb": "img/storm-shield-e-thumb.jpg",
+      "imageWebp": "img/storm-shield-e.webp",
+      "thumbWebp": "img/storm-shield-e-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Shield"
       ]
     },
     {
@@ -18184,37 +22492,6 @@
       ]
     },
     {
-      "id": "terminator-shoulder-pad",
-      "name": "Terminator Shoulder Pad",
-      "armourType": "Terminator",
-      "kits": [
-        "Deathwatch - Upgrades"
-      ],
-      "models": [],
-      "faction": null,
-      "images": [
-        "img/terminator-shoulder-pad.jpg"
-      ],
-      "thumbs": [
-        "img/terminator-shoulder-pad-thumb.jpg"
-      ],
-      "imagesWebp": [
-        "img/terminator-shoulder-pad.webp"
-      ],
-      "thumbsWebp": [
-        "img/terminator-shoulder-pad-thumb.webp"
-      ],
-      "image": "img/terminator-shoulder-pad.jpg",
-      "thumb": "img/terminator-shoulder-pad-thumb.jpg",
-      "imageWebp": "img/terminator-shoulder-pad.webp",
-      "thumbWebp": "img/terminator-shoulder-pad-thumb.webp",
-      "qty": 2,
-      "keywords": [
-        "Shoulder Pad",
-        "Terminator"
-      ]
-    },
-    {
       "id": "terminator-tilt-shield",
       "name": "Terminator Tilt Shield",
       "armourType": "Terminator",
@@ -18274,6 +22551,37 @@
       "keywords": [
         "Torso",
         "Terminator"
+      ]
+    },
+    {
+      "id": "thunder-hammer",
+      "name": "Thunder Hammer",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/thunder-hammer.jpg"
+      ],
+      "thumbs": [
+        "img/thunder-hammer-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/thunder-hammer.webp"
+      ],
+      "thumbsWebp": [
+        "img/thunder-hammer-thumb.webp"
+      ],
+      "image": "img/thunder-hammer.jpg",
+      "thumb": "img/thunder-hammer-thumb.jpg",
+      "imageWebp": "img/thunder-hammer.webp",
+      "thumbWebp": "img/thunder-hammer-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Weapon"
       ]
     },
     {
@@ -18548,6 +22856,37 @@
       ]
     },
     {
+      "id": "torso-back",
+      "name": "Torso Back",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/torso-back.jpg"
+      ],
+      "thumbs": [
+        "img/torso-back-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/torso-back.webp"
+      ],
+      "thumbsWebp": [
+        "img/torso-back-thumb.webp"
+      ],
+      "image": "img/torso-back.jpg",
+      "thumb": "img/torso-back-thumb.jpg",
+      "imageWebp": "img/torso-back.webp",
+      "thumbWebp": "img/torso-back-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Torso"
+      ]
+    },
+    {
       "id": "torso-c",
       "name": "Torso C",
       "armourType": "Tacticus",
@@ -18579,6 +22918,37 @@
       ]
     },
     {
+      "id": "torso-d",
+      "name": "Torso D",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/torso-d.jpg"
+      ],
+      "thumbs": [
+        "img/torso-d-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/torso-d.webp"
+      ],
+      "thumbsWebp": [
+        "img/torso-d-thumb.webp"
+      ],
+      "image": "img/torso-d.jpg",
+      "thumb": "img/torso-d-thumb.jpg",
+      "imageWebp": "img/torso-d.webp",
+      "thumbWebp": "img/torso-d-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Torso"
+      ]
+    },
+    {
       "id": "torso-front",
       "name": "Torso Front",
       "armourType": "Tacticus",
@@ -18607,6 +22977,223 @@
       "keywords": [
         "Torso",
         "Tacticus"
+      ]
+    },
+    {
+      "id": "torso-front-a",
+      "name": "Torso Front A",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/torso-front-a.jpg"
+      ],
+      "thumbs": [
+        "img/torso-front-a-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/torso-front-a.webp"
+      ],
+      "thumbsWebp": [
+        "img/torso-front-a-thumb.webp"
+      ],
+      "image": "img/torso-front-a.jpg",
+      "thumb": "img/torso-front-a-thumb.jpg",
+      "imageWebp": "img/torso-front-a.webp",
+      "thumbWebp": "img/torso-front-a-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Torso"
+      ]
+    },
+    {
+      "id": "torso-front-b",
+      "name": "Torso Front B",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/torso-front-b.jpg"
+      ],
+      "thumbs": [
+        "img/torso-front-b-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/torso-front-b.webp"
+      ],
+      "thumbsWebp": [
+        "img/torso-front-b-thumb.webp"
+      ],
+      "image": "img/torso-front-b.jpg",
+      "thumb": "img/torso-front-b-thumb.jpg",
+      "imageWebp": "img/torso-front-b.webp",
+      "thumbWebp": "img/torso-front-b-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Torso"
+      ]
+    },
+    {
+      "id": "torso-front-c",
+      "name": "Torso Front C",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/torso-front-c.jpg"
+      ],
+      "thumbs": [
+        "img/torso-front-c-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/torso-front-c.webp"
+      ],
+      "thumbsWebp": [
+        "img/torso-front-c-thumb.webp"
+      ],
+      "image": "img/torso-front-c.jpg",
+      "thumb": "img/torso-front-c-thumb.jpg",
+      "imageWebp": "img/torso-front-c.webp",
+      "thumbWebp": "img/torso-front-c-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Torso"
+      ]
+    },
+    {
+      "id": "torso-front-d",
+      "name": "Torso Front D",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/torso-front-d.jpg"
+      ],
+      "thumbs": [
+        "img/torso-front-d-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/torso-front-d.webp"
+      ],
+      "thumbsWebp": [
+        "img/torso-front-d-thumb.webp"
+      ],
+      "image": "img/torso-front-d.jpg",
+      "thumb": "img/torso-front-d-thumb.jpg",
+      "imageWebp": "img/torso-front-d.webp",
+      "thumbWebp": "img/torso-front-d-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Torso"
+      ]
+    },
+    {
+      "id": "torso-front-e",
+      "name": "Torso Front E",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/torso-front-e.jpg"
+      ],
+      "thumbs": [
+        "img/torso-front-e-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/torso-front-e.webp"
+      ],
+      "thumbsWebp": [
+        "img/torso-front-e-thumb.webp"
+      ],
+      "image": "img/torso-front-e.jpg",
+      "thumb": "img/torso-front-e-thumb.jpg",
+      "imageWebp": "img/torso-front-e.webp",
+      "thumbWebp": "img/torso-front-e-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Torso"
+      ]
+    },
+    {
+      "id": "torso-front-f",
+      "name": "Torso Front F",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/torso-front-f.jpg"
+      ],
+      "thumbs": [
+        "img/torso-front-f-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/torso-front-f.webp"
+      ],
+      "thumbsWebp": [
+        "img/torso-front-f-thumb.webp"
+      ],
+      "image": "img/torso-front-f.jpg",
+      "thumb": "img/torso-front-f-thumb.jpg",
+      "imageWebp": "img/torso-front-f.webp",
+      "thumbWebp": "img/torso-front-f-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Torso"
+      ]
+    },
+    {
+      "id": "torso-icon-shield",
+      "name": "Torso Icon Shield",
+      "armourType": "Terminator",
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/torso-icon-shield.jpg"
+      ],
+      "thumbs": [
+        "img/torso-icon-shield-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/torso-icon-shield.webp"
+      ],
+      "thumbsWebp": [
+        "img/torso-icon-shield-thumb.webp"
+      ],
+      "image": "img/torso-icon-shield.jpg",
+      "thumb": "img/torso-icon-shield-thumb.jpg",
+      "imageWebp": "img/torso-icon-shield.webp",
+      "thumbWebp": "img/torso-icon-shield-thumb.webp",
+      "qty": 0,
+      "keywords": [
+        "Terminator",
+        "Torso"
       ]
     },
     {
@@ -19477,6 +24064,36 @@
       "qty": 0,
       "keywords": [
         "Vehicle",
+        "Accessory"
+      ]
+    },
+    {
+      "id": "watcher-in-the-dark",
+      "name": "Watcher In The Dark",
+      "armourType": null,
+      "kits": [
+        "Deathwing Command Squad"
+      ],
+      "models": [],
+      "faction": null,
+      "images": [
+        "img/watcher-in-the-dark.jpg"
+      ],
+      "thumbs": [
+        "img/watcher-in-the-dark-thumb.jpg"
+      ],
+      "imagesWebp": [
+        "img/watcher-in-the-dark.webp"
+      ],
+      "thumbsWebp": [
+        "img/watcher-in-the-dark-thumb.webp"
+      ],
+      "image": "img/watcher-in-the-dark.jpg",
+      "thumb": "img/watcher-in-the-dark-thumb.jpg",
+      "imageWebp": "img/watcher-in-the-dark.webp",
+      "thumbWebp": "img/watcher-in-the-dark-thumb.webp",
+      "qty": 0,
+      "keywords": [
         "Accessory"
       ]
     },
